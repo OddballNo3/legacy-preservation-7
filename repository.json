@@ -17,6 +17,6 @@
         "sha256": "d91c02563ffa7c2c63c79b6cab34d6d52b78558ee13dfa9541197d774786dbc2",
         "update_time_utc": "2021-10-19 17:47:40",
         "update_timestamp": 1634665660,
-        "url": "https://gitlab.com/kicad/addons/repository/-/jobs/artifacts/main/raw/resources.zip?job=update"
+        "url": "https://gitlab.com/kicad/addons/repository/-/jobs/artifacts/main/raw/artifacts/resources.zip?job=update"
     }
 }
