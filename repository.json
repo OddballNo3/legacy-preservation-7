@@ -1,22 +1,22 @@
 {
     "$schema": "https://gitlab.com/kicad/code/kicad/-/raw/master/kicad/pcm/schemas/pcm.v1.schema.json#/definitions/Repository",
-    "name": "KiCad official repository",
-    "packages": {
-        "url": "https://gitlab.com/kicad/addons/repository/-/raw/main/packages.json",
-        "sha256": "3e8f01b0c72099337f3ace39f5debc3120f4e74ecd5742247d8728358de451f1",
-        "update_timestamp": 1625096666,
-        "update_time_utc": "2021-06-30 16:44:26"
-    },
-    "resources": {
-        "url": "https://gitlab.com/kicad/addons/repository/-/jobs/1551914150/artifacts/raw/artifacts/resources.zip",
-        "sha256": "caacc4f49f6bfc46efac4ea62c55f338f4f9394392b12764fc06b2d7a77232c8",
-        "update_timestamp": 1625047147,
-        "update_time_utc": "2021-06-30 02:59:07"
-    },
     "maintainer": {
-        "name": "KiCad team",
         "contact": {
             "web": "https://www.kicad.org/about/contact-us/"
-        }
+        },
+        "name": "KiCad team"
+    },
+    "name": "KiCad official repository",
+    "packages": {
+        "sha256": "cbe07a7f03ce76f81ed9c7cd8faf8a741325decd6f47a0ebec36e476fd8f561c",
+        "update_time_utc": "2021-10-19 17:47:40",
+        "update_timestamp": 1634665660,
+        "url": "https://gitlab.com/kicad/addons/repository/-/raw/main/packages.json"
+    },
+    "resources": {
+        "sha256": "d91c02563ffa7c2c63c79b6cab34d6d52b78558ee13dfa9541197d774786dbc2",
+        "update_time_utc": "2021-10-19 17:47:40",
+        "update_timestamp": 1634665660,
+        "url": "https://gitlab.com/kicad/addons/repository/-/jobs/artifacts/main/raw/resources.zip?job=update"
     }
 }
