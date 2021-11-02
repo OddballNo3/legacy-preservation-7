@@ -43,6 +43,111 @@
                     "version": "2.4"
                 }
             ]
+        },
+        {
+            "$schema": "https://gitlab.com/qu1ck/kicad/-/raw/pcm/kicad/pcm/schemas/pcm.v1.schema.json#",
+            "author": {
+                "contact": {
+                    "web": "https://github.com/pointhi/kicad-color-schemes/"
+                },
+                "name": "Thomas Pointhuber"
+            },
+            "description": "Based on Solarized colorscheme from Ethan Schoonover",
+            "description_full": "Based on Solarized colorscheme from Ethan Schoonover.\nSee https://ethanschoonover.com/solarized/ for more details.",
+            "identifier": "theme-solarized-light",
+            "license": "CC0-1.0",
+            "maintainer": {
+                "contact": {
+                    "web": "https://github.com/pointhi/kicad-color-schemes/"
+                },
+                "name": "Thomas Pointhuber"
+            },
+            "name": "Solarized Light Theme",
+            "resources": {
+                "Github": "https://github.com/pointhi/kicad-color-schemes"
+            },
+            "type": "colortheme",
+            "versions": [
+                {
+                    "download_sha256": "bc9332b5119dee02e6860877af32aa0e3214e91004678a998944541fb1103d3d",
+                    "download_size": 4393,
+                    "download_url": "https://github.com/pointhi/kicad-color-schemes/releases/download/2021-10-31/theme-solarized-light_v1.0_pcm.zip",
+                    "install_size": 5672,
+                    "kicad_version": "5.99",
+                    "status": "stable",
+                    "version": "1.0"
+                }
+            ]
+        },
+        {
+            "$schema": "https://gitlab.com/qu1ck/kicad/-/raw/pcm/kicad/pcm/schemas/pcm.v1.schema.json#",
+            "author": {
+                "contact": {
+                    "web": "https://github.com/pointhi/kicad-color-schemes/"
+                },
+                "name": "Thomas Pointhuber"
+            },
+            "description": "Designed for printing",
+            "description_full": "Designed for printing",
+            "identifier": "theme-black-white",
+            "license": "CC0-1.0",
+            "maintainer": {
+                "contact": {
+                    "web": "https://github.com/pointhi/kicad-color-schemes/"
+                },
+                "name": "Thomas Pointhuber"
+            },
+            "name": "Black-White Theme",
+            "resources": {
+                "Github": "https://github.com/pointhi/kicad-color-schemes"
+            },
+            "type": "colortheme",
+            "versions": [
+                {
+                    "download_sha256": "6c2f34f7c6158929712c38f8bcff938c19414666d594cfa7043abe4cc7d92de1",
+                    "download_size": 3973,
+                    "download_url": "https://github.com/pointhi/kicad-color-schemes/releases/download/2021-10-31/theme-black-white_v1.0_pcm.zip",
+                    "install_size": 5154,
+                    "kicad_version": "5.99",
+                    "status": "stable",
+                    "version": "1.0"
+                }
+            ]
+        },
+        {
+            "$schema": "https://gitlab.com/qu1ck/kicad/-/raw/pcm/kicad/pcm/schemas/pcm.v1.schema.json#",
+            "author": {
+                "contact": {
+                    "web": "https://github.com/pointhi/kicad-color-schemes/"
+                },
+                "name": "Thomas Pointhuber"
+            },
+            "description": "Based on Solarized colorscheme from Ethan Schoonover",
+            "description_full": "Based on Solarized colorscheme from Ethan Schoonover.\nSee https://ethanschoonover.com/solarized/ for more details.",
+            "identifier": "theme-solarized-dark",
+            "license": "CC0-1.0",
+            "maintainer": {
+                "contact": {
+                    "web": "https://github.com/pointhi/kicad-color-schemes/"
+                },
+                "name": "Thomas Pointhuber"
+            },
+            "name": "Solarized Dark Theme",
+            "resources": {
+                "Github": "https://github.com/pointhi/kicad-color-schemes"
+            },
+            "type": "colortheme",
+            "versions": [
+                {
+                    "download_sha256": "698691d195fd009e1aa65954ccdf55690d10bbd3a2d6a80647e83c210eb7c4b6",
+                    "download_size": 4398,
+                    "download_url": "https://github.com/pointhi/kicad-color-schemes/releases/download/2021-10-31/theme-solarized-dark_v1.0_pcm.zip",
+                    "install_size": 5684,
+                    "kicad_version": "5.99",
+                    "status": "stable",
+                    "version": "1.0"
+                }
+            ]
         }
     ]
 }
