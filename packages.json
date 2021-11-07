@@ -1,50 +1,6 @@
 {
     "packages": [
         {
-            "$schema": "https://gitlab.com/kicad/code/kicad/-/raw/master/kicad/pcm/schemas/pcm.v1.schema.json#",
-            "author": {
-                "contact": {
-                    "email": "mail@qu1ck.org"
-                },
-                "name": "qu1ck"
-            },
-            "description": "Generate interactive html BOM to assist with manual pcb assembly",
-            "description_full": "This plugin generates convenient BOM listing with ability to visually correlate and easily search for components and their placements on the pcb.\nThis is really useful when hand soldering your prototype and you have to find 50 places where 0.1uF cap should be or which of the SOP8 footprints are for the same micro. Dynamically highlighting all components in the same group on the rendering of the pcb makes manually populating the board much easier.\nThis plugin utilizes Pcbnew python bindings to read pcb data and render silkscreen, fab layer, footprint pads, text and drawings. Additionally it can pull data from schematic if you export it through netlist or xml file that Eeschema can generate from it's internal bom tool. That extra data can be added as additional columns in the BOM table (for example manufacturer id) or it can be used to indicate which components should be omitted altogether (dnp field).\nGenerated html page is fully self contained, doesn't need internet connection to work and can be packaged with documentation of your project or hosted anywhere on the web.",
-            "identifier": "InteractiveHtmlBom",
-            "license": "MIT",
-            "name": "Interactive Html Bom",
-            "resources": {
-                "Demos": "https://openscopeproject.org/InteractiveHtmlBomDemo/",
-                "Forum": "https://forum.kicad.info/t/interactive-html-bom-plugin-for-kicad-5-0/11713",
-                "Github": "https://github.com/openscopeproject/InteractiveHtmlBom",
-                "Wiki": "https://github.com/openscopeproject/InteractiveHtmlBom/wiki"
-            },
-            "tags": [
-                "bom",
-                "pcbnew",
-                "html",
-                "assembly",
-                "documentation"
-            ],
-            "type": "plugin",
-            "versions": [
-                {
-                    "download_sha256": "fbf70b9bf34f72f586fc7858eb3cee42691606de35e123a2a8f3589080d78c45",
-                    "download_size": 133138,
-                    "download_url": "https://github.com/openscopeproject/InteractiveHtmlBom/releases/download/v2.4/InteractiveHtmlBom_v2.4_pcm.zip",
-                    "install_size": 673177,
-                    "kicad_version": "5.1",
-                    "platforms": [
-                        "linux",
-                        "macos",
-                        "windows"
-                    ],
-                    "status": "stable",
-                    "version": "2.4"
-                }
-            ]
-        },
-        {
             "$schema": "https://go.kicad.org/pcm/schemas/v1",
             "author": {
                 "contact": {
@@ -146,6 +102,50 @@
                     "kicad_version": "5.99",
                     "status": "stable",
                     "version": "1.0"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "email": "mail@qu1ck.org"
+                },
+                "name": "qu1ck"
+            },
+            "description": "Generate interactive html BOM to assist with manual pcb assembly",
+            "description_full": "This plugin generates convenient BOM listing with ability to visually correlate and easily search for components and their placements on the pcb.\nThis is really useful when hand soldering your prototype and you have to find 50 places where 0.1uF cap should be or which of the SOP8 footprints are for the same micro. Dynamically highlighting all components in the same group on the rendering of the pcb makes manually populating the board much easier.\nThis plugin utilizes Pcbnew python bindings to read pcb data and render silkscreen, fab layer, footprint pads, text and drawings. Additionally it can pull data from schematic if you export it through netlist or xml file that Eeschema can generate from it's internal bom tool. That extra data can be added as additional columns in the BOM table (for example manufacturer id) or it can be used to indicate which components should be omitted altogether (dnp field).\nGenerated html page is fully self contained, doesn't need internet connection to work and can be packaged with documentation of your project or hosted anywhere on the web.",
+            "identifier": "org.openscopeproject.InteractiveHtmlBom",
+            "license": "MIT",
+            "name": "Interactive Html Bom",
+            "resources": {
+                "Demos": "https://openscopeproject.org/InteractiveHtmlBomDemo/",
+                "Forum": "https://forum.kicad.info/t/interactive-html-bom-plugin-for-kicad-5-0/11713",
+                "Github": "https://github.com/openscopeproject/InteractiveHtmlBom",
+                "Wiki": "https://github.com/openscopeproject/InteractiveHtmlBom/wiki"
+            },
+            "tags": [
+                "bom",
+                "pcbnew",
+                "html",
+                "assembly",
+                "documentation"
+            ],
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "ec079fb1f379319cea653079f33016b8ade3f4d86ab7a8c68a975121efc96ae3",
+                    "download_size": 136204,
+                    "download_url": "https://github.com/openscopeproject/InteractiveHtmlBom/releases/download/v2.4.1/InteractiveHtmlBom_v2.4.1_pcm.zip",
+                    "install_size": 673918,
+                    "kicad_version": "5.1",
+                    "platforms": [
+                        "linux",
+                        "macos",
+                        "windows"
+                    ],
+                    "status": "stable",
+                    "version": "2.4.1"
                 }
             ]
         }
