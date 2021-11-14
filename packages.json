@@ -148,6 +148,111 @@
                     "version": "2.4.1"
                 }
             ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "web": "https://github.com/DX-MON"
+                },
+                "name": "Rachel Mant"
+            },
+            "description": "Eagle CAD inspired color theme",
+            "description_full": "Eagle CAD inspired color theme",
+            "identifier": "com.github.pointhi.kicad-color-schemes.eagle-dark",
+            "license": "CC0-1.0",
+            "maintainer": {
+                "contact": {
+                    "web": "https://github.com/pointhi/kicad-color-schemes/"
+                },
+                "name": "Thomas Pointhuber"
+            },
+            "name": "Eagle Dark Theme",
+            "resources": {
+                "Github": "https://github.com/pointhi/kicad-color-schemes"
+            },
+            "type": "colortheme",
+            "versions": [
+                {
+                    "download_sha256": "f294c063005ab166979e65b13c2b21f9286336672ea8142b94150fc15372a3d6",
+                    "download_size": 6423,
+                    "download_url": "https://github.com/pointhi/kicad-color-schemes/releases/download/2021-11-13/com.github.pointhi.kicad-color-schemes.eagle-dark_v1.0_pcm.zip",
+                    "install_size": 10196,
+                    "kicad_version": "5.99",
+                    "status": "stable",
+                    "version": "1.0"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "web": "https://github.com/wykys"
+                },
+                "name": "Jan Vykydal"
+            },
+            "description": "Designed by wykys, Inspired by Altium",
+            "description_full": "Designed by wykys, Inspired by Altium",
+            "identifier": "com.github.pointhi.kicad-color-schemes.wlight",
+            "license": "CC0-1.0",
+            "maintainer": {
+                "contact": {
+                    "web": "https://github.com/pointhi/kicad-color-schemes/"
+                },
+                "name": "Thomas Pointhuber"
+            },
+            "name": "wLight Theme",
+            "resources": {
+                "Github": "https://github.com/pointhi/kicad-color-schemes"
+            },
+            "type": "colortheme",
+            "versions": [
+                {
+                    "download_sha256": "f5558570f6c9e30944b047d32721221adfb1cb7fc2174b02e60921577301f555",
+                    "download_size": 4321,
+                    "download_url": "https://github.com/pointhi/kicad-color-schemes/releases/download/2021-11-13/com.github.pointhi.kicad-color-schemes.wlight_v1.0_pcm.zip",
+                    "install_size": 5486,
+                    "kicad_version": "5.99",
+                    "status": "stable",
+                    "version": "1.0"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "web": "https://github.com/jordiorlando"
+                },
+                "name": "Jordi Pakey-Rodriguez"
+            },
+            "description": "Designed by @0xdec",
+            "description_full": "Designed by @0xdec.",
+            "identifier": "com.github.pointhi.kicad-color-schemes.nord",
+            "license": "CC0-1.0",
+            "maintainer": {
+                "contact": {
+                    "web": "https://github.com/pointhi/kicad-color-schemes/"
+                },
+                "name": "Thomas Pointhuber"
+            },
+            "name": "Nord Theme",
+            "resources": {
+                "Github": "https://github.com/pointhi/kicad-color-schemes"
+            },
+            "type": "colortheme",
+            "versions": [
+                {
+                    "download_sha256": "4a2cc831f805a10178c17542cdbbbb3993ec5d3dcc06ddec83bb290a71b6f2e9",
+                    "download_size": 6728,
+                    "download_url": "https://github.com/pointhi/kicad-color-schemes/releases/download/2021-11-13/com.github.pointhi.kicad-color-schemes.nord_v1.0_pcm.zip",
+                    "install_size": 10342,
+                    "kicad_version": "5.99",
+                    "status": "stable",
+                    "version": "1.0"
+                }
+            ]
         }
     ]
 }
