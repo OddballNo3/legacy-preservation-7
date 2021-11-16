@@ -253,6 +253,41 @@
                     "version": "1.0"
                 }
             ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "email": "perigoso@riseup.net"
+                },
+                "name": "Rafael Silva (perigoso)"
+            },
+            "description": "Keyboard switch footprint library",
+            "description_full": "This package contains footprints for popular keyboard switches, these are generated automatically.\nSupported footprints:\n\n- Cherry MX or equivalent, Plate and PCB mount.\n- Alps/Matias or equivalent.\n- Hybrid footprints for Cherry MX and Alps/Matias (accepts both).\n- Kailh Choc low profile switches (version 1).\n- Kailh Hotswap sockets for Cherry MX equivalent switches.\n",
+            "identifier": "com.github.perigoso.keyswitch-kicad-library",
+            "license": "CC-BY-SA-4.0",
+            "name": "Keyswitch Kicad Library",
+            "resources": {
+                "Github": "https://github.com/perigoso/keyswitch-kicad-library"
+            },
+            "tags": [
+                "footprint",
+                "library",
+                "keyswitch",
+                "keyboard"
+            ],
+            "type": "library",
+            "versions": [
+                {
+                    "download_sha256": "f7fa2644396392addcbeb35b6e0cde6152fb547d545fe475ecd770fc04c83fab",
+                    "download_size": 6811278,
+                    "download_url": "https://github.com/perigoso/keyswitch-kicad-library/releases/download/v2.0/keyswitch-kicad-library.zip",
+                    "install_size": 33650869,
+                    "kicad_version": "5.1",
+                    "status": "stable",
+                    "version": "2.0"
+                }
+            ]
         }
     ]
 }
