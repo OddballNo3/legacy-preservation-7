@@ -41,9 +41,10 @@ if __name__ == "__main__":
     packages = [p for p in packages if p["identifier"] in new_packages]
 
     # pull in updates
-    for pkg in packages:
-        pkg = new_packages[pkg["identifier"]]
-        del new_packages[pkg["identifier"]]
+    for idx, pkg in enumerate(packages):
+        id = pkg["identifier"]
+        packages[idx] = new_packages[id]
+        del new_packages[id]
 
     # append new packages to the end
     for pkg in new_packages.values():

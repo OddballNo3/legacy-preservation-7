@@ -13,7 +13,7 @@ cd ..
 # create resources.zip
 cd metadata/packages
 
-ICON_FILES=$(find -mindepth 2 -maxdepth 2 -type f -name icon.png)
+ICON_FILES=$(find -mindepth 2 -maxdepth 2 -type f -name icon.png | sort)
 
 if [ ! -z "$ICON_FILES" ]; then
     # set icon file timestamps to their commit timestamps to make
