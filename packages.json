@@ -25,6 +25,15 @@
             "type": "colortheme",
             "versions": [
                 {
+                    "download_sha256": "d500e33b3b7504700be23f388b84cdb4f93d5ee6061feec3baf68919be3955ee",
+                    "download_size": 4389,
+                    "download_url": "https://github.com/pointhi/kicad-color-schemes/releases/download/2021-11-13/com.github.pointhi.kicad-color-schemes.solarized-light_v1.1_pcm.zip",
+                    "install_size": 5679,
+                    "kicad_version": "5.99",
+                    "status": "stable",
+                    "version": "1.1"
+                },
+                {
                     "download_sha256": "2c8575c352f3368156234d0ce7704c8108971c6d87c8e4675fff23d30b7aa7d2",
                     "download_size": 4380,
                     "download_url": "https://github.com/pointhi/kicad-color-schemes/releases/download/2021-11-06/com.github.pointhi.kicad-color-schemes.solarized-light_v1.0_pcm.zip",
@@ -60,6 +69,15 @@
             "type": "colortheme",
             "versions": [
                 {
+                    "download_sha256": "82fca492b81427fd3d5b5e98ae145f81370f5aa137fd41aa0ef0826f4c192e07",
+                    "download_size": 3971,
+                    "download_url": "https://github.com/pointhi/kicad-color-schemes/releases/download/2021-11-13/com.github.pointhi.kicad-color-schemes.black-white_v1.1_pcm.zip",
+                    "install_size": 5161,
+                    "kicad_version": "5.99",
+                    "status": "stable",
+                    "version": "1.1"
+                },
+                {
                     "download_sha256": "40ae0995aae5748311f10c0fd34f456859598d5b55990b63c8723f6c34fbc8e6",
                     "download_size": 3962,
                     "download_url": "https://github.com/pointhi/kicad-color-schemes/releases/download/2021-11-06/com.github.pointhi.kicad-color-schemes.black-white_v1.0_pcm.zip",
@@ -94,6 +112,15 @@
             },
             "type": "colortheme",
             "versions": [
+                {
+                    "download_sha256": "481047d4c0aeca30fac5da457a9daf59ce658f519ac349833160ef7374e2d7d4",
+                    "download_size": 4395,
+                    "download_url": "https://github.com/pointhi/kicad-color-schemes/releases/download/2021-11-13/com.github.pointhi.kicad-color-schemes.solarized-dark_v1.1_pcm.zip",
+                    "install_size": 5691,
+                    "kicad_version": "5.99",
+                    "status": "stable",
+                    "version": "1.1"
+                },
                 {
                     "download_sha256": "5ba4458fb3635083aaed5425cc852d78e2c16aeb4271145ffd328e5ec120fc99",
                     "download_size": 4387,
