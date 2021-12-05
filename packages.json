@@ -25,22 +25,13 @@
             "type": "colortheme",
             "versions": [
                 {
-                    "download_sha256": "d500e33b3b7504700be23f388b84cdb4f93d5ee6061feec3baf68919be3955ee",
-                    "download_size": 4389,
-                    "download_url": "https://github.com/pointhi/kicad-color-schemes/releases/download/2021-11-13/com.github.pointhi.kicad-color-schemes.solarized-light_v1.1_pcm.zip",
+                    "download_sha256": "0be21e4d43066a1870a88eba7b627a4dac1c2fec20506dd50c78755200b412a3",
+                    "download_size": 4390,
+                    "download_url": "https://github.com/pointhi/kicad-color-schemes/releases/download/2021-12-05/com.github.pointhi.kicad-color-schemes.solarized-light_v1.2_pcm.zip",
                     "install_size": 5679,
                     "kicad_version": "5.99",
                     "status": "stable",
-                    "version": "1.1"
-                },
-                {
-                    "download_sha256": "2c8575c352f3368156234d0ce7704c8108971c6d87c8e4675fff23d30b7aa7d2",
-                    "download_size": 4380,
-                    "download_url": "https://github.com/pointhi/kicad-color-schemes/releases/download/2021-11-06/com.github.pointhi.kicad-color-schemes.solarized-light_v1.0_pcm.zip",
-                    "install_size": 5662,
-                    "kicad_version": "5.99",
-                    "status": "stable",
-                    "version": "1.0"
+                    "version": "1.2"
                 }
             ]
         },
@@ -69,22 +60,13 @@
             "type": "colortheme",
             "versions": [
                 {
-                    "download_sha256": "82fca492b81427fd3d5b5e98ae145f81370f5aa137fd41aa0ef0826f4c192e07",
-                    "download_size": 3971,
-                    "download_url": "https://github.com/pointhi/kicad-color-schemes/releases/download/2021-11-13/com.github.pointhi.kicad-color-schemes.black-white_v1.1_pcm.zip",
+                    "download_sha256": "a6efe8dcbaf9d5e579dd9f565ed8c02ad30a896761b2c2fcc1911c7df8bce754",
+                    "download_size": 3972,
+                    "download_url": "https://github.com/pointhi/kicad-color-schemes/releases/download/2021-12-05/com.github.pointhi.kicad-color-schemes.black-white_v1.2_pcm.zip",
                     "install_size": 5161,
                     "kicad_version": "5.99",
                     "status": "stable",
-                    "version": "1.1"
-                },
-                {
-                    "download_sha256": "40ae0995aae5748311f10c0fd34f456859598d5b55990b63c8723f6c34fbc8e6",
-                    "download_size": 3962,
-                    "download_url": "https://github.com/pointhi/kicad-color-schemes/releases/download/2021-11-06/com.github.pointhi.kicad-color-schemes.black-white_v1.0_pcm.zip",
-                    "install_size": 5144,
-                    "kicad_version": "5.99",
-                    "status": "stable",
-                    "version": "1.0"
+                    "version": "1.2"
                 }
             ]
         },
@@ -113,22 +95,13 @@
             "type": "colortheme",
             "versions": [
                 {
-                    "download_sha256": "481047d4c0aeca30fac5da457a9daf59ce658f519ac349833160ef7374e2d7d4",
+                    "download_sha256": "7870a3560e9ba112b3bad342d457730bc9c65e787af87d0c55f6fad544a0532c",
                     "download_size": 4395,
-                    "download_url": "https://github.com/pointhi/kicad-color-schemes/releases/download/2021-11-13/com.github.pointhi.kicad-color-schemes.solarized-dark_v1.1_pcm.zip",
+                    "download_url": "https://github.com/pointhi/kicad-color-schemes/releases/download/2021-12-05/com.github.pointhi.kicad-color-schemes.solarized-dark_v1.2_pcm.zip",
                     "install_size": 5691,
                     "kicad_version": "5.99",
                     "status": "stable",
-                    "version": "1.1"
-                },
-                {
-                    "download_sha256": "5ba4458fb3635083aaed5425cc852d78e2c16aeb4271145ffd328e5ec120fc99",
-                    "download_size": 4387,
-                    "download_url": "https://github.com/pointhi/kicad-color-schemes/releases/download/2021-11-06/com.github.pointhi.kicad-color-schemes.solarized-dark_v1.0_pcm.zip",
-                    "install_size": 5674,
-                    "kicad_version": "5.99",
-                    "status": "stable",
-                    "version": "1.0"
+                    "version": "1.2"
                 }
             ]
         },
@@ -201,13 +174,13 @@
             "type": "colortheme",
             "versions": [
                 {
-                    "download_sha256": "f294c063005ab166979e65b13c2b21f9286336672ea8142b94150fc15372a3d6",
-                    "download_size": 6423,
-                    "download_url": "https://github.com/pointhi/kicad-color-schemes/releases/download/2021-11-13/com.github.pointhi.kicad-color-schemes.eagle-dark_v1.0_pcm.zip",
+                    "download_sha256": "d862b897c8981c17cfc2f77839c82db25bdf8a9a25561e4b38c5a00bbee29ed1",
+                    "download_size": 6429,
+                    "download_url": "https://github.com/pointhi/kicad-color-schemes/releases/download/2021-12-05/com.github.pointhi.kicad-color-schemes.eagle-dark_v1.1_pcm.zip",
                     "install_size": 10196,
                     "kicad_version": "5.99",
                     "status": "stable",
-                    "version": "1.0"
+                    "version": "1.1"
                 }
             ]
         },
@@ -236,13 +209,13 @@
             "type": "colortheme",
             "versions": [
                 {
-                    "download_sha256": "f5558570f6c9e30944b047d32721221adfb1cb7fc2174b02e60921577301f555",
-                    "download_size": 4321,
-                    "download_url": "https://github.com/pointhi/kicad-color-schemes/releases/download/2021-11-13/com.github.pointhi.kicad-color-schemes.wlight_v1.0_pcm.zip",
+                    "download_sha256": "73b9810725f93c85982d554fc3c500715bdd4bcce5559d735f229c5a8174cc7b",
+                    "download_size": 4322,
+                    "download_url": "https://github.com/pointhi/kicad-color-schemes/releases/download/2021-12-05/com.github.pointhi.kicad-color-schemes.wlight_v1.1_pcm.zip",
                     "install_size": 5486,
                     "kicad_version": "5.99",
                     "status": "stable",
-                    "version": "1.0"
+                    "version": "1.1"
                 }
             ]
         },
@@ -271,13 +244,13 @@
             "type": "colortheme",
             "versions": [
                 {
-                    "download_sha256": "4a2cc831f805a10178c17542cdbbbb3993ec5d3dcc06ddec83bb290a71b6f2e9",
-                    "download_size": 6728,
-                    "download_url": "https://github.com/pointhi/kicad-color-schemes/releases/download/2021-11-13/com.github.pointhi.kicad-color-schemes.nord_v1.0_pcm.zip",
+                    "download_sha256": "3d8d949e366e33c73d53e199d62aeafecd58c497e2a15d4b972fda8a18a03a11",
+                    "download_size": 6733,
+                    "download_url": "https://github.com/pointhi/kicad-color-schemes/releases/download/2021-12-05/com.github.pointhi.kicad-color-schemes.nord_v1.1_pcm.zip",
                     "install_size": 10342,
                     "kicad_version": "5.99",
                     "status": "stable",
-                    "version": "1.0"
+                    "version": "1.1"
                 }
             ]
         },
@@ -469,6 +442,41 @@
                     ],
                     "status": "testing",
                     "version": "0.2"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "web": "https://github.com/wykys"
+                },
+                "name": "Jan Vykydal"
+            },
+            "description": "Designed by wykys, Inspired by One Dark",
+            "description_full": "Designed by wykys, Inspired by One Dark",
+            "identifier": "com.github.pointhi.kicad-color-schemes.wdark",
+            "license": "CC0-1.0",
+            "maintainer": {
+                "contact": {
+                    "web": "https://github.com/pointhi/kicad-color-schemes/"
+                },
+                "name": "Thomas Pointhuber"
+            },
+            "name": "wDark Theme",
+            "resources": {
+                "Github": "https://github.com/pointhi/kicad-color-schemes"
+            },
+            "type": "colortheme",
+            "versions": [
+                {
+                    "download_sha256": "9e58f7e6032dd40221dc80817dc992f233eba1858d590104c3445d41abcc136a",
+                    "download_size": 4289,
+                    "download_url": "https://github.com/pointhi/kicad-color-schemes/releases/download/2021-12-05/com.github.pointhi.kicad-color-schemes.wdark_v1.0_pcm.zip",
+                    "install_size": 5490,
+                    "kicad_version": "5.99",
+                    "status": "stable",
+                    "version": "1.0"
                 }
             ]
         }
