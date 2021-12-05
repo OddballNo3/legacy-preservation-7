@@ -298,12 +298,13 @@
                 "name": "Dawid Cis\u0142o"
             },
             "description": "Symbol and Footprint library focused on improving schematic and PCB readability and aesthetics, mainly intended for hobbyist use",
-            "description_full": "Current version: 2.0\n\nYou need to manually update the library tables in the Library Manager in order to use this library. Refer to the GitHub link below.\n\nAKL started as a modification of the KiCAD library, where select footprints received new silkscreen markings helpful during hand-assembly. The list of footprints that have been modified and added has been greatly expanded, along with brand new footprints and footprint libraries. Double-layer silkscreen variants have been added where symbols have additional information on the bottom silkscreen layer for easier troubleshooting.\nAlternate KiCAD Library now contains massive symbol library (over 20 000 symbols as of version 2.0) with Diodes, Transistors, SCRs and Optocouplers. Each symbol is a separate orderable part number (example 1N4001, 1N4002, 1N4003 etc.), each has pre-assigned footprint and a datasheet link.",
+            "description_full": "Current version: 2.1\n\nYou need to manually update the library tables in the Library Manager if you are installing AKL for the first time. No need to change library tables if you are updating from AKL V2.0. Refer to the links below for documentation and installation instructions.\n\nAKL started as a modification of the KiCAD library, where select footprints received new silkscreen markings helpful during hand-assembly. The list of footprints that have been modified and added has been greatly expanded, along with brand new footprints and footprint libraries. Double-layer silkscreen variants have been added where symbols have additional information on the bottom silkscreen layer for easier troubleshooting.\nAlternate KiCAD Library now contains massive symbol library (over 20 000 symbols as of version 2) with Diodes, Transistors, SCRs and Optocouplers. Each symbol is a separate orderable part number (example 1N4001, 1N4002, 1N4003 etc.), each has pre-assigned footprint and a datasheet link.",
             "identifier": "com.github.dawidcislo.alternate-kicad-library",
             "license": "CC-BY-SA",
             "name": "Alternate Kicad Library",
             "resources": {
-                "Github": "https://github.com/DawidCislo/Alternate-KiCad-Library"
+                "Github": "https://github.com/DawidCislo/Alternate-KiCad-Library",
+                "KiCad forum": "https://forum.kicad.info/t/alternate-kicad-library-2-0/32096"
             },
             "tags": [
                 "footprints",
@@ -311,6 +312,15 @@
             ],
             "type": "library",
             "versions": [
+                {
+                    "download_sha256": "dc07a18ece7a8df203229999b13efe2f0f8e15abf1b07ea507deefe760d5de8b",
+                    "download_size": 15031216,
+                    "download_url": "https://github.com/DawidCislo/Alternate-KiCad-Library/releases/download/v2.1/com_github_alternate_kicad_library.zip",
+                    "install_size": 67073607,
+                    "kicad_version": "6.0",
+                    "status": "stable",
+                    "version": "2.1"
+                },
                 {
                     "download_sha256": "9263e7d394912f06baa1d33180e59bf10a75086ad683abf31d65581c8f2f16e2",
                     "download_size": 10872186,
