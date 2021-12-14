@@ -489,6 +489,81 @@
                     "version": "1.0"
                 }
             ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {},
+                "name": "franzee"
+            },
+            "description": "Generic international symbols, intended as building blocks and for SPICE simulation.",
+            "description_full": "Generic symbols mostly compatible with IEC/IEEE/ANSI/GOST/DIN/EN/GB standards, intended for SPICE simulation and as building blocks for fully specified symbols. Includes ANSI/IEEE Std 315 zigzag/curved/looped resistor/capacitor/inductor symbols and distinctive shape logic symbols that match the corresponding IEC (uniform shape) symbols.\nRecommended Schematic Setup: default line width and wire thickness 0.254\u202fmm (10\u202fmil), text size and grid 2.54\u202fmm (100\u202fmil), automatically place symbol fields unchecked.",
+            "identifier": "com.gitlab.franzee.kicad-addons.generic",
+            "license": "CC0-1.0",
+            "name": "Generic Symbol Library",
+            "resources": {
+                "Repository": "https://gitlab.com/franzee/kicad-addons/"
+            },
+            "tags": [
+                "symbols",
+                "generic",
+                "international",
+                "simulation",
+                "spice",
+                "iec",
+                "ieee",
+                "ansi",
+                "en"
+            ],
+            "type": "library",
+            "versions": [
+                {
+                    "download_sha256": "c42ef2f91c88de390af277d2cc017e285de8daa42495bcd996e6223e4caf5927",
+                    "download_size": 14725,
+                    "download_url": "https://gitlab.com/franzee/kicad-addons/-/raw/main/kicad-generic-symbols-0.5.99.zip",
+                    "install_size": 309984,
+                    "kicad_version": "6.0",
+                    "status": "testing",
+                    "version": "0.5.99"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {},
+                "name": "franzee"
+            },
+            "description": "Generic Elektuur style symbols, primarily intended for circuit diagrams used for documentation and SPICE simulation.",
+            "description_full": "Elektuur style symbols as introduced in the later 1970s (until the early 1990s when they became more angular).\nThe symbol sizes have been increased by 1.6\u202f% (2\u202fmm grid to 80\u202fmil grid) and the pins realigned to a 2.54\u202fmm (100\u202fmil) grid.\nRecommended Schematic Setup: default line width and wire thickness 0.254\u202fmm (10\u202fmil), junction dot size Small (40\u202fmil), text size 1.27\u202fmm (50\u202fmil), grid 2.54\u202fmm (100\u202fmil), automatically place symbol fields unchecked.",
+            "identifier": "com.gitlab.franzee.kicad-addons.elektuur",
+            "license": "CC0-1.0",
+            "name": "Elektuur Style Symbol Library",
+            "resources": {
+                "Repository": "https://gitlab.com/franzee/kicad-addons/"
+            },
+            "tags": [
+                "elektuur",
+                "elektor",
+                "symbols",
+                "generic",
+                "documentation",
+                "simulation",
+                "spice",
+                "ngspice"
+            ],
+            "type": "library",
+            "versions": [
+                {
+                    "download_sha256": "f01aff172b1b19dfe4788d27ce8ce5d3ff1900e6db807db26f7f3b5a7a8ed157",
+                    "download_size": 13155,
+                    "download_url": "https://gitlab.com/franzee/kicad-addons/-/raw/main/kicad-elektuur-symbols-0.5.99.zip",
+                    "install_size": 182709,
+                    "kicad_version": "6.0",
+                    "status": "testing",
+                    "version": "0.5.99"
+                }
+            ]
         }
     ]
 }
