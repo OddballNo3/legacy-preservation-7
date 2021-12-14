@@ -564,6 +564,45 @@
                     "version": "0.5.99"
                 }
             ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "email": "perigoso@riseup.net"
+                },
+                "name": "Rafael Silva (perigoso)"
+            },
+            "description": "Kicad symbol and footprint library for input device related components.",
+            "description_full": "This package contains footprints and symbols for input device related components like optical tracking sensors and switches.",
+            "identifier": "com.github.openinput-fw.openinput-kicad-library",
+            "license": "CC-BY-4.0",
+            "name": "openinput library",
+            "resources": {
+                "Github": "https://github.com/openinput-fw/openinput-kicad-library"
+            },
+            "tags": [
+                "footprint",
+                "library",
+                "mouse",
+                "gaming",
+                "optical",
+                "tracking",
+                "sensor",
+                "input-device"
+            ],
+            "type": "library",
+            "versions": [
+                {
+                    "download_sha256": "f5d2e1288972be83dba7128aa36f08a22e0636d57eed62b0bea12bda5562f4dd",
+                    "download_size": 1697232,
+                    "download_url": "https://github.com/openinput-fw/openinput-kicad-library/releases/download/v0.1/openinput-kicad-library.zip",
+                    "install_size": 7025552,
+                    "kicad_version": "6.0",
+                    "status": "development",
+                    "version": "0.1"
+                }
+            ]
         }
     ]
 }
