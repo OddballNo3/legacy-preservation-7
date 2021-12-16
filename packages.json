@@ -579,7 +579,8 @@
             "license": "CC-BY-4.0",
             "name": "openinput library",
             "resources": {
-                "Github": "https://github.com/openinput-fw/openinput-kicad-library"
+                "donate": "https://opencollective.com/openinput",
+                "github": "https://github.com/openinput-fw/openinput-kicad-library"
             },
             "tags": [
                 "footprint",
@@ -594,13 +595,13 @@
             "type": "library",
             "versions": [
                 {
-                    "download_sha256": "f5d2e1288972be83dba7128aa36f08a22e0636d57eed62b0bea12bda5562f4dd",
-                    "download_size": 1697232,
-                    "download_url": "https://github.com/openinput-fw/openinput-kicad-library/releases/download/v0.1/openinput-kicad-library.zip",
-                    "install_size": 7025552,
+                    "download_sha256": "89b2355a96bb0cf2384861db083c9e9d51f0072c96e9ab4dba82c1e2eb2b6b73",
+                    "download_size": 1697328,
+                    "download_url": "https://github.com/openinput-fw/openinput-kicad-library/releases/download/v0.2/openinput-kicad-library.zip",
+                    "install_size": 7028937,
                     "kicad_version": "6.0",
-                    "status": "development",
-                    "version": "0.1"
+                    "status": "testing",
+                    "version": "0.2"
                 }
             ]
         }
