@@ -511,7 +511,7 @@
                 "name": "franzee"
             },
             "description": "Generic international symbols, intended as building blocks and for SPICE simulation.",
-            "description_full": "Generic symbols mostly compatible with IEC/IEEE/ANSI/GOST/DIN/EN/GB standards, intended for SPICE simulation and as building blocks for fully specified symbols. Includes ANSI/IEEE Std 315 zigzag/curved/looped resistor/capacitor/inductor symbols and distinctive shape logic symbols that match the corresponding IEC (uniform shape) symbols.\nRecommended Schematic Setup: default line width and wire thickness 0.254\u202fmm (10\u202fmil), text size and grid 2.54\u202fmm (100\u202fmil), automatically place symbol fields unchecked.",
+            "description_full": "Generic symbols mostly compatible with IEC/IEEE/ANSI/GOST/DIN/EN/GB standards, intended for SPICE simulation and as building blocks for fully specified symbols. Includes ANSI/IEEE Std 315 zigzag/curved/looped resistor/capacitor/inductor symbols and distinctive shape logic symbols that match the corresponding IEC (uniform shape) symbols.\nRecommended Schematic Setup: default line width and wire thickness 0.254\u202fmm (10\u202fmil), text size and grid 2.54\u202fmm (100\u202fmil), automatically place symbol fields unchecked.\nLibrary Path:\n${KICAD6_3RD_PARTY}/symbols/com_gitlab_franzee_kicad-addons_generic/Generic.kicad_sym\n${KICAD6_3RD_PARTY}/symbols/com_gitlab_franzee_kicad-addons_generic/Generic-50.kicad_sym",
             "identifier": "com.gitlab.franzee.kicad-addons.generic",
             "license": "CC0-1.0",
             "name": "Generic Symbol Library",
@@ -532,13 +532,13 @@
             "type": "library",
             "versions": [
                 {
-                    "download_sha256": "c42ef2f91c88de390af277d2cc017e285de8daa42495bcd996e6223e4caf5927",
-                    "download_size": 14725,
-                    "download_url": "https://gitlab.com/franzee/kicad-addons/-/raw/main/kicad-generic-symbols-0.5.99.zip",
-                    "install_size": 309984,
+                    "download_sha256": "bd27deb63661a0feb533ae5aa84f3303ca609f50214d0d6ba39cd93dae922587",
+                    "download_size": 14796,
+                    "download_url": "https://gitlab.com/franzee/kicad-addons/-/raw/main/kicad-generic-symbols-0.6.0.zip",
+                    "install_size": 310177,
                     "kicad_version": "6.0",
-                    "status": "testing",
-                    "version": "0.5.99"
+                    "status": "stable",
+                    "version": "0.6.0"
                 }
             ]
         },
@@ -549,7 +549,7 @@
                 "name": "franzee"
             },
             "description": "Generic Elektuur style symbols, primarily intended for circuit diagrams used for documentation and SPICE simulation.",
-            "description_full": "Elektuur style symbols as introduced in the later 1970s (until the early 1990s when they became more angular).\nThe symbol sizes have been increased by 1.6\u202f% (2\u202fmm grid to 80\u202fmil grid) and the pins realigned to a 2.54\u202fmm (100\u202fmil) grid.\nRecommended Schematic Setup: default line width and wire thickness 0.254\u202fmm (10\u202fmil), junction dot size Small (40\u202fmil), text size 1.27\u202fmm (50\u202fmil), grid 2.54\u202fmm (100\u202fmil), automatically place symbol fields unchecked.",
+            "description_full": "Elektuur style symbols as introduced in the later 1970s (until the early 1990s when they became more angular).\nThe symbol sizes have been increased by 1.6\u202f% (2\u202fmm grid to 80\u202fmil grid) and the pins realigned to a 2.54\u202fmm (100\u202fmil) grid.\nRecommended Schematic Setup: default line width and wire thickness 0.254\u202fmm (10\u202fmil), junction dot size Small (40\u202fmil), text size 1.27\u202fmm (50\u202fmil), grid 2.54\u202fmm (100\u202fmil), automatically place symbol fields unchecked.\nLibrary Path:\n${KICAD6_3RD_PARTY}/symbols/com_gitlab_franzee_kicad-addons_elektuur/Elektuur.kicad_sym",
             "identifier": "com.gitlab.franzee.kicad-addons.elektuur",
             "license": "CC0-1.0",
             "name": "Elektuur Style Symbol Library",
@@ -569,13 +569,13 @@
             "type": "library",
             "versions": [
                 {
-                    "download_sha256": "f01aff172b1b19dfe4788d27ce8ce5d3ff1900e6db807db26f7f3b5a7a8ed157",
-                    "download_size": 13155,
-                    "download_url": "https://gitlab.com/franzee/kicad-addons/-/raw/main/kicad-elektuur-symbols-0.5.99.zip",
-                    "install_size": 182709,
+                    "download_sha256": "48522006cfa20920d6ddedd96ef73ea2453ab3e94059a16437ce11628d66e2df",
+                    "download_size": 15962,
+                    "download_url": "https://gitlab.com/franzee/kicad-addons/-/raw/main/kicad-elektuur-symbols-0.6.0.zip",
+                    "install_size": 232723,
                     "kicad_version": "6.0",
-                    "status": "testing",
-                    "version": "0.5.99"
+                    "status": "stable",
+                    "version": "0.6.0"
                 }
             ]
         },
@@ -651,6 +651,84 @@
                     "kicad_version": "6",
                     "status": "stable",
                     "version": "1.0"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "github": "https://github.com/yaqwsx",
+                    "twitter": "https://twitter.com/yaqwsx_cz",
+                    "web": "https://honzamrazek.cz"
+                },
+                "name": "Jan Mr\u00e1zek"
+            },
+            "description": "Automation for KiCAD",
+            "description_full": "KiKit is a Python library, KiCAD plugin and a CLI tool to automate several tasks in a standard KiCAD workflow like:\n\u2022 panelization of both, regular and oddly shaped, boards\n\u2022 automated exporting manufacturing data based on manufacturer presets\n\u2022 multi-board project in KiCAD\n\u2022 building board presentation pages\n\u2022 making 3D-printed solder stencils\n\u2022 and more",
+            "identifier": "com.github.yaqwsx.kikit",
+            "license": "MIT",
+            "maintainer": {
+                "contact": {
+                    "github": "https://github.com/yaqwsx",
+                    "twitter": "https://twitter.com/yaqwsx_cz",
+                    "web": "https://honzamrazek.cz"
+                },
+                "name": "Jan Mr\u00e1zek"
+            },
+            "name": "KiKit",
+            "resources": {
+                "homepage": "https://github.com/yaqwsx/KiKit"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "9e096fdad4fa127ffdcae9ff8497b96c2395a4bde893c7e8ad6b5fe6c9f2f0eb",
+                    "download_size": 9533,
+                    "download_url": "https://github.com/yaqwsx/KiKit/releases/download/v1.0.0/pcm-kikit.zip",
+                    "install_size": 10535,
+                    "kicad_version": "6.0",
+                    "status": "stable",
+                    "version": "1.0.0"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "github": "https://github.com/yaqwsx",
+                    "twitter": "https://twitter.com/yaqwsx_cz",
+                    "web": "https://honzamrazek.cz"
+                },
+                "name": "Jan Mr\u00e1zek"
+            },
+            "description": "A footprint and schematic library for KiKit annotations.",
+            "description_full": "KiKit uses these symbols a footprints to annotate your boards (e.g., to place a tab in a panel).",
+            "identifier": "com.github.yaqwsx.kikit-library",
+            "license": "MIT",
+            "maintainer": {
+                "contact": {
+                    "github": "https://github.com/yaqwsx",
+                    "twitter": "https://twitter.com/yaqwsx_cz",
+                    "web": "https://honzamrazek.cz"
+                },
+                "name": "Jan Mr\u00e1zek"
+            },
+            "name": "KiKit Library",
+            "resources": {
+                "homepage": "https://github.com/yaqwsx/KiKit"
+            },
+            "type": "library",
+            "versions": [
+                {
+                    "download_sha256": "29422a7a530d68ec3a614a7a8043779bb05e8ed0d9d9e6e9f843e26d3f623aa2",
+                    "download_size": 11223,
+                    "download_url": "https://github.com/yaqwsx/KiKit/releases/download/v1.0.0/pcm-kikit-lib.zip",
+                    "install_size": 14938,
+                    "kicad_version": "6.0",
+                    "status": "stable",
+                    "version": "1.0.0"
                 }
             ]
         }
