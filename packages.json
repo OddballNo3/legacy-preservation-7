@@ -279,6 +279,15 @@
             "type": "library",
             "versions": [
                 {
+                    "download_sha256": "c41b508729af4c6af01278608d46cb9919f80de25753e815d8931818a2d43deb",
+                    "download_size": 7484387,
+                    "download_url": "https://github.com/perigoso/keyswitch-kicad-library/releases/download/v2.1/keyswitch-kicad-library.zip",
+                    "install_size": 35931926,
+                    "kicad_version": "5.1",
+                    "status": "stable",
+                    "version": "2.1"
+                },
+                {
                     "download_sha256": "f7fa2644396392addcbeb35b6e0cde6152fb547d545fe475ecd770fc04c83fab",
                     "download_size": 6811278,
                     "download_url": "https://github.com/perigoso/keyswitch-kicad-library/releases/download/v2.0/keyswitch-kicad-library.zip",
