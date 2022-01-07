@@ -578,6 +578,15 @@
             "type": "library",
             "versions": [
                 {
+                    "download_sha256": "79f85c6dd2480f50fe614af088ecbd8e0215cf8a259b1275ad359b00a178a2f6",
+                    "download_size": 17465,
+                    "download_url": "https://gitlab.com/franzee/kicad-addons/-/raw/main/kicad-elektuur-symbols-0.6.2.zip",
+                    "install_size": 264733,
+                    "kicad_version": "6.0",
+                    "status": "stable",
+                    "version": "0.6.2"
+                },
+                {
                     "download_sha256": "48522006cfa20920d6ddedd96ef73ea2453ab3e94059a16437ce11628d66e2df",
                     "download_size": 15962,
                     "download_url": "https://gitlab.com/franzee/kicad-addons/-/raw/main/kicad-elektuur-symbols-0.6.0.zip",
