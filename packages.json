@@ -788,6 +788,44 @@
                     "version": "1.0.0"
                 }
             ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "github": "https://github.com/MitjaNemec"
+                },
+                "name": "Mitja Nemec"
+            },
+            "description": "Archive 3D Models",
+            "description_full": "Copy footprint models to the project local subfolder and remap all the links within the used footprints",
+            "identifier": "com.github.MitjaNemec.Archive3DModels",
+            "license": "GPL-2.0",
+            "name": "Archive3DModels",
+            "resources": {
+                "homepage": "https://github.com/MitjaNemec/Archive3DModels"
+            },
+            "tags": [
+                "pcbnew",
+                "models"
+            ],
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "c6823cc0fe4d28131400383aba1f1745cc580537517f9151d7fc918d2e36d25e",
+                    "download_size": 14985,
+                    "download_url": "https://github.com/MitjaNemec/Archive3DModels/releases/download/1.0.0/Archive3DModels-1.0.0-pcm.zip",
+                    "install_size": 30383,
+                    "kicad_version": "6.0",
+                    "platforms": [
+                        "linux",
+                        "macos",
+                        "windows"
+                    ],
+                    "status": "stable",
+                    "version": "1.0.0"
+                }
+            ]
         }
     ]
 }
