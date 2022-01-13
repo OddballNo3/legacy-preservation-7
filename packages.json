@@ -826,6 +826,45 @@
                     "version": "1.0.1"
                 }
             ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "github": "https://github.com/aislerhq",
+                    "twitter": "https://twitter.com/aislerhq",
+                    "web": "https://aisler.net"
+                },
+                "name": "AISLER B.V."
+            },
+            "description": "Push your layout to AISLER with just one click for instant Powerful Prototyping",
+            "description_full": "Want to use Powerful Prototyping or Amazing Assembly from AISLER? This plugin will provide you with a convenient one-click push to our service.\nWhen you click the AISLER Push-Button we will export your project's\n\u2022 Gerber Files in the right format, so that production will run ultra-smooth\n\u2022 IPC-Netlist-File to enable Smart Tests for production so that you get feedback down to the tiniest trace on how to improve your design for production\n\u2022 BOM-file to import all components you have already assigned in your project\n\u2022 P'n'P-file to get your project ready for assembly\nOnce the upload (which will only take a couple of seconds) is complete you can place your order within less than one minute. If you iterate on your design and click the push button again, we will make sure your project is only stored as a new revision on our server.\nAbout AISLER:\nAISLER makes hardware less hard by providing simple electronics manufacturing for everyone. We are based in Europe and focus on amazingly affordable prices, super swift delivery and outstanding customer support. We are KiCad Platinum Sponsor as we donate a significant amount of our revenues made from KiCad designs back to the project.",
+            "identifier": "com.github.aislerhq.PushForKiCad",
+            "license": "MIT",
+            "maintainer": {
+                "contact": {
+                    "github": "https://github.com/aislerhq",
+                    "twitter": "https://twitter.com/aislerhq",
+                    "web": "https://aisler.net"
+                },
+                "name": "AISLER B.V."
+            },
+            "name": "AISLER Push for KiCad",
+            "resources": {
+                "homepage": "https://github.com/aislerhq/PushForKiCad"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "e24f8a00e11434f0bbe5692fea24514b5dc0330a4d29a680660bc92268eb6ed6",
+                    "download_size": 11965,
+                    "download_url": "https://github.com/aislerhq/PushForKiCad/releases/download/0.1.3/PushForKiCad-0.1.3-pcm.zip",
+                    "install_size": 17667,
+                    "kicad_version": "6.00",
+                    "status": "testing",
+                    "version": "0.1.3"
+                }
+            ]
         }
     ]
 }
