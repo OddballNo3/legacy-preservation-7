@@ -865,6 +865,45 @@
                     "version": "0.1.3"
                 }
             ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "github": "https://github.com/MitjaNemec"
+                },
+                "name": "Mitja Nemec"
+            },
+            "description": "Place Footprints",
+            "description_full": "Arrange sequentially numbered footprints or footprints from multiple hierachical sheets in linear, circular or matrix arrangement. This plugin works on footprints already present in the layout, so that layout and schematics stay in sync.\nThe placement of footprints from multiple hierarchical sheets works well together with ReplicateLayout plugin",
+            "identifier": "com.github.MitjaNemec.PlaceFootprints",
+            "license": "GPL-2.0",
+            "name": "PlaceFootprints",
+            "resources": {
+                "homepage": "https://github.com/MitjaNemec/PlaceFootprints"
+            },
+            "tags": [
+                "pcbnew",
+                "footprints",
+                "arrange"
+            ],
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "a0f9cc1bad02b326daa6f29bbdd54f2ba1725426e89871a8cb23d629b42bb778",
+                    "download_size": 19370,
+                    "download_url": "https://github.com/MitjaNemec/PlaceFootprints/releases/download/1.0.0/PlaceFootprints-1.0.0-pcm.zip",
+                    "install_size": 64800,
+                    "kicad_version": "6.0",
+                    "platforms": [
+                        "linux",
+                        "macos",
+                        "windows"
+                    ],
+                    "status": "stable",
+                    "version": "1.0.0"
+                }
+            ]
         }
     ]
 }
