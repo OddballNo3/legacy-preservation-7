@@ -874,11 +874,11 @@
                 },
                 "name": "Mitja Nemec"
             },
-            "description": "Place Footprints",
-            "description_full": "Arrange sequentially numbered footprints or footprints from multiple hierachical sheets in linear, circular or matrix arrangement. This plugin works on footprints already present in the layout, so that layout and schematics stay in sync.\nThe placement of footprints from multiple hierarchical sheets works well together with ReplicateLayout plugin",
+            "description": "Arrange footprints on a line, circle or grid.",
+            "description_full": "Arrange sequentially numbered footprints or footprints from multiple hierarchical sheets in linear, circular or matrix arrangement. This plugin works on footprints already present in the layout, so that layout and schematics stay in sync.\nThe placement of footprints from multiple hierarchical sheets works well together with ReplicateLayout plugin",
             "identifier": "com.github.MitjaNemec.PlaceFootprints",
             "license": "GPL-2.0",
-            "name": "PlaceFootprints",
+            "name": "Place Footprints",
             "resources": {
                 "homepage": "https://github.com/MitjaNemec/PlaceFootprints"
             },
@@ -889,6 +889,21 @@
             ],
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "d0eb20aba979c0f02c74c5877aeda261c6bfb972309ef75b5801edc1538b1ba8",
+                    "download_size": 20287,
+                    "download_url": "https://github.com/MitjaNemec/PlaceFootprints/releases/download/1.1.0/PlaceFootprints-1.1.0-pcm.zip",
+                    "install_size": 69525,
+                    "kicad_version": "6.0",
+                    "kicad_version_max": "6.1",
+                    "platforms": [
+                        "linux",
+                        "macos",
+                        "windows"
+                    ],
+                    "status": "stable",
+                    "version": "1.1.0"
+                },
                 {
                     "download_sha256": "a0f9cc1bad02b326daa6f29bbdd54f2ba1725426e89871a8cb23d629b42bb778",
                     "download_size": 19370,
