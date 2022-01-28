@@ -662,13 +662,13 @@
             "type": "colortheme",
             "versions": [
                 {
-                    "download_sha256": "882ca0b166fedd9247b77288a78e80e6f01fd65989f82035172468f47f5d068b",
+                    "download_sha256": "637ea8efe153cc64380c7e8bf78b92d65f80c901c234dc4d0229cf8dc55b94df",
                     "download_size": 12915,
-                    "download_url": "https://github.com/AlexanderBrevig/kicad-gruvbox-theme/releases/download/v1.0/Gruvbox_v1.0.zip",
+                    "download_url": "https://github.com/AlexanderBrevig/kicad-gruvbox-theme/releases/download/v1.1/Gruvbox_v1.1.zip",
                     "install_size": 21285,
                     "kicad_version": "6",
                     "status": "stable",
-                    "version": "1.0"
+                    "version": "1.1"
                 }
             ]
         },
