@@ -627,6 +627,15 @@
             "type": "library",
             "versions": [
                 {
+                    "download_sha256": "8d7329d5607345108043455bc87e9f7f56a742e08b47ef070ded0a06aae64d75",
+                    "download_size": 1697322,
+                    "download_url": "https://github.com/openinput-fw/openinput-kicad-library/releases/download/v0.3/openinput-kicad-library.zip",
+                    "install_size": 7028930,
+                    "kicad_version": "6.0",
+                    "status": "testing",
+                    "version": "0.3"
+                },
+                {
                     "download_sha256": "89b2355a96bb0cf2384861db083c9e9d51f0072c96e9ab4dba82c1e2eb2b6b73",
                     "download_size": 1697328,
                     "download_url": "https://github.com/openinput-fw/openinput-kicad-library/releases/download/v0.2/openinput-kicad-library.zip",
@@ -797,11 +806,11 @@
                 },
                 "name": "Mitja Nemec"
             },
-            "description": "Archive 3D Models",
-            "description_full": "Copy footprint models to the project local subfolder and remap all the links within the used footprints",
+            "description": "copies 3D models to the project local subfolder",
+            "description_full": "Copies footprint models to the project local subfolder and remaps all the links within the used footprints.\n !!! Warning! If you update the footprint the link between the footprint and 3D model will be reset. You'll need to re-run the plugin in order to remap the links. You can make the layout file completely independent if you also export the footprints to project local librarary via menu File/Export/Footprints to new library and update the footprint to refer to new library.",
             "identifier": "com.github.MitjaNemec.Archive3DModels",
             "license": "GPL-2.0",
-            "name": "Archive3DModels",
+            "name": "Archive 3D Models",
             "resources": {
                 "homepage": "https://github.com/MitjaNemec/Archive3DModels"
             },
@@ -811,6 +820,21 @@
             ],
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "2d959c77656e14ed8091872206f50525130b282a6ccdea237e73282b7ccb7d5e",
+                    "download_size": 15228,
+                    "download_url": "https://github.com/MitjaNemec/Archive3DModels/releases/download/1.0.2/Archive3DModels-1.0.2-pcm.zip",
+                    "install_size": 31140,
+                    "kicad_version": "6.0",
+                    "kicad_version_max": "6.1",
+                    "platforms": [
+                        "linux",
+                        "macos",
+                        "windows"
+                    ],
+                    "status": "stable",
+                    "version": "1.0.2"
+                },
                 {
                     "download_sha256": "ff312c082f92f35dbe093fba5ea9fe47ba1b7d0d89be1b74f87e5e32836193fd",
                     "download_size": 15059,
@@ -889,6 +913,21 @@
             ],
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "865c90ab6229f9c41de4e7976fc1d5574dceed2b09434ba396fce4c301b59673",
+                    "download_size": 20705,
+                    "download_url": "https://github.com/MitjaNemec/PlaceFootprints/releases/download/1.2.1/PlaceFootprints-1.2.1-pcm.zip",
+                    "install_size": 73815,
+                    "kicad_version": "6.0",
+                    "kicad_version_max": "6.1",
+                    "platforms": [
+                        "linux",
+                        "macos",
+                        "windows"
+                    ],
+                    "status": "stable",
+                    "version": "1.2.1"
+                },
                 {
                     "download_sha256": "35671a87cbf43d812f7eefd3dc99c72f065e097511da54fff8cdbb7a52f0e60e",
                     "download_size": 20713,
@@ -989,6 +1028,20 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "a5611936044925d8a2730b3b3af882c9d5c356c4fc97da71da45007db3b8edd0",
+                    "download_size": 26775,
+                    "download_url": "https://github.com/MitjaNemec/ReplicateLayout/releases/download/1.0.3/ReplicateLayout-1.0.3-pcm.zip",
+                    "install_size": 89163,
+                    "kicad_version": "6.0",
+                    "platforms": [
+                        "linux",
+                        "macos",
+                        "windows"
+                    ],
+                    "status": "stable",
+                    "version": "1.0.3"
+                },
+                {
                     "download_sha256": "2c87066c7348842f32d4ca3208c1f6b33416d6ee1882a23744649cc0afb18546",
                     "download_size": 26702,
                     "download_url": "https://github.com/MitjaNemec/ReplicateLayout/releases/download/1.0.2/ReplicateLayout-1.0.2-pcm.zip",
@@ -1029,6 +1082,75 @@
                     ],
                     "status": "stable",
                     "version": "1.0.0"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "web": "https://mitxela.com"
+                },
+                "name": "mitxela"
+            },
+            "description": "A subdivision- and/or native arc-based track rounding plugin.",
+            "description_full": "Algorithmically smooth tracks in a predictable manner. Useful for flex PCBs, or just because it looks cool.",
+            "identifier": "com.github.mitxela.kicad-round-tracks",
+            "license": "Apache-2.0",
+            "name": "Round Tracks",
+            "resources": {
+                "homepage": "https://github.com/mitxela/kicad-round-tracks"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "0ee531e5f324e22af07df691d529848e36f9960c2e0cf9ce8d4da3c2bcf0cc21",
+                    "download_size": 14632,
+                    "download_url": "https://github.com/mitxela/kicad-round-tracks/releases/download/1.0/kicad-round-tracks-1.0.zip",
+                    "install_size": 29167,
+                    "kicad_version": "6.0",
+                    "platforms": [
+                        "linux",
+                        "macos",
+                        "windows"
+                    ],
+                    "status": "stable",
+                    "version": "1.0"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "web": "http://antonsavov.net"
+                },
+                "name": "Anton Savov"
+            },
+            "description": "Schematic theme that mimics Pen and Paper",
+            "description_full": "Dark ink for the symbols, blue ink for the wires and values, red ink for the labels, vibrant yellow for the selected objects. Use Lines for the grid!",
+            "identifier": "com.gitlab.antto.kicad-themes.hartia",
+            "license": "CC0-1.0",
+            "maintainer": {
+                "contact": {
+                    "web": "https://gitlab.com/antto/kicad-themes"
+                },
+                "name": "antto"
+            },
+            "name": "Hartia Theme",
+            "resources": {
+                "homepage": "https://gitlab.com/antto/kicad-themes"
+            },
+            "type": "colortheme",
+            "versions": [
+                {
+                    "download_sha256": "12be4d6f0b2c2056ed363db94ee8c20b1d4a7e51243f035b85cbc8255746b439",
+                    "download_size": 9387,
+                    "download_url": "https://gitlab.com/antto/kicad-themes/-/raw/main/hartia/com.gitlab.antto.kicad-themes.hartia.zip",
+                    "install_size": 14877,
+                    "kicad_version": "6.0",
+                    "status": "stable",
+                    "version": "1.1"
                 }
             ]
         }
