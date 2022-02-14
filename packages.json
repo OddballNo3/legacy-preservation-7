@@ -1104,10 +1104,10 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "0ee531e5f324e22af07df691d529848e36f9960c2e0cf9ce8d4da3c2bcf0cc21",
-                    "download_size": 14632,
-                    "download_url": "https://github.com/mitxela/kicad-round-tracks/releases/download/1.0/kicad-round-tracks-1.0.zip",
-                    "install_size": 29167,
+                    "download_sha256": "3ac65b3be5f1acd3e56583846d49b19ff425ed0a03154c775f4d655cd30fbdcc",
+                    "download_size": 14742,
+                    "download_url": "https://github.com/mitxela/kicad-round-tracks/releases/download/1.1/kicad-round-tracks-1.1.zip",
+                    "install_size": 29430,
                     "kicad_version": "6.0",
                     "platforms": [
                         "linux",
@@ -1115,7 +1115,7 @@
                         "windows"
                     ],
                     "status": "stable",
-                    "version": "1.0"
+                    "version": "1.1"
                 }
             ]
         },
