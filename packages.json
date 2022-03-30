@@ -567,7 +567,7 @@
                 "name": "franzee"
             },
             "description": "Generic Elektuur style symbols, primarily intended for circuit diagrams used for documentation and SPICE simulation.",
-            "description_full": "Elektuur style symbols as introduced in the later 1970s (until the early 1990s when they became more angular).\nThe symbol sizes have been increased by 1.6\u202f% (2\u202fmm grid to 80\u202fmil grid) and the pins realigned to a 2.54\u202fmm (100\u202fmil) grid.\nRecommended Schematic Setup: default line width and wire thickness 0.254\u202fmm (10\u202fmil), junction dot size Small (40\u202fmil), text size 1.27\u202fmm (50\u202fmil), grid 2.54\u202fmm (100\u202fmil), automatically place symbol fields unchecked.\nLibrary Path:\n${KICAD6_3RD_PARTY}/symbols/com_gitlab_franzee_kicad-addons_elektuur/Elektuur.kicad_sym",
+            "description_full": "Elektuur style symbols as introduced in the later 1970s (until the early 1990s when they became more angular).\nThe symbol sizes have been increased by 1.6\u202f% (2\u202fmm grid to 80\u202fmil grid) and the pins realigned to a 2.54\u202fmm (100\u202fmil) grid.\nRecommended Schematic Setup: default line width and wire thickness 0.254\u202fmm (10\u202fmil), junction dot size Small (40\u202fmil), text size 1.27\u202fmm (50\u202fmil), grid 2.54\u202fmm (100\u202fmil), automatically place symbol fields unchecked.\nLibrary Paths:\n${KICAD6_3RD_PARTY}/symbols/com_gitlab_franzee_kicad-addons_elektuur/Elektuur.kicad_sym\n${KICAD6_3RD_PARTY}/footprints/com_gitlab_franzee_kicad-addons_elektuur/Elektuur.pretty",
             "identifier": "com.gitlab.franzee.kicad-addons.elektuur",
             "license": "CC0-1.0",
             "name": "Elektuur Style Symbol Library",
@@ -582,10 +582,20 @@
                 "documentation",
                 "simulation",
                 "spice",
-                "ngspice"
+                "ngspice",
+                "footprints"
             ],
             "type": "library",
             "versions": [
+                {
+                    "download_sha256": "7eb3c5709f700f81dc34847c21efe4e71aa6ee99b8be0cec6ec7eaefd6c53b72",
+                    "download_size": 77609,
+                    "download_url": "https://gitlab.com/franzee/kicad-addons/-/raw/main/kicad-elektuur-symbols-0.6.3.zip",
+                    "install_size": 367469,
+                    "kicad_version": "6.0",
+                    "status": "stable",
+                    "version": "0.6.3"
+                },
                 {
                     "download_sha256": "79f85c6dd2480f50fe614af088ecbd8e0215cf8a259b1275ad359b00a178a2f6",
                     "download_size": 17465,
@@ -719,13 +729,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "8219e654e7592c74acb23bd877ff305d28f67b64eda7c14993e189f71304813c",
-                    "download_size": 9535,
-                    "download_url": "https://github.com/yaqwsx/KiKit/releases/download/v1.0.3/pcm-kikit.zip",
-                    "install_size": 10535,
+                    "download_sha256": "81c7da30a506557913456e6b9dc66966c45402ef678b2b0e78fc61ad4dbe3a1a",
+                    "download_size": 9545,
+                    "download_url": "https://github.com/yaqwsx/KiKit/releases/download/v1.0.4/pcm-kikit.zip",
+                    "install_size": 10578,
                     "kicad_version": "6.0",
                     "status": "stable",
-                    "version": "1.0.3"
+                    "version": "1.0.4"
                 }
             ]
         },
@@ -758,13 +768,13 @@
             "type": "library",
             "versions": [
                 {
-                    "download_sha256": "cfe22ce85cdc88f5dc61eae92578d2f4ae64e8a03018f7d9bd9deabcdf636b98",
+                    "download_sha256": "493c392ba408d000ef09c1688d90db93f386198dd88a09326837f050f48bd5cd",
                     "download_size": 11224,
-                    "download_url": "https://github.com/yaqwsx/KiKit/releases/download/v1.0.3/pcm-kikit-lib.zip",
-                    "install_size": 14938,
+                    "download_url": "https://github.com/yaqwsx/KiKit/releases/download/v1.0.4/pcm-kikit-lib.zip",
+                    "install_size": 14939,
                     "kicad_version": "6.0",
                     "status": "stable",
-                    "version": "1.0.3"
+                    "version": "1.0.4"
                 }
             ]
         },
@@ -1227,6 +1237,43 @@
                     "kicad_version": "6.0",
                     "status": "stable",
                     "version": "1.1"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {},
+                "name": "franzee"
+            },
+            "description": "Plugin to modify boards to have octagonal looking pads and vias.",
+            "description_full": "Creates octagonal filleted pads and vias by modifying them and/or adding zones, similar to how teardrops work. The PCB needs to be prepared first with\nTools \u2192 Cleanup Tracks &amp; Vias\u2026 \u2192 \u2612 Merge co-linear tracks\nClicking the Oktizer tool button or choosing\nTools \u2192 External Plugins\u2026 \u2192 Oktizer\nmodifies the selected pads and vias, or all round and rectangular PTH pads and vias if there is no selection.",
+            "identifier": "com.gitlab.franzee.kicad-addons.oktizer",
+            "license": "CC0-1.0",
+            "name": "Oktizer Action Plugin",
+            "resources": {
+                "Repository": "https://gitlab.com/franzee/kicad-addons/"
+            },
+            "tags": [
+                "octagon",
+                "action",
+                "plugin",
+                "python",
+                "pcb",
+                "pcbnew",
+                "elektuur",
+                "elektor"
+            ],
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "1bb9eb2d4aa4b9ec8952f1ae5a39b2fbbcfb7552a4849f72e77ead6e4ec8a58d",
+                    "download_size": 7145,
+                    "download_url": "https://gitlab.com/franzee/kicad-addons/-/raw/main/kicad-oktizer-0.0.7.zip",
+                    "install_size": 22649,
+                    "kicad_version": "5.1",
+                    "status": "testing",
+                    "version": "0.0.7"
                 }
             ]
         }
