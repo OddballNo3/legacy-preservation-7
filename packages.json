@@ -1276,6 +1276,41 @@
                     "version": "0.0.7"
                 }
             ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "web": "https://www.pcbway.com"
+                },
+                "name": "PCBWay.com"
+            },
+            "description": "Start prototype and assembly by sending files to PCBWay.",
+            "description_full": "PCBWay Plug-in for Kicad\nIf you want to get prototype and assembly services of high-quality, click this plugin and you can achieve this goal with PCBWay in a very short time.\nUsing the combination of KiCad and PCBWay, you can achieve the followings:\n\n1. Upload Gerber files to PCBWay in seconds for production\n2. Use IPC-Netlist file to improve your design for production.\n3. Use Bom files to organize components information for assembly.\n4. Pick and Place-file.\n\nPCBWay is a Chinese company focused on the PCB industry, dedicated to reducing customers' worries by providing one-stop service. We have an extremely high production efficiency, ordinary PCBs only takes 24 hours to produce. And the material we use is TG 150-160 with the price as low as $5/10pcs. Meanwhile, PCBWay also offer remarkable after-sales service, which can solve any minor problems you may encounter. We are well-received among our customers, give us a chance and you will surely get a satisfactory result.",
+            "identifier": "com.github.pcbway.PCBWay-Plug-in-for-Kicad",
+            "license": "MIT",
+            "maintainer": {
+                "contact": {
+                    "web": "https://www.pcbway.com"
+                },
+                "name": "PCBWay.com"
+            },
+            "name": "PCBWay Plug-in for Kicad",
+            "resources": {
+                "homepage": "https://github.com/pcbway/PCBWay-Plug-in-for-Kicad"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "04edeecb93782c45cce7c24dd3a3456f2dcd8acf1c07a697fbd8163b902817d2",
+                    "download_size": 9972,
+                    "download_url": "https://github.com/pcbway/PCBWay-Plug-in-for-Kicad/releases/download/0.1.1/KiCadToPCBWay_v0.1.1.zip",
+                    "install_size": 16262,
+                    "kicad_version": "6.00",
+                    "status": "testing",
+                    "version": "0.1.1"
+                }
+            ]
         }
     ]
 }
