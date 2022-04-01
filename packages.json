@@ -1267,13 +1267,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "1bb9eb2d4aa4b9ec8952f1ae5a39b2fbbcfb7552a4849f72e77ead6e4ec8a58d",
-                    "download_size": 7145,
-                    "download_url": "https://gitlab.com/franzee/kicad-addons/-/raw/main/kicad-oktizer-0.0.7.zip",
-                    "install_size": 22649,
+                    "download_sha256": "2d07b8ebef7e9703926b0e4e54eecf7cd81d2b11027a628ce263777f3c212ef6",
+                    "download_size": 7962,
+                    "download_url": "https://gitlab.com/franzee/kicad-addons/-/raw/main/kicad-oktizer-0.0.8.zip",
+                    "install_size": 23529,
                     "kicad_version": "5.1",
-                    "status": "testing",
-                    "version": "0.0.7"
+                    "status": "stable",
+                    "version": "0.0.8"
                 }
             ]
         },
