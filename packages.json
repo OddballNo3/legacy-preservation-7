@@ -1311,6 +1311,46 @@
                     "version": "0.1.1"
                 }
             ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "github": "https://github.com/MitjaNemec"
+                },
+                "name": "Mitja Nemec"
+            },
+            "description": "The plugin can save and restore partial layout of footprints from one hierarchical sheet",
+            "description_full": "This plugin implements footprint modules or snippets feature. The plugin saves partial layout corresponding to footprints from one hirearchical sheet so that it can be restored in other projects. All projects have to use the same hierarchical sheet schematics. If the schematics has been edited, the plugin will refuse to restore the layout. So in projects where you need to change the schematics slightly, first restore the layout and then change the schematics.",
+            "identifier": "com.github.MitjaNemec.SaveRestoreLayout",
+            "license": "GPL-2.0",
+            "name": "Save/Restore Layout",
+            "resources": {
+                "homepage": "https://github.com/MitjaNemec/SaveRestoreLayout"
+            },
+            "tags": [
+                "pcbnew",
+                "footprints",
+                "arrange"
+            ],
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "253508db5dcb947598d65610f9bfacc77c9841ab6bde06fa3265948c3a6d85cd",
+                    "download_size": 27343,
+                    "download_url": "https://github.com/MitjaNemec/SaveRestoreLayout/releases/download/1.0.0/SaveRestoreLayout-1.0.0-pcm.zip",
+                    "install_size": 77829,
+                    "kicad_version": "6.0.3",
+                    "kicad_version_max": "6.1",
+                    "platforms": [
+                        "linux",
+                        "macos",
+                        "windows"
+                    ],
+                    "status": "stable",
+                    "version": "1.0.0"
+                }
+            ]
         }
     ]
 }
