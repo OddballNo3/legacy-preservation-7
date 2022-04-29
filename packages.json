@@ -458,6 +458,20 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "7442f375d0d97f988ce7f19efd7b8e162aa484cefd9847a548ea80dbe394df8e",
+                    "download_size": 108725,
+                    "download_url": "https://gitlab.com/dennevi/kicad-plugins-releases/-/raw/main/Board2Pdf/releases/Board2Pdf_v0.6.zip",
+                    "install_size": 646403,
+                    "kicad_version": "6.0",
+                    "platforms": [
+                        "linux",
+                        "macos",
+                        "windows"
+                    ],
+                    "status": "testing",
+                    "version": "0.6"
+                },
+                {
                     "download_sha256": "35f94cdd7bc024d7850c92a1686540be27c7cb519af6c1d10c25d0577037f5fe",
                     "download_size": 93264,
                     "download_url": "https://gitlab.com/dennevi/kicad-plugins-releases/-/raw/main/Board2Pdf/releases/Board2Pdf_v0.5.zip",
