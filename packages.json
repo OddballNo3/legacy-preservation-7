@@ -971,6 +971,21 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "9c4b4bb991af59dbb56a1c61486b57c60bb0d8faba97fbb841c1d9570298f3bc",
+                    "download_size": 20774,
+                    "download_url": "https://github.com/MitjaNemec/PlaceFootprints/releases/download/1.2.4/PlaceFootprints-1.2.4-pcm.zip",
+                    "install_size": 74245,
+                    "kicad_version": "6.0",
+                    "kicad_version_max": "6.1",
+                    "platforms": [
+                        "linux",
+                        "macos",
+                        "windows"
+                    ],
+                    "status": "stable",
+                    "version": "1.2.4"
+                },
+                {
                     "download_sha256": "228655c1e11ef348c88f320d671a3221f19084e1db820e989e23afa6339cf4fd",
                     "download_size": 20774,
                     "download_url": "https://github.com/MitjaNemec/PlaceFootprints/releases/download/1.2.3/PlaceFootprints-1.2.3-pcm.zip",
@@ -1099,6 +1114,20 @@
             ],
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "ca20998144ba5be163e7f804f4522ad4d6c9fadba40f473817c1ea9d8704089c",
+                    "download_size": 27482,
+                    "download_url": "https://github.com/MitjaNemec/ReplicateLayout/releases/download/1.1.1/ReplicateLayout-1.1.1-pcm.zip",
+                    "install_size": 94698,
+                    "kicad_version": "6.0",
+                    "platforms": [
+                        "linux",
+                        "macos",
+                        "windows"
+                    ],
+                    "status": "stable",
+                    "version": "1.1.1"
+                },
                 {
                     "download_sha256": "84c6aa4957925f191a8faff941b7788d299c1e16ac0a2f284b5bd1ef1d6ec9a4",
                     "download_size": 27110,
