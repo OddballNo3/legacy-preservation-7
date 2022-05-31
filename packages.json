@@ -279,6 +279,15 @@
             "type": "library",
             "versions": [
                 {
+                    "download_sha256": "869fe4ce7e988f6cbbf8c0411d94c1a5c32244bdef6eca589048e7cc31e341a5",
+                    "download_size": 7922892,
+                    "download_url": "https://github.com/perigoso/keyswitch-kicad-library/releases/download/v2.3/keyswitch-kicad-library.zip",
+                    "install_size": 38217581,
+                    "kicad_version": "5.1",
+                    "status": "stable",
+                    "version": "2.3"
+                },
+                {
                     "download_sha256": "e3cfede28eb7cf1d590d149bfc292fa8d772bc3b33bc52b83a87bcae1ba3f7e8",
                     "download_size": 7539262,
                     "download_url": "https://github.com/perigoso/keyswitch-kicad-library/releases/download/v2.2/keyswitch-kicad-library.zip",
@@ -286,24 +295,6 @@
                     "kicad_version": "5.1",
                     "status": "stable",
                     "version": "2.2"
-                },
-                {
-                    "download_sha256": "1e83ef5c5f77980c163e876ab500be413439c97a10db02a5108bd539b231aebc",
-                    "download_size": 7484860,
-                    "download_url": "https://github.com/perigoso/keyswitch-kicad-library/releases/download/v2.1.2/keyswitch-kicad-library.zip",
-                    "install_size": 35931926,
-                    "kicad_version": "5.1",
-                    "status": "deprecated",
-                    "version": "2.1.2"
-                },
-                {
-                    "download_sha256": "f7fa2644396392addcbeb35b6e0cde6152fb547d545fe475ecd770fc04c83fab",
-                    "download_size": 6811278,
-                    "download_url": "https://github.com/perigoso/keyswitch-kicad-library/releases/download/v2.0/keyswitch-kicad-library.zip",
-                    "install_size": 33650869,
-                    "kicad_version": "5.1",
-                    "status": "deprecated",
-                    "version": "2.0"
                 }
             ]
         },
