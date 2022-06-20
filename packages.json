@@ -134,10 +134,10 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "ec079fb1f379319cea653079f33016b8ade3f4d86ab7a8c68a975121efc96ae3",
-                    "download_size": 136204,
-                    "download_url": "https://github.com/openscopeproject/InteractiveHtmlBom/releases/download/v2.4.1/InteractiveHtmlBom_v2.4.1_pcm.zip",
-                    "install_size": 673918,
+                    "download_sha256": "96d23e986300b66bae2b71c8c1f9d7239b8bf56c0d399a6160fa61e617035f43",
+                    "download_size": 137832,
+                    "download_url": "https://github.com/openscopeproject/InteractiveHtmlBom/releases/download/v2.5.0/InteractiveHtmlBom_v2.5.0_pcm.zip",
+                    "install_size": 680994,
                     "kicad_version": "5.1",
                     "platforms": [
                         "linux",
@@ -145,7 +145,7 @@
                         "windows"
                     ],
                     "status": "stable",
-                    "version": "2.4.1"
+                    "version": "2.5.0"
                 }
             ]
         },
@@ -812,22 +812,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "cd18fea13021561f83883d3ea9e356592533242906805a0a9fe65f3728e7dc0d",
-                    "download_size": 5638523,
-                    "download_url": "https://github.com/gregdavill/KiBuzzard/releases/download/1.1.0/KiBuzzard-1.1.0-pcm.zip",
-                    "install_size": 15960830,
-                    "kicad_version": "5.99",
-                    "status": "testing",
-                    "version": "1.1.0"
-                },
-                {
-                    "download_sha256": "ba17c84e8641c386f710b2164cc2d29d23d610ece87b6b2733ef7c65569ae42c",
-                    "download_size": 5626845,
-                    "download_url": "https://github.com/gregdavill/KiBuzzard/releases/download/1.0.0/KiBuzzard-1.0.0-pcm.zip",
-                    "install_size": 15617547,
-                    "kicad_version": "5.99",
+                    "download_sha256": "dbd0906ece41961ef7b28493ff1a9c1163dfbed028e8ccd6ce7a17a73a3154d8",
+                    "download_size": 6900468,
+                    "download_url": "https://github.com/gregdavill/KiBuzzard/releases/download/1.2.0/KiBuzzard-1.2.0-pcm.zip",
+                    "install_size": 22510171,
+                    "kicad_version": "6.0",
                     "status": "stable",
-                    "version": "1.0.0"
+                    "version": "1.2.0"
                 }
             ]
         },
@@ -1036,6 +1027,20 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "e4d1087cf726018840f5f75291aae55de8cece49e2bada30be1e19ab6b474c40",
+                    "download_size": 15433,
+                    "download_url": "https://github.com/mitxela/kicad-round-tracks/releases/download/1.2/kicad-round-tracks-1.2.zip",
+                    "install_size": 32694,
+                    "kicad_version": "6.0",
+                    "platforms": [
+                        "linux",
+                        "macos",
+                        "windows"
+                    ],
+                    "status": "stable",
+                    "version": "1.2"
+                },
+                {
                     "download_sha256": "3ac65b3be5f1acd3e56583846d49b19ff425ed0a03154c775f4d655cd30fbdcc",
                     "download_size": 14742,
                     "download_url": "https://github.com/mitxela/kicad-round-tracks/releases/download/1.1/kicad-round-tracks-1.1.zip",
@@ -1048,6 +1053,20 @@
                     ],
                     "status": "stable",
                     "version": "1.1"
+                },
+                {
+                    "download_sha256": "0ee531e5f324e22af07df691d529848e36f9960c2e0cf9ce8d4da3c2bcf0cc21",
+                    "download_size": 14632,
+                    "download_url": "https://github.com/mitxela/kicad-round-tracks/releases/download/1.0/kicad-round-tracks-1.0.zip",
+                    "install_size": 29167,
+                    "kicad_version": "6.0",
+                    "platforms": [
+                        "linux",
+                        "macos",
+                        "windows"
+                    ],
+                    "status": "stable",
+                    "version": "1.0"
                 }
             ]
         },
