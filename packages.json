@@ -1132,13 +1132,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "2d07b8ebef7e9703926b0e4e54eecf7cd81d2b11027a628ce263777f3c212ef6",
-                    "download_size": 7962,
-                    "download_url": "https://gitlab.com/franzee/kicad-addons/-/raw/main/kicad-oktizer-0.0.8.zip",
-                    "install_size": 23529,
+                    "download_sha256": "fad7fbcaa7ef86943f87da6ce33a241915b8eb80e69e0a8c812d48ed3277746a",
+                    "download_size": 8081,
+                    "download_url": "https://gitlab.com/franzee/kicad-addons/-/raw/main/kicad-oktizer-0.0.9.zip",
+                    "install_size": 24099,
                     "kicad_version": "5.1",
                     "status": "stable",
-                    "version": "0.0.8"
+                    "version": "0.0.9"
                 }
             ]
         },
@@ -1259,6 +1259,41 @@
                     ],
                     "status": "stable",
                     "version": "1.0.0"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "github": "https://github.com/bennymeg"
+                },
+                "name": "Benny Megidish"
+            },
+            "description": "JLC PCB fabrication toolkit",
+            "description_full": "Toolkit for automating PCB fabrication process with KiCad and JLC PCB",
+            "identifier": "com.github.bennymeg.JLC-Plugin-for-KiCad",
+            "license": "Apache-2.0",
+            "maintainer": {
+                "contact": {
+                    "github": "https://github.com/bennymeg"
+                },
+                "name": "Benny Megidish"
+            },
+            "name": "Fabrication Toolkit",
+            "resources": {
+                "homepage": "https://github.com/bennymeg/JLC-Plugin-for-KiCad"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "3871504ee64aff846187452bdcda4713d6f60681fd9aaeb1ef1f068daf796a70",
+                    "download_size": 10408,
+                    "download_url": "https://github.com/bennymeg/JLC-Plugin-for-KiCad/releases/download/0.2.0/JLC-Plugin-for-KiCad-0.2.0.zip",
+                    "install_size": 16517,
+                    "kicad_version": "6.00",
+                    "status": "testing",
+                    "version": "0.2.0"
                 }
             ]
         }
