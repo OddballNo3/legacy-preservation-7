@@ -1252,7 +1252,7 @@
                 "name": "Benny Megidish"
             },
             "description": "JLC PCB fabrication toolkit",
-            "description_full": "Toolkit for automating PCB fabrication process with KiCad and JLC PCB. \n\n OPTIONS: \n\u2022 Include Component Part Number in Production Files \n Add an 'MPN' field with the LCSC component part number to the footprint component options.  \n\n\u2022 Ignore Footprint in Production Files \n Select 'Exclude from position files' or 'Exclude from BOM' in the footprint component options to in order ignore the footprint from the relevant file.",
+            "description_full": "Toolkit for automating PCB fabrication process with KiCad and JLC PCB. \n\n OPTIONS: \n\u2022 Include Component Part Number in Production Files \n Add an 'MPN' field with the LCSC component part number to the footprint component options.  \n\n\u2022 Ignore Footprint in Production Files \n Select 'Exclude from position files' or 'Exclude from BOM' in the footprint properties fabrication attributes in order to ignore the footprint from the relevant file.",
             "identifier": "com.github.bennymeg.JLC-Plugin-for-KiCad",
             "license": "Apache-2.0",
             "maintainer": {
@@ -1274,13 +1274,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "781636115b6f60618f09d51ea61853395b52197a62ad130ff53977faf215c7e2",
-                    "download_size": 10912,
-                    "download_url": "https://github.com/bennymeg/JLC-Plugin-for-KiCad/releases/download/0.3.2/JLC-Plugin-for-KiCad-0.3.2.zip",
-                    "install_size": 18367,
+                    "download_sha256": "ee1fd261ca1045beccd5c909efe2c747848dfeeb6f42e965204c70be1eb35d93",
+                    "download_size": 11259,
+                    "download_url": "https://github.com/bennymeg/JLC-Plugin-for-KiCad/releases/download/1.0.0/JLC-Plugin-for-KiCad-1.0.0.zip",
+                    "install_size": 19391,
                     "kicad_version": "6.00",
-                    "status": "testing",
-                    "version": "0.3.2"
+                    "status": "stable",
+                    "version": "1.0.0"
                 }
             ]
         },
