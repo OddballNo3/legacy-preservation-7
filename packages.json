@@ -974,10 +974,10 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "7f986f342d794947a898abe3590a703d4f9c12334ce2cd7d68561caa0e829b3b",
+                    "download_sha256": "b4141ef65a44f0fa81be3f7445f7957c953eada5eb567dfda5a90d28398db420",
                     "download_size": 27895,
-                    "download_url": "https://github.com/MitjaNemec/ReplicateLayout/releases/download/1.2.0/ReplicateLayout-1.2.0-pcm.zip",
-                    "install_size": 99108,
+                    "download_url": "https://github.com/MitjaNemec/ReplicateLayout/releases/download/1.2.1/ReplicateLayout-1.2.1-pcm.zip",
+                    "install_size": 99109,
                     "kicad_version": "6.0",
                     "kicad_version_max": "6.1",
                     "platforms": [
@@ -986,7 +986,7 @@
                         "windows"
                     ],
                     "status": "stable",
-                    "version": "1.2.0"
+                    "version": "1.2.1"
                 }
             ]
         },
@@ -1317,6 +1317,44 @@
                     "kicad_version": "6.00",
                     "status": "testing",
                     "version": "0.0.1"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "web": "https://github.com/OneKiwiTech"
+                },
+                "name": "OneKiwi"
+            },
+            "description": "Track Length Calculator",
+            "description_full": "Track Length Calculator",
+            "identifier": "vn.onekiwi.length-matching",
+            "license": "MIT",
+            "name": "Length Matching",
+            "resources": {
+                "homepage": "https://github.com/OneKiwiTech/kicad-length-matching"
+            },
+            "tags": [
+                "highspeed",
+                "pcbnew"
+            ],
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "edbd15e155893ae4fdd1405d05be04ad4ac8dce8b1cea7f13cbed39815105acf",
+                    "download_size": 16573,
+                    "download_url": "https://github.com/OneKiwiTech/kicad-length-matching/releases/download/2022.08.09/length-matching-2022.08.09.zip",
+                    "install_size": 48903,
+                    "kicad_version": "6.0",
+                    "platforms": [
+                        "linux",
+                        "macos",
+                        "windows"
+                    ],
+                    "status": "stable",
+                    "version": "2022.08.09"
                 }
             ]
         }
