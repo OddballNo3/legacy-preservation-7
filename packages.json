@@ -307,13 +307,13 @@
                 "name": "Dawid Cis\u0142o"
             },
             "description": "Symbol and Footprint library focused on improving schematic and PCB readability and aesthetics, mainly intended for hobbyist use",
-            "description_full": "Current version: 2.1\n\nYou need to manually update the library tables in the Library Manager if you are installing AKL for the first time. No need to change library tables if you are updating from AKL V2.0. Refer to the links below for documentation and installation instructions.\n\nAKL started as a modification of the KiCAD library, where select footprints received new silkscreen markings helpful during hand-assembly. The list of footprints that have been modified and added has been greatly expanded, along with brand new footprints and footprint libraries. Double-layer silkscreen variants have been added where symbols have additional information on the bottom silkscreen layer for easier troubleshooting.\nAlternate KiCAD Library now contains massive symbol library (over 20 000 symbols as of version 2) with Diodes, Transistors, SCRs and Optocouplers. Each symbol is a separate orderable part number (example 1N4001, 1N4002, 1N4003 etc.), each has pre-assigned footprint and a datasheet link.",
+            "description_full": "Current version: 3.0\n\nYou need to manually update the library tables in the Library Manager. Refer to the links below for documentation and installation instructions.\n\nAlternate KiCad Library contains over 30000 symbols and 9200 footprints.\n New symbols include opamps, voltage comparators, instrumentation amplifiers, difference amplifiers, differential amplifiers and more.\nNew footprints include Potentiometers, SIP packages and new variants for existing libraries.\n\n",
             "identifier": "com.github.dawidcislo.alternate-kicad-library",
             "license": "CC-BY-SA",
             "name": "Alternate Kicad Library",
             "resources": {
                 "Github": "https://github.com/DawidCislo/Alternate-KiCad-Library",
-                "KiCad forum": "https://forum.kicad.info/t/alternate-kicad-library-2-0/32096"
+                "Website": "https://www.alternatekicadlibrary.com/"
             },
             "tags": [
                 "footprints",
@@ -321,6 +321,15 @@
             ],
             "type": "library",
             "versions": [
+                {
+                    "download_sha256": "55da0f126d556400a0511b75fc1543f91e5a4de1645cafbf057c307cb51a9e46",
+                    "download_size": 24209427,
+                    "download_url": "https://github.com/DawidCislo/Alternate-KiCad-Library/releases/download/v3.0/com_github_alternate_kicad_library.zip",
+                    "install_size": 107680556,
+                    "kicad_version": "6.0",
+                    "status": "stable",
+                    "version": "3.0"
+                },
                 {
                     "download_sha256": "dc07a18ece7a8df203229999b13efe2f0f8e15abf1b07ea507deefe760d5de8b",
                     "download_size": 15031216,
@@ -1275,13 +1284,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "ee1fd261ca1045beccd5c909efe2c747848dfeeb6f42e965204c70be1eb35d93",
-                    "download_size": 11259,
-                    "download_url": "https://github.com/bennymeg/JLC-Plugin-for-KiCad/releases/download/1.0.0/JLC-Plugin-for-KiCad-1.0.0.zip",
-                    "install_size": 19391,
+                    "download_sha256": "3b173459ee7dc7226f7a857c5a3ee049a006c0a523cb55f9c9eb1d754ee3ac63",
+                    "download_size": 11390,
+                    "download_url": "https://github.com/bennymeg/JLC-Plugin-for-KiCad/releases/download/1.1.1/JLC-Plugin-for-KiCad-1.1.1.zip",
+                    "install_size": 19891,
                     "kicad_version": "6.00",
                     "status": "stable",
-                    "version": "1.0.0"
+                    "version": "1.1.1"
                 }
             ]
         },
