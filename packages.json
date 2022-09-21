@@ -1366,6 +1366,45 @@
                     "version": "2022.08.09"
                 }
             ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "email": "kicad-support@protoexpress.com"
+                },
+                "name": "Sierra Circuits"
+            },
+            "description": "Get an instant quote and order without leaving KiCad.",
+            "description_full": "Our plugin saves you time since you no longer need to output the data to send it to the PCB house. This also spares you from the errors that come with this step. Because, trust us, as a manufacturer, we see designers sending the wrong data every day, causing delays and money.\n So here's how it works: once you have completed the layout, all you need to do is go to Tools and External Plugins, and select Sierra Circuits Quote.\n A window will pop-up and show the specifications. Our plugin reads the design for a smooth quote process. Most of the board information will be automatically filled out, such as the dimensions and layer number. It is then up to you to choose the thickness, surface finish, etc. \n Review the parameters, pick the quantity and turn time, get assembly if needed, and place your order.This is as simple as it sounds!",
+            "identifier": "sierra.kicad.order",
+            "license": "GPL-3.0",
+            "maintainer": {
+                "contact": {
+                    "email": "kicad-support@protoexpress.com"
+                },
+                "name": "Sierra Support"
+            },
+            "name": "Sierra Quote Plugin",
+            "resources": {
+                "homepage": "https://www.protoexpress.com/kb"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "4d85c248211de37a6b87e631128b376cd0fd760205a95ab03fe705369ef5dabc",
+                    "download_size": 242128,
+                    "download_url": "https://kicad-plugin-build-download-link.s3.amazonaws.com/sierra.kicad.order.zip",
+                    "install_size": 2161314,
+                    "kicad_version": "6.0.0",
+                    "platforms": [
+                        "macos",
+                        "windows"
+                    ],
+                    "status": "stable",
+                    "version": "2.0"
+                }
+            ]
         }
     ]
 }
