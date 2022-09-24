@@ -724,13 +724,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "3771012da59ffa680f663695b5d95adb33143c0d2e9b6977ffaaee35667eb1f5",
-                    "download_size": 9545,
-                    "download_url": "https://github.com/yaqwsx/KiKit/releases/download/v1.0.5/pcm-kikit.zip",
-                    "install_size": 10583,
+                    "download_sha256": "ed3778fc79a96e33affe0da5bc057163022ed9fc645a3fa01e5156e4a7ac60cd",
+                    "download_size": 9544,
+                    "download_url": "https://github.com/yaqwsx/KiKit/releases/download/v1.1.0/pcm-kikit.zip",
+                    "install_size": 10590,
                     "kicad_version": "6.0",
                     "status": "stable",
-                    "version": "1.0.5"
+                    "version": "1.1.0"
                 }
             ]
         },
@@ -763,13 +763,13 @@
             "type": "library",
             "versions": [
                 {
-                    "download_sha256": "a7212bedabf5a7e74e30cd2f23468e10d909b11468e1b214479ce6da92969c4e",
-                    "download_size": 11225,
-                    "download_url": "https://github.com/yaqwsx/KiKit/releases/download/v1.0.5/pcm-kikit-lib.zip",
-                    "install_size": 14939,
+                    "download_sha256": "241314947e56983287a9fa4a74286c5eae5de6421374b5983127e68f9f144d48",
+                    "download_size": 11217,
+                    "download_url": "https://github.com/yaqwsx/KiKit/releases/download/v1.1.0/pcm-kikit-lib.zip",
+                    "install_size": 14934,
                     "kicad_version": "6.0",
                     "status": "stable",
-                    "version": "1.0.5"
+                    "version": "1.1.0"
                 }
             ]
         },
