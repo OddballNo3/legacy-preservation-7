@@ -1440,6 +1440,42 @@
                     "version": "0.1.0"
                 }
             ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "email": "info@freerouting.app",
+                    "web": "https://www.freerouting.app/"
+                },
+                "name": "Andras Fuchs"
+            },
+            "description": "Freerouting KiCad integration",
+            "description_full": "This is the official KiCad integration for Freerouting, an advanced autorouter.\n",
+            "identifier": "app.freerouting.kicad-plugin",
+            "license": "GPL-3.0",
+            "maintainer": {
+                "contact": {
+                    "email": "info@freerouting.app"
+                },
+                "name": "Andras Fuchs"
+            },
+            "name": "Freerouting",
+            "resources": {
+                "Github": "https://github.com/freerouting/freerouting/tree/master/integrations/KiCad"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "a72f4e5b5cedfee3ecea474315e6fc94e11fcb5480dc77a944dfe67fb2e96367",
+                    "download_size": 4095649,
+                    "download_url": "https://github.com/freerouting/freerouting/raw/master/integrations/KiCad/kicad-freerouting-1.6.2.zip",
+                    "install_size": 4526306,
+                    "kicad_version": "6.0",
+                    "status": "stable",
+                    "version": "1.6.2"
+                }
+            ]
         }
     ]
 }
