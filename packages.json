@@ -835,10 +835,10 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "ef0213c92c56a43fa5dc565a10be6677d33cc0fbefeaebfde1c5140bd9c2e9da",
-                    "download_size": 15228,
-                    "download_url": "https://github.com/MitjaNemec/Archive3DModels/releases/download/1.0.3/Archive3DModels-1.0.3-pcm.zip",
-                    "install_size": 31182,
+                    "download_sha256": "f4d82682209cf07ce584989b7798f108fa4fcbf258deb0d8f237c2cdf2eaebb8",
+                    "download_size": 16234,
+                    "download_url": "https://github.com/MitjaNemec/Archive3DModels/releases/download/1.0.4/Archive3DModels-1.0.4-pcm.zip",
+                    "install_size": 34122,
                     "kicad_version": "6.0",
                     "kicad_version_max": "6.1",
                     "platforms": [
@@ -847,36 +847,7 @@
                         "windows"
                     ],
                     "status": "stable",
-                    "version": "1.0.3"
-                },
-                {
-                    "download_sha256": "2d959c77656e14ed8091872206f50525130b282a6ccdea237e73282b7ccb7d5e",
-                    "download_size": 15228,
-                    "download_url": "https://github.com/MitjaNemec/Archive3DModels/releases/download/1.0.2/Archive3DModels-1.0.2-pcm.zip",
-                    "install_size": 31140,
-                    "kicad_version": "6.0",
-                    "kicad_version_max": "6.1",
-                    "platforms": [
-                        "linux",
-                        "macos",
-                        "windows"
-                    ],
-                    "status": "stable",
-                    "version": "1.0.2"
-                },
-                {
-                    "download_sha256": "ff312c082f92f35dbe093fba5ea9fe47ba1b7d0d89be1b74f87e5e32836193fd",
-                    "download_size": 15059,
-                    "download_url": "https://github.com/MitjaNemec/Archive3DModels/releases/download/1.0.1/Archive3DModels-1.0.1-pcm.zip",
-                    "install_size": 30719,
-                    "kicad_version": "6.0",
-                    "platforms": [
-                        "linux",
-                        "macos",
-                        "windows"
-                    ],
-                    "status": "stable",
-                    "version": "1.0.1"
+                    "version": "1.0.4"
                 }
             ]
         },
@@ -943,10 +914,10 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "7da75d4854df6a77ea74ba67a414a1475c2247934c411b84915ac1e021d576b4",
-                    "download_size": 20696,
-                    "download_url": "https://github.com/MitjaNemec/PlaceFootprints/releases/download/1.2.5/PlaceFootprints-1.2.5-pcm.zip",
-                    "install_size": 74193,
+                    "download_sha256": "0d6c019953efd4ef1265ae6fd5dfad716abda52ccac8b9ad5e1af9f1da5db7f8",
+                    "download_size": 21650,
+                    "download_url": "https://github.com/MitjaNemec/PlaceFootprints/releases/download/1.2.6/PlaceFootprints-1.2.6-pcm.zip",
+                    "install_size": 73890,
                     "kicad_version": "6.0",
                     "kicad_version_max": "6.1",
                     "platforms": [
@@ -955,7 +926,7 @@
                         "windows"
                     ],
                     "status": "stable",
-                    "version": "1.2.5"
+                    "version": "1.2.6"
                 }
             ]
         },
@@ -983,10 +954,10 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "b4141ef65a44f0fa81be3f7445f7957c953eada5eb567dfda5a90d28398db420",
-                    "download_size": 27895,
-                    "download_url": "https://github.com/MitjaNemec/ReplicateLayout/releases/download/1.2.1/ReplicateLayout-1.2.1-pcm.zip",
-                    "install_size": 99109,
+                    "download_sha256": "daa8ae63f8099e69af2012d54b630cd146c1f9775d4206ecf770c8d65dfbd161",
+                    "download_size": 28805,
+                    "download_url": "https://github.com/MitjaNemec/ReplicateLayout/releases/download/1.2.2/ReplicateLayout-1.2.2-pcm.zip",
+                    "install_size": 100232,
                     "kicad_version": "6.0",
                     "kicad_version_max": "6.1",
                     "platforms": [
@@ -995,7 +966,7 @@
                         "windows"
                     ],
                     "status": "stable",
-                    "version": "1.2.1"
+                    "version": "1.2.2"
                 }
             ]
         },
@@ -1192,10 +1163,10 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "6c9662418815d6f89a6b14bbe0522f22bed27e5c735af07bf9d1d60ab1981406",
-                    "download_size": 27564,
-                    "download_url": "https://github.com/MitjaNemec/SaveRestoreLayout/releases/download/1.1.3/SaveRestoreLayout-1.1.3-pcm.zip",
-                    "install_size": 78659,
+                    "download_sha256": "ad7492c6363fad20e89eba2779b2e3c80e15434764eb584cb5c71174d1d652f1",
+                    "download_size": 25856,
+                    "download_url": "https://github.com/MitjaNemec/SaveRestoreLayout/releases/download/1.1.5/SaveRestoreLayout-1.1.5-pcm.zip",
+                    "install_size": 79466,
                     "kicad_version": "6.0.3",
                     "kicad_version_max": "6.1",
                     "platforms": [
@@ -1204,7 +1175,7 @@
                         "windows"
                     ],
                     "status": "stable",
-                    "version": "1.1.3"
+                    "version": "1.1.5"
                 }
             ]
         },
@@ -1429,6 +1400,41 @@
                     "kicad_version": "6.0",
                     "status": "stable",
                     "version": "1.6.2"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "web": "https://www.pcbgogo.jp"
+                },
+                "name": "PCBGOGO.jp"
+            },
+            "description": "Start prototype and assembly by sending files to PCBGOGO with just one click.",
+            "description_full": "Click this plugin for high quality prototyping and assembly services, PCBGOGO will commit to meeting your needs to the greatest extent.\n\nWhen you click PCBGOGO Plug-in button, we will export these files in your project:\n\n1. Gerber files in correct format for production\n2. IPC-Netlist file\n3. Bom-file that includes all information of components (please note designator, quantity, MPN/part number, package/footprint are necessary)\n4. Pick and Place-file used in assembly\n\nYou can click \"Save to Cart\" to place an order immediately after uploading the files ( usually only takes a few seconds), our engineers will double check the files before the production.\n\nAbout PCBGOGO:\n\nPCBGOGO is a Chinese company specializing in PCB prototyping and assembly, devotes to offer one-stop service. The build-time for standard PCBs is 24hrs. Our upgraded material with TG150-160 costs as low as $5/10pcs while our remarkable after-sale services are standing by for any questions you may encounter. As a sponsor of KiCad, we will always support its development.",
+            "identifier": "com.github.pcbgogo.PCBGOGO-JP-Plug-in-for-Kicad",
+            "license": "MIT",
+            "maintainer": {
+                "contact": {
+                    "web": "https://www.pcbgogo.jp"
+                },
+                "name": "PCBGOGO.jp"
+            },
+            "name": "PCBGOGO JP Plug-in for KiCad",
+            "resources": {
+                "homepage": "https://github.com/pcbgogodev/PCBGOGO-JP-Plug-in-for-Kicad"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "0bb1e39b5a8f768e4b447cfe5e84577fd620d0f4d40ee78c9ebf0fa5d6e4911d",
+                    "download_size": 10033,
+                    "download_url": "https://github.com/pcbgogodev/PCBGOGO-JP-Plug-in-for-Kicad/releases/download/0.1.0/KiCadToPCBGOGOJP_v0.1.0.zip",
+                    "install_size": 14695,
+                    "kicad_version": "6.00",
+                    "status": "testing",
+                    "version": "0.1.0"
                 }
             ]
         }
