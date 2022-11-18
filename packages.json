@@ -1464,13 +1464,13 @@
             "type": "colortheme",
             "versions": [
                 {
-                    "download_sha256": "2472f34d08e4d793a976ea8422217e9d7062ce69c0b586f50d10df1ffa8a1205",
-                    "download_size": 789,
-                    "download_url": "https://github.com/theacodes/witchhazel/releases/download/2022.11.17/kicad-witchhazel.zip",
-                    "install_size": 838,
+                    "download_sha256": "bac5022d0b7c83b865a446eeb77466dc34f7c0a47035bb653ef5dbe414105721",
+                    "download_size": 7281,
+                    "download_url": "https://github.com/theacodes/witchhazel/releases/download/2022.11.18/kicad-witchhazel.zip",
+                    "install_size": 13890,
                     "kicad_version": "6.0",
                     "status": "stable",
-                    "version": "2022.11.17"
+                    "version": "2022.11.18"
                 }
             ]
         }
