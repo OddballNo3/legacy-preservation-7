@@ -1411,8 +1411,8 @@
                 },
                 "name": "PCBGOGO.jp"
             },
-            "description": "Start prototype and assembly by sending files to PCBGOGO with just one click.",
-            "description_full": "Click this plugin for high quality prototyping and assembly services, PCBGOGO will commit to meeting your needs to the greatest extent.\n\nWhen you click PCBGOGO Plug-in button, we will export these files in your project:\n\n1. Gerber files in correct format for production\n2. IPC-Netlist file\n3. Bom-file that includes all information of components (please note designator, quantity, MPN/part number, package/footprint are necessary)\n4. Pick and Place-file used in assembly\n\nYou can click \"Save to Cart\" to place an order immediately after uploading the files ( usually only takes a few seconds), our engineers will double check the files before the production.\n\nAbout PCBGOGO:\n\nPCBGOGO is a Chinese company specializing in PCB prototyping and assembly, devotes to offer one-stop service. The build-time for standard PCBs is 24hrs. Our upgraded material with TG150-160 costs as low as $5/10pcs while our remarkable after-sale services are standing by for any questions you may encounter. As a sponsor of KiCad, we will always support its development.",
+            "description": "PCBGOGO\u3092\u9001\u4fe1\u3057\u3066\u3001\u57fa\u677f\u88fd\u9020\u3068\u90e8\u54c1\u5b9f\u88c5\u30b5\u30fc\u30d3\u30b9\u3092\u5229\u7528\u3057\u307e\u3057\u3087\u3046\u3002",
+            "description_full": "KiCad\u3067\u30d7\u30ea\u30f3\u30c8\u57fa\u677f\u306e\u8a2d\u8a08\u304c\u5b8c\u4e86\u3059\u308b\u3068\u3001PCBGOGO\u30d7\u30e9\u30b0\u30a4\u30f3\u30dc\u30bf\u30f3\u3092\u30af\u30ea\u30c3\u30af\u3059\u308b\n\u3053\u3068\u3067\u3059\u3050\u306b\u898b\u7a4d\u308a\u3092\u3059\u308b\u3053\u3068\u304c\u3067\u304d\u3001PCBGOGO\u30a6\u30a7\u30d6\u7c21\u5358\u898b\u7a4d\u3082\u308a\u30da\u30fc\u30b8\u306b\u30d7\u30ea\u30f3\u30c8\n\u57fa\u677f\u306e\u30ec\u30a4\u30a2\u30a6\u30c8\u30d5\u30a1\u30a4\u30eb\u304c\u9001\u4fe1\u3055\u308c\u3001\u88fd\u9020\u4fa1\u683c\u304c\u81ea\u52d5\u7684\u306b\u8a08\u7b97\u3055\u308c\u307e\u3059\u3002\n\u6ce8\u610f\u70b9\uff1a\u30c7\u30d5\u30a9\u30eb\u30c8\u306e\u6ce8\u6587\u6570\u91cf\u306f5\u500b\u3067\u3059\u3002\nPCBGOGO\u306b\u3064\u3044\u3066\nPCBGOGO\u306f\u3001\u30af\u30a4\u30c3\u30af\u30bf\u30fc\u30f3PCB\u306e\u8a66\u4f5c\u54c1\u3084\u30d7\u30ea\u30f3\u30c8\u57fa\u677f\u306e\u7d44\u307f\u7acb\u3066\u3060\u3051\u3067\u306a\u304f\u3001\n\u4e2d\u30fb\u5c0f\u5bb9\u91cf\u306e\u30d7\u30ea\u30f3\u30c8\u57fa\u677f\u306e\u88fd\u9020\u306b\u3082\u9ad8\u3044\u5c02\u9580\u6027\u306b\u7279\u5316\u3057\u3066\u3044\u307e\u3059\u3002\u4e09\u3064\u306e\u5de5\u5834\u304c\n17,000\u5e73\u65b9\u30e1\u30fc\u30c8\u30eb\u4ee5\u4e0a\u306e\u898f\u6a21\u3067\u8a2d\u7acb\u3055\u308c\u3066\u3044\u307e\u3059\u3002",
             "identifier": "com.github.pcbgogo.PCBGOGO-JP-Plug-in-for-Kicad",
             "license": "MIT",
             "maintainer": {
@@ -1421,20 +1421,20 @@
                 },
                 "name": "PCBGOGO.jp"
             },
-            "name": "PCBGOGO JP Plug-in for KiCad",
+            "name": "KiCad\u7528PCBGOGO\u30d7\u30e9\u30b0\u30a4",
             "resources": {
                 "homepage": "https://github.com/pcbgogodev/PCBGOGO-JP-Plug-in-for-Kicad"
             },
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "0bb1e39b5a8f768e4b447cfe5e84577fd620d0f4d40ee78c9ebf0fa5d6e4911d",
-                    "download_size": 10033,
-                    "download_url": "https://github.com/pcbgogodev/PCBGOGO-JP-Plug-in-for-Kicad/releases/download/0.1.0/KiCadToPCBGOGOJP_v0.1.0.zip",
-                    "install_size": 14695,
+                    "download_sha256": "16edcc2854269fd7cf706f20974abf2f88ae9583474b4bdde2b0eda686e5062e",
+                    "download_size": 10945,
+                    "download_url": "https://github.com/pcbgogodev/PCBGOGO-JP-Plug-in-for-Kicad/releases/download/0.1.1/KiCadToPCBGOGOJP_v0.1.1.zip",
+                    "install_size": 16322,
                     "kicad_version": "6.00",
                     "status": "testing",
-                    "version": "0.1.0"
+                    "version": "0.1.1"
                 }
             ]
         },
@@ -1471,6 +1471,64 @@
                     "kicad_version": "6.0",
                     "status": "stable",
                     "version": "2022.11.18"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "email": "js.reynaud@gmail.com"
+                },
+                "name": "jsreynaud"
+            },
+            "description": "ViaStitching and more tools ",
+            "description_full": "Via stitching action tool and circular zone builder action tool. Use the action menu/toolbar feature.",
+            "identifier": "com.github.jsreynaud.kicad-action-scripts",
+            "license": "GPL-2.0",
+            "name": "kicad-action-scripts",
+            "resources": {
+                "Github": "https://github.com/jsreynaud/kicad-action-scripts",
+                "Readme": "https://github.com/jsreynaud/kicad-action-scripts/blob/master/README.md"
+            },
+            "tags": [
+                "annular",
+                "pcbnew",
+                "dxf",
+                "grid",
+                "mcad"
+            ],
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "74d7f7296b6aa4b659a6178d0a93d733e11013f1b12340647c8f863b493f0e32",
+                    "download_size": 51951,
+                    "download_url": "https://github.com/jsreynaud/kicad-action-scripts/releases/download/v6.0-0.1.0/kicad-action-scripts_v6.0-0.1.0.zip",
+                    "install_size": 276212,
+                    "kicad_version": "6.0",
+                    "kicad_version_max": "6.0",
+                    "platforms": [
+                        "linux",
+                        "macos",
+                        "windows"
+                    ],
+                    "status": "stable",
+                    "version": "6.0.0"
+                },
+                {
+                    "download_sha256": "c6ee187faf5c0cce50024e93d2fc358fe71d59a950735b9e8206e88d83ee6fa8",
+                    "download_size": 51020,
+                    "download_url": "https://github.com/jsreynaud/kicad-action-scripts/releases/download/v5.1-0.1.0/kicad-action-scripts_v5.1-0.1.0.zip",
+                    "install_size": 297823,
+                    "kicad_version": "5.1",
+                    "kicad_version_max": "5.1",
+                    "platforms": [
+                        "linux",
+                        "macos",
+                        "windows"
+                    ],
+                    "status": "stable",
+                    "version": "5.1.0"
                 }
             ]
         }
