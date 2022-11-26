@@ -1531,6 +1531,43 @@
                     "version": "5.1.0"
                 }
             ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "github": "https://github.com/JarrettR",
+                    "web": "https://jrainimo.com"
+                },
+                "name": "Jarrett Rainier"
+            },
+            "description": "KiCad to SVG and then back again",
+            "description_full": "Seamless artistic workflow for KiCad and Inkscape.\n\nUsers can start by drawing a schematic and laying out a PCB, then bring it into Inkscape to arrange a thousand LEDs into a flower arrangement, then bring it back into KiCad to lay out traces, back into Inkscape to curve the traces, back into KiCad to change their microcontroller and few pin assignments, back into Inkscape to draw out some silkscreem patterns, back into KiCad to run DRC, and so on. The workflow is intended to be seamless and painless to go back and forth.\n\nClick the homepage link - https://github.com/JarrettR/Stretch - for how it works.",
+            "identifier": "com.github.jarrettr.stretch",
+            "license": "GPL-3.0",
+            "maintainer": {
+                "contact": {
+                    "github": "https://github.com/JarrettR",
+                    "web": "https://jrainimo.com"
+                },
+                "name": "Jarrett Rainier"
+            },
+            "name": "Stretch",
+            "resources": {
+                "homepage": "https://github.com/JarrettR/Stretch"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "aab2dcb0c9abee0dbcc0acc49ff3e4836c83e073ec01e656cfbdb451d205f6f5",
+                    "download_size": 176395,
+                    "download_url": "https://github.com/JarrettR/Stretch/releases/download/1.2/Stretch-1.2-pcm.zip",
+                    "install_size": 628543,
+                    "kicad_version": "6.0",
+                    "status": "stable",
+                    "version": "1.2"
+                }
+            ]
         }
     ]
 }
