@@ -914,10 +914,10 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "0d6c019953efd4ef1265ae6fd5dfad716abda52ccac8b9ad5e1af9f1da5db7f8",
-                    "download_size": 21650,
-                    "download_url": "https://github.com/MitjaNemec/PlaceFootprints/releases/download/1.2.6/PlaceFootprints-1.2.6-pcm.zip",
-                    "install_size": 73890,
+                    "download_sha256": "13c3ddfb0acf696fc78af823a1e74054e097206b27928492a317879d75610111",
+                    "download_size": 22145,
+                    "download_url": "https://github.com/MitjaNemec/PlaceFootprints/releases/download/1.2.7/PlaceFootprints-1.2.7-pcm.zip",
+                    "install_size": 75922,
                     "kicad_version": "6.0",
                     "kicad_version_max": "6.1",
                     "platforms": [
@@ -926,7 +926,7 @@
                         "windows"
                     ],
                     "status": "stable",
-                    "version": "1.2.6"
+                    "version": "1.2.7"
                 }
             ]
         },
@@ -954,10 +954,10 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "daa8ae63f8099e69af2012d54b630cd146c1f9775d4206ecf770c8d65dfbd161",
-                    "download_size": 28805,
-                    "download_url": "https://github.com/MitjaNemec/ReplicateLayout/releases/download/1.2.2/ReplicateLayout-1.2.2-pcm.zip",
-                    "install_size": 100232,
+                    "download_sha256": "458dc45197ae0f8f3ede391d67b7807e63834c73b01689db73ff9c164ef049b4",
+                    "download_size": 30393,
+                    "download_url": "https://github.com/MitjaNemec/ReplicateLayout/releases/download/1.2.4/ReplicateLayout-1.2.4-pcm.zip",
+                    "install_size": 111775,
                     "kicad_version": "6.0",
                     "kicad_version_max": "6.1",
                     "platforms": [
@@ -966,7 +966,7 @@
                         "windows"
                     ],
                     "status": "stable",
-                    "version": "1.2.2"
+                    "version": "1.2.4"
                 }
             ]
         },
@@ -1163,10 +1163,10 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "ad7492c6363fad20e89eba2779b2e3c80e15434764eb584cb5c71174d1d652f1",
-                    "download_size": 25856,
-                    "download_url": "https://github.com/MitjaNemec/SaveRestoreLayout/releases/download/1.1.5/SaveRestoreLayout-1.1.5-pcm.zip",
-                    "install_size": 79466,
+                    "download_sha256": "28ac2534208b2c6cd29669fba1cb1847f79e9ada8902a614f465d322e14e8e3f",
+                    "download_size": 26368,
+                    "download_url": "https://github.com/MitjaNemec/SaveRestoreLayout/releases/download/1.1.6/SaveRestoreLayout-1.1.6-pcm.zip",
+                    "install_size": 81662,
                     "kicad_version": "6.0.3",
                     "kicad_version_max": "6.1",
                     "platforms": [
@@ -1175,7 +1175,7 @@
                         "windows"
                     ],
                     "status": "stable",
-                    "version": "1.1.5"
+                    "version": "1.1.6"
                 }
             ]
         },
