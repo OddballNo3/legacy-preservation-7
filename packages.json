@@ -835,9 +835,9 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "f4d82682209cf07ce584989b7798f108fa4fcbf258deb0d8f237c2cdf2eaebb8",
-                    "download_size": 16234,
-                    "download_url": "https://github.com/MitjaNemec/Archive3DModels/releases/download/1.0.4/Archive3DModels-1.0.4-pcm.zip",
+                    "download_sha256": "9f29a1eb09ae8eb5d5e7f0956c1de3142b6e7a75f2427808ec0e4d18fae414e7",
+                    "download_size": 16235,
+                    "download_url": "https://github.com/MitjaNemec/Archive3DModels/releases/download/1.0.5/Archive3DModels-1.0.5-pcm.zip",
                     "install_size": 34122,
                     "kicad_version": "6.0",
                     "kicad_version_max": "6.1",
@@ -847,7 +847,7 @@
                         "windows"
                     ],
                     "status": "stable",
-                    "version": "1.0.4"
+                    "version": "1.0.5"
                 }
             ]
         },
