@@ -1577,6 +1577,38 @@
                     "version": "1.2"
                 }
             ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "web": "https://adamws.github.io/"
+                },
+                "name": "Adam Wysocki (adamws)"
+            },
+            "description": "Plugin for mechanical keyboard design",
+            "description_full": "Plugin for mechanical keyboard design.\nIt features automatic key placement based on popular layout description from www.keyboard-layout-editor.com",
+            "identifier": "com.github.adamws.kicad-kbplacer",
+            "license": "GPL-3.0",
+            "name": "Keyboard footprints placer",
+            "resources": {
+                "homepage": "https://github.com/adamws/kicad-kbplacer"
+            },
+            "tags": [
+                "keyboard"
+            ],
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "83aca6a74d6af66447821f9b21e33a7ca36a3389b735801e72ea9f47c35a0d7e",
+                    "download_size": 12097,
+                    "download_url": "https://github.com/adamws/kicad-kbplacer/releases/download/v0.2/kicad-kbplacer.zip",
+                    "install_size": 24731,
+                    "kicad_version": "6.0",
+                    "status": "stable",
+                    "version": "0.2"
+                }
+            ]
         }
     ]
 }
