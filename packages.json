@@ -1386,7 +1386,7 @@
                 "name": "Andras Fuchs"
             },
             "description": "Freerouting KiCad integration",
-            "description_full": "This is the official KiCad integration for Freerouting, an advanced autorouter.\n",
+            "description_full": "This is the official KiCad integration for Freerouting, an advanced autorouter.\nIt needs Java JRE 17 or newer to run. You can download it from https://adoptium.net/temurin/releases/.\n",
             "identifier": "app.freerouting.kicad-plugin",
             "license": "GPL-3.0",
             "maintainer": {
@@ -1401,6 +1401,15 @@
             },
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "8eccd96f48a5f9f77b2e9c33a9fbcc99c6b12c11fdedb4d19356b7a1216497f7",
+                    "download_size": 4301604,
+                    "download_url": "https://github.com/freerouting/freerouting/raw/master/integrations/KiCad/kicad-freerouting-1.6.5.zip",
+                    "install_size": 4793969,
+                    "kicad_version": "6.0",
+                    "status": "stable",
+                    "version": "1.6.5"
+                },
                 {
                     "download_sha256": "a72f4e5b5cedfee3ecea474315e6fc94e11fcb5480dc77a944dfe67fb2e96367",
                     "download_size": 4095649,
