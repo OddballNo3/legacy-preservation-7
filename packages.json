@@ -1401,7 +1401,7 @@
                 "name": "Andras Fuchs"
             },
             "description": "Freerouting KiCad integration",
-            "description_full": "This is the official KiCad integration for Freerouting, an advanced autorouter.\nIt needs Java JRE 17 or newer to run. You can download it from https://adoptium.net/temurin/releases/.\n",
+            "description_full": "This is the official KiCad integration for Freerouting, an advanced autorouter.\nIt needs Java JRE 17, download it from https://adoptium.net/temurin/releases .\n",
             "identifier": "app.freerouting.kicad-plugin",
             "license": "GPL-3.0",
             "maintainer": {
@@ -1416,6 +1416,15 @@
             },
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "5b7b92448851e982dc31d54c344b6bc74e08e109ef67beae83f321aa50ffab58",
+                    "download_size": 4303331,
+                    "download_url": "https://github.com/freerouting/freerouting/raw/master/integrations/KiCad/kicad-freerouting-1.6.6.zip",
+                    "install_size": 4796646,
+                    "kicad_version": "6.0",
+                    "status": "stable",
+                    "version": "1.6.6"
+                },
                 {
                     "download_sha256": "8eccd96f48a5f9f77b2e9c33a9fbcc99c6b12c11fdedb4d19356b7a1216497f7",
                     "download_size": 4301604,
@@ -1631,6 +1640,41 @@
                     "kicad_version": "6.0",
                     "status": "stable",
                     "version": "0.2"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "web": "https://github.com/cooked/kimotor"
+                },
+                "name": "cooked"
+            },
+            "description": "PCB motor parametric design and layout",
+            "description_full": "PCB motor parametric design and layout",
+            "identifier": "com.github.cooked.kimotor",
+            "license": "GPL-2.0",
+            "maintainer": {
+                "contact": {
+                    "web": "https://github.com/cooked/kimotor"
+                },
+                "name": "cooked"
+            },
+            "name": "kimotor",
+            "resources": {
+                "homepage": "https://github.com/cooked/kimotor"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "46163d9c2ff9ae1ac2f6b215ad3b63811fdd2dd04b0569f6fe3cc1ca0f4115ce",
+                    "download_size": 28355,
+                    "download_url": "https://github.com/cooked/kimotor/releases/download/v0.1.0/kimotor-pcm.zip",
+                    "install_size": 91233,
+                    "kicad_version": "6.0",
+                    "status": "development",
+                    "version": "0.1.0"
                 }
             ]
         }
