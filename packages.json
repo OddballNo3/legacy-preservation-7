@@ -1187,9 +1187,24 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "28ac2534208b2c6cd29669fba1cb1847f79e9ada8902a614f465d322e14e8e3f",
+                    "download_sha256": "372193939a655aabb0fa8fad70ac1ae369f2a5837d1f592b39a4e1da48f6897e",
+                    "download_size": 26373,
+                    "download_url": "https://github.com/MitjaNemec/SaveRestoreLayout/releases/download/2.0.1/SaveRestoreLayout-2.0.1-pcm.zip",
+                    "install_size": 81675,
+                    "kicad_version": "6.99",
+                    "kicad_version_max": "7.1",
+                    "platforms": [
+                        "linux",
+                        "macos",
+                        "windows"
+                    ],
+                    "status": "stable",
+                    "version": "2.0.1"
+                },
+                {
+                    "download_sha256": "9d97ea8b2785c0445dc6337caeac8746bb716c0f48cfab86230ba19f23f82cd9",
                     "download_size": 26368,
-                    "download_url": "https://github.com/MitjaNemec/SaveRestoreLayout/releases/download/1.1.6/SaveRestoreLayout-1.1.6-pcm.zip",
+                    "download_url": "https://github.com/MitjaNemec/SaveRestoreLayout/releases/download/1.1.7/SaveRestoreLayout-1.1.7-pcm.zip",
                     "install_size": 81662,
                     "kicad_version": "6.0.3",
                     "kicad_version_max": "6.1",
@@ -1199,7 +1214,7 @@
                         "windows"
                     ],
                     "status": "stable",
-                    "version": "1.1.6"
+                    "version": "1.1.7"
                 }
             ]
         },
