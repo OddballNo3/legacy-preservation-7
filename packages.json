@@ -1187,10 +1187,10 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "372193939a655aabb0fa8fad70ac1ae369f2a5837d1f592b39a4e1da48f6897e",
-                    "download_size": 26373,
-                    "download_url": "https://github.com/MitjaNemec/SaveRestoreLayout/releases/download/2.0.1/SaveRestoreLayout-2.0.1-pcm.zip",
-                    "install_size": 81675,
+                    "download_sha256": "d915ddb84375e5c03017fb5e80e3628022000dc32549b2d260e1e9345de227c2",
+                    "download_size": 27627,
+                    "download_url": "https://github.com/MitjaNemec/SaveRestoreLayout/releases/download/2.0.3/SaveRestoreLayout-2.0.3-pcm.zip",
+                    "install_size": 85735,
                     "kicad_version": "6.99",
                     "kicad_version_max": "7.1",
                     "platforms": [
@@ -1199,13 +1199,13 @@
                         "windows"
                     ],
                     "status": "stable",
-                    "version": "2.0.1"
+                    "version": "2.0.3"
                 },
                 {
-                    "download_sha256": "9d97ea8b2785c0445dc6337caeac8746bb716c0f48cfab86230ba19f23f82cd9",
-                    "download_size": 26368,
-                    "download_url": "https://github.com/MitjaNemec/SaveRestoreLayout/releases/download/1.1.7/SaveRestoreLayout-1.1.7-pcm.zip",
-                    "install_size": 81662,
+                    "download_sha256": "0da21ff050e7144faa6c9ebb2e7ef6c32d87a818ab80773d233e8147ba429328",
+                    "download_size": 27618,
+                    "download_url": "https://github.com/MitjaNemec/SaveRestoreLayout/releases/download/1.1.8/SaveRestoreLayout-1.1.8-pcm.zip",
+                    "install_size": 85721,
                     "kicad_version": "6.0.3",
                     "kicad_version_max": "6.1",
                     "platforms": [
@@ -1214,7 +1214,7 @@
                         "windows"
                     ],
                     "status": "stable",
-                    "version": "1.1.7"
+                    "version": "1.1.8"
                 }
             ]
         },
