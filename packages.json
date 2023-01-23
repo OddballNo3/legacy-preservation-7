@@ -1539,10 +1539,10 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "74d7f7296b6aa4b659a6178d0a93d733e11013f1b12340647c8f863b493f0e32",
-                    "download_size": 51951,
-                    "download_url": "https://github.com/jsreynaud/kicad-action-scripts/releases/download/v6.0-0.1.0/kicad-action-scripts_v6.0-0.1.0.zip",
-                    "install_size": 276212,
+                    "download_sha256": "976525775d5a2d74be17bc2f6b23e4a660cd6554686eb8c4990234b052be2ede",
+                    "download_size": 52163,
+                    "download_url": "https://github.com/jsreynaud/kicad-action-scripts/releases/download/v6.0-0.2.0/kicad-action-scripts_v6.0-0.2.0.zip",
+                    "install_size": 276266,
                     "kicad_version": "6.0",
                     "kicad_version_max": "6.0",
                     "platforms": [
@@ -1551,13 +1551,13 @@
                         "windows"
                     ],
                     "status": "stable",
-                    "version": "6.0.0"
+                    "version": "6.0.1"
                 },
                 {
-                    "download_sha256": "c6ee187faf5c0cce50024e93d2fc358fe71d59a950735b9e8206e88d83ee6fa8",
-                    "download_size": 51020,
-                    "download_url": "https://github.com/jsreynaud/kicad-action-scripts/releases/download/v5.1-0.1.0/kicad-action-scripts_v5.1-0.1.0.zip",
-                    "install_size": 297823,
+                    "download_sha256": "3790d1ca1e4dc9b0d2fa68c61b3afa8453c4bf6a11dc3b46597195b6bf9126c2",
+                    "download_size": 51235,
+                    "download_url": "https://github.com/jsreynaud/kicad-action-scripts/releases/download/v5.1-0.2.0/kicad-action-scripts_v5.1-0.2.0.zip",
+                    "install_size": 297879,
                     "kicad_version": "5.1",
                     "kicad_version_max": "5.1",
                     "platforms": [
@@ -1566,7 +1566,7 @@
                         "windows"
                     ],
                     "status": "stable",
-                    "version": "5.1.0"
+                    "version": "5.1.1"
                 }
             ]
         },
@@ -1645,7 +1645,7 @@
                 "contact": {
                     "web": "https://github.com/cooked/kimotor"
                 },
-                "name": "cooked"
+                "name": "Stefano Cottafavi"
             },
             "description": "PCB motor parametric design and layout",
             "description_full": "PCB motor parametric design and layout",
@@ -1655,7 +1655,7 @@
                 "contact": {
                     "web": "https://github.com/cooked/kimotor"
                 },
-                "name": "cooked"
+                "name": "Stefano Cottafavi"
             },
             "name": "kimotor",
             "resources": {
@@ -1664,13 +1664,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "46163d9c2ff9ae1ac2f6b215ad3b63811fdd2dd04b0569f6fe3cc1ca0f4115ce",
-                    "download_size": 28355,
-                    "download_url": "https://github.com/cooked/kimotor/releases/download/v0.1.0/kimotor-pcm.zip",
-                    "install_size": 91233,
+                    "download_sha256": "7b1ddf0238d22172784c41a28b089239984e2915da1cd72372cb509436ca2fac",
+                    "download_size": 28495,
+                    "download_url": "https://github.com/cooked/kimotor/releases/download/v0.1.1/kimotor-pcm.zip",
+                    "install_size": 91726,
                     "kicad_version": "6.0",
                     "status": "development",
-                    "version": "0.1.0"
+                    "version": "0.1.1"
                 }
             ]
         }
