@@ -437,14 +437,14 @@
             "$schema": "https://go.kicad.org/pcm/schemas/v1",
             "author": {
                 "contact": {
-                    "support": "https://forum.kicad.info/t/32269"
+                    "support": "https://forum.kicad.info/"
                 },
                 "name": "Albin Dennevi"
             },
             "description": "Export a customized pdf of the board",
             "description_full": "Each enabled template will result in a page in the pdf file that's created by this plugin. You can enable any number of templates to get different views and color modes of the pcb. Each template can be individually configured to give the desired output. It's completely up to you which layers to show, and which colors the layers shall have.",
             "identifier": "com.gitlab.dennevi.Board2Pdf",
-            "license": "Unlicense",
+            "license": "GPL-3.0",
             "name": "Board2Pdf",
             "resources": {
                 "Gitlab": "https://gitlab.com/dennevi/Board2Pdf",
@@ -458,18 +458,18 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "0f0cd68c778682b17f0c9123220bda2bd24616cb9bfd38c3569937017698025c",
-                    "download_size": 105561,
-                    "download_url": "https://gitlab.com/dennevi/kicad-plugins-releases/-/raw/main/Board2Pdf/releases/Board2Pdf_v0.7.zip",
-                    "install_size": 646834,
+                    "download_sha256": "7f774bcad2b56d9df72fb625cefb7153c700ad65fc3f5370224251083f560606",
+                    "download_size": 61342,
+                    "download_url": "https://gitlab.com/dennevi/kicad-plugins-releases/-/raw/main/Board2Pdf/releases/Board2Pdf_v1.1.zip",
+                    "install_size": 445706,
                     "kicad_version": "6.0",
                     "platforms": [
                         "linux",
                         "macos",
                         "windows"
                     ],
-                    "status": "testing",
-                    "version": "0.7"
+                    "status": "stable",
+                    "version": "1.1"
                 }
             ]
         },
