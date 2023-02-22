@@ -978,10 +978,10 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "4364aa279b45fef1fb07fbcaac674de8bde5f70a1e25d4aa503c55c06d0dd5de",
-                    "download_size": 31344,
-                    "download_url": "https://github.com/MitjaNemec/ReplicateLayout/releases/download/2.0.4/ReplicateLayout-2.0.4-pcm.zip",
-                    "install_size": 115520,
+                    "download_sha256": "687d5b4de4f20cbc0aa23fac92b4d720d5fb877aca65765bc24bf1f37659eeaa",
+                    "download_size": 31378,
+                    "download_url": "https://github.com/MitjaNemec/ReplicateLayout/releases/download/2.0.5/ReplicateLayout-2.0.5-pcm.zip",
+                    "install_size": 116121,
                     "kicad_version": "6.99",
                     "kicad_version_max": "7.1",
                     "platforms": [
@@ -990,7 +990,7 @@
                         "windows"
                     ],
                     "status": "stable",
-                    "version": "2.0.4"
+                    "version": "2.0.5"
                 },
                 {
                     "download_sha256": "9bf374c8ff4b567fbfdb78ba1c212856ffb78eedc1a1be92c7205ccfccc6bcc0",
