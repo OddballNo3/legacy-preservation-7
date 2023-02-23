@@ -1668,11 +1668,21 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "572e80d1bfceba4a0156e33fe58eeaa86cd59d53a4e63bef399297c0b5b0e1e8",
+                    "download_size": 13975,
+                    "download_url": "https://github.com/adamws/kicad-kbplacer/releases/download/v0.3/kicad-kbplacer.zip",
+                    "install_size": 31740,
+                    "kicad_version": "6.0",
+                    "status": "stable",
+                    "version": "0.3"
+                },
+                {
                     "download_sha256": "83aca6a74d6af66447821f9b21e33a7ca36a3389b735801e72ea9f47c35a0d7e",
                     "download_size": 12097,
                     "download_url": "https://github.com/adamws/kicad-kbplacer/releases/download/v0.2/kicad-kbplacer.zip",
                     "install_size": 24731,
                     "kicad_version": "6.0",
+                    "kicad_version_max": "6.0",
                     "status": "stable",
                     "version": "0.2"
                 }
@@ -1710,6 +1720,37 @@
                     "kicad_version": "6.0",
                     "status": "development",
                     "version": "0.1.1"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "github": "https://github.com/CGrassin",
+                    "web": "https://charleslabs.fr"
+                },
+                "name": "Charles Grassin"
+            },
+            "description": "Generates pinouts of components from a PCB file to various formats",
+            "description_full": "This KiCad plugin generates pinouts of components from a PCB file to various formats:\n\u2022 Text formats for documentation: Markdown table, HTML table, CSV, List (tab separated), WireViz\n\u2022 Code format for software development: C/C++ enums, C/C++ #define, Python/MicroPython dict., Xilinx XDC constraint (FPGA), Microsemi PDC constraint (FPGA)\n\nExample applications:\n\u2022 Automatically create the pin assignement from a microcontroller to C code,\n\u2022 Generate interface documents for connectors.",
+            "identifier": "com.github.cgrassin.kicad-pinout-generator",
+            "license": "MIT",
+            "name": "Pinout Generator",
+            "resources": {
+                "homepage": "https://github.com/CGrassin/kicad-pinout-generator"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "4ac7e7f0d14279cf2d2c714ce8ee25bdddf0dbd3f5725a9b335e7d217947a117",
+                    "download_size": 9164,
+                    "download_url": "https://github.com/CGrassin/kicad-pinout-generator/releases/download/release_1.0/kicad-pinout-generator_1.0.zip",
+                    "install_size": 20261,
+                    "kicad_version": "6.0",
+                    "kicad_version_max": "7.0",
+                    "status": "stable",
+                    "version": "1.0"
                 }
             ]
         }
