@@ -978,10 +978,10 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "687d5b4de4f20cbc0aa23fac92b4d720d5fb877aca65765bc24bf1f37659eeaa",
-                    "download_size": 31378,
-                    "download_url": "https://github.com/MitjaNemec/ReplicateLayout/releases/download/2.0.5/ReplicateLayout-2.0.5-pcm.zip",
-                    "install_size": 116121,
+                    "download_sha256": "53ae90b4357deb248f69b76ca27a5e54664844ceb220546894f50c8da4e1577f",
+                    "download_size": 32241,
+                    "download_url": "https://github.com/MitjaNemec/ReplicateLayout/releases/download/2.0.6/ReplicateLayout-2.0.6-pcm.zip",
+                    "install_size": 118171,
                     "kicad_version": "6.99",
                     "kicad_version_max": "7.1",
                     "platforms": [
@@ -990,13 +990,13 @@
                         "windows"
                     ],
                     "status": "stable",
-                    "version": "2.0.5"
+                    "version": "2.0.6"
                 },
                 {
-                    "download_sha256": "9bf374c8ff4b567fbfdb78ba1c212856ffb78eedc1a1be92c7205ccfccc6bcc0",
-                    "download_size": 31352,
-                    "download_url": "https://github.com/MitjaNemec/ReplicateLayout/releases/download/1.3.0/ReplicateLayout-1.3.0-pcm.zip",
-                    "install_size": 115647,
+                    "download_sha256": "3c6d071da6f27481f24554e1221e487dd235ad3c874ba54e1476092586b2f526",
+                    "download_size": 32217,
+                    "download_url": "https://github.com/MitjaNemec/ReplicateLayout/releases/download/1.3.1/ReplicateLayout-1.3.1-pcm.zip",
+                    "install_size": 117697,
                     "kicad_version": "6.0",
                     "kicad_version_max": "6.1",
                     "platforms": [
@@ -1005,7 +1005,7 @@
                         "windows"
                     ],
                     "status": "stable",
-                    "version": "1.3.0"
+                    "version": "1.3.1"
                 }
             ]
         },
