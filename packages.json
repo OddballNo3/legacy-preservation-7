@@ -1753,6 +1753,47 @@
                     "version": "1.0"
                 }
             ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "email": "mail@qu1ck.org"
+                },
+                "name": "qu1ck"
+            },
+            "description": "Batch resize, scale, mirror graphics, tracks, zones, footprints and other items in the PCB editor.",
+            "description_full": "Batch resize, scale, mirror graphics, tracks, zones, footprints and other items in the PCB editor.\nInspired by free transform tool in graphics editors.\nImportant notes:\n\u2022 Mirror does not change layers, it transforms in place\n\u2022 When a singular footprint is selected it's items are scaled so the footprint itself will become larger/smaller\n\u2022 When more than one item is selected footprints are not changed or rescaled, only repositioned/rotated\n\u2022 Pads are not rescaled, only repositioned/rotated\n\u2022 Rotation center is geometrical center of combined bounding box of all selected items",
+            "identifier": "org.openscopeproject.TransformIt",
+            "license": "MIT",
+            "name": "Transform It",
+            "resources": {
+                "Forum": "https://forum.kicad.info/t/transformit-plugin-batch-scale-mirror-rotate-all-the-things/40336",
+                "Github": "https://github.com/openscopeproject/TransformIt"
+            },
+            "tags": [
+                "scale",
+                "rotate",
+                "mirror",
+                "graphics"
+            ],
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "41c219052294c9f903fbebcf4cf553c07a1bfac043848eb69f42f885dbcd249f",
+                    "download_size": 9144,
+                    "download_url": "https://github.com/openscopeproject/TransformIt/releases/download/v1.1/TransformIt_v1.1_pcm.zip",
+                    "install_size": 21063,
+                    "kicad_version": "7.0",
+                    "platforms": [
+                        "linux",
+                        "macos",
+                        "windows"
+                    ],
+                    "status": "stable",
+                    "version": "1.1"
+                }
+            ]
         }
     ]
 }
