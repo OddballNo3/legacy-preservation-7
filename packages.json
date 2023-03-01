@@ -1109,43 +1109,6 @@
         {
             "$schema": "https://go.kicad.org/pcm/schemas/v1",
             "author": {
-                "contact": {},
-                "name": "franzee"
-            },
-            "description": "Plugin to modify boards to have octagonal looking pads and vias.",
-            "description_full": "Creates octagonal filleted pads and vias by modifying them and/or adding zones, similar to how teardrops work. The PCB needs to be prepared first with\nTools \u2192 Cleanup Tracks &amp; Vias\u2026 \u2192 \u2612 Merge co-linear tracks\nClicking the Oktizer tool button or choosing\nTools \u2192 External Plugins\u2026 \u2192 Oktizer\nmodifies the selected pads and vias, or all round and rectangular PTH pads and vias if there is no selection.",
-            "identifier": "com.gitlab.franzee.kicad-addons.oktizer",
-            "license": "CC0-1.0",
-            "name": "Oktizer Action Plugin",
-            "resources": {
-                "Repository": "https://gitlab.com/franzee/kicad-addons/"
-            },
-            "tags": [
-                "octagon",
-                "action",
-                "plugin",
-                "python",
-                "pcb",
-                "pcbnew",
-                "elektuur",
-                "elektor"
-            ],
-            "type": "plugin",
-            "versions": [
-                {
-                    "download_sha256": "fad7fbcaa7ef86943f87da6ce33a241915b8eb80e69e0a8c812d48ed3277746a",
-                    "download_size": 8081,
-                    "download_url": "https://gitlab.com/franzee/kicad-addons/-/raw/main/kicad-oktizer-0.0.9.zip",
-                    "install_size": 24099,
-                    "kicad_version": "5.1",
-                    "status": "stable",
-                    "version": "0.0.9"
-                }
-            ]
-        },
-        {
-            "$schema": "https://go.kicad.org/pcm/schemas/v1",
-            "author": {
                 "contact": {
                     "web": "https://www.pcbway.com"
                 },
@@ -1827,6 +1790,43 @@
                     "kicad_version": "6.0",
                     "status": "stable",
                     "version": "3.0.0"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {},
+                "name": "mgyger"
+            },
+            "description": "Plugin to modify boards to have octagonal looking pads and vias.",
+            "description_full": "Creates octagonal filleted pads and vias by modifying them and/or adding zones, similar to how teardrops work. The PCB needs to be prepared first with\nTools \u2192 Cleanup Tracks &amp; Vias\u2026 \u2192 \u2612 Merge co-linear tracks\nClicking the Oktizer tool button or choosing\nTools \u2192 External Plugins\u2026 \u2192 Oktizer\nmodifies the selected pads and vias, or all round and rectangular PTH pads and vias if there is no selection.",
+            "identifier": "com.gitlab.mgyger.oktizer",
+            "license": "CC0-1.0",
+            "name": "Oktizer Action Plugin",
+            "resources": {
+                "Repository": "https://gitlab.com/mgyger/kicad-addons"
+            },
+            "tags": [
+                "octagon",
+                "action",
+                "plugin",
+                "python",
+                "pcb",
+                "pcbnew",
+                "elektuur",
+                "elektor"
+            ],
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "d349228c79da4af530d476dff43332372a8eaa24a65da94f2106eb6bdb32faab",
+                    "download_size": 8713,
+                    "download_url": "https://gitlab.com/mgyger/kicad-addons/-/raw/main/kicad-oktizer-0.7.0.zip",
+                    "install_size": 27122,
+                    "kicad_version": "5.1",
+                    "status": "stable",
+                    "version": "0.7.0"
                 }
             ]
         }
