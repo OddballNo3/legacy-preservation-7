@@ -1408,6 +1408,15 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "62dc982998455e097744510b24331f1b33cee49cb90116b680349f6027618cef",
+                    "download_size": 4304221,
+                    "download_url": "https://github.com/freerouting/freerouting/raw/master/integrations/KiCad/kicad-freerouting-1.7.1.zip",
+                    "install_size": 4797518,
+                    "kicad_version": "6.0",
+                    "status": "stable",
+                    "version": "1.7.1"
+                },
+                {
                     "download_sha256": "d737320dcc835c53975d5d4cbb99afe8e05ed015f41858d350ccffbc456cb424",
                     "download_size": 4304240,
                     "download_url": "https://github.com/freerouting/freerouting/raw/master/integrations/KiCad/kicad-freerouting-1.7.0.zip",
@@ -1723,6 +1732,16 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "deedb39c24cb123131b0f229efe891a48613123050929f2567af81632716ff0b",
+                    "download_size": 9400,
+                    "download_url": "https://github.com/CGrassin/kicad-pinout-generator/releases/download/release_1.1/kicad-pinout-generator_1.1.zip",
+                    "install_size": 21219,
+                    "kicad_version": "6.0",
+                    "kicad_version_max": "7.0",
+                    "status": "stable",
+                    "version": "1.1"
+                },
+                {
                     "download_sha256": "4ac7e7f0d14279cf2d2c714ce8ee25bdddf0dbd3f5725a9b335e7d217947a117",
                     "download_size": 9164,
                     "download_url": "https://github.com/CGrassin/kicad-pinout-generator/releases/download/release_1.0/kicad-pinout-generator_1.0.zip",
@@ -1783,8 +1802,8 @@
                 },
                 "name": "Nicholas Parks Young"
             },
-            "description": "KiCad Symbol & Footprint Library for Arduino Modules",
-            "description_full": "You need to manually update the library tables in the Library Manager. Refer to the GitHub link below for full documentation and installation instructions.\n\nThis is a library of KiCad schematic symbols and PCB footprints for common Arduino modules. You can use them to make your own PCB design which will effortlessly connect with your chosen Arduino module.",
+            "description": "KiCad Symbol and Footprint Library for Arduino Modules",
+            "description_full": "You may need to manually update the library tables in the Library Manager to get the new symbols and footprints to show up: please refer to the GitHub link below for full documentation and installation instructions.\n\nThis is a library of KiCad schematic symbols and PCB footprints for most Arduino modules. You can use them to make your own PCB design which will effortlessly connect with your chosen Arduino module.",
             "identifier": "com.github.alarm-siren.arduino-kicad-library",
             "license": "CC-BY-SA-4.0",
             "name": "KiCad Library for Arduino Modules",
@@ -1799,6 +1818,15 @@
             ],
             "type": "library",
             "versions": [
+                {
+                    "download_sha256": "2adc5cf99253168aad4867abc8f5888dc4663a88774b72bbfc2f32c53c70cb01",
+                    "download_size": 136708,
+                    "download_url": "https://github.com/Alarm-Siren/arduino-kicad-library/releases/download/v4.0.0/arduino-kicad-library-4.0.0-pcm.zip",
+                    "install_size": 787617,
+                    "kicad_version": "6.0",
+                    "status": "stable",
+                    "version": "4.0.0"
+                },
                 {
                     "download_sha256": "169329b1c459835261fbce3e2cbc911267e6833aa59b62e478eab99359999ac3",
                     "download_size": 111164,
@@ -1842,6 +1870,44 @@
                     "download_url": "https://gitlab.com/mgyger/kicad-addons/-/raw/main/kicad-oktizer-0.7.0.zip",
                     "install_size": 27122,
                     "kicad_version": "5.1",
+                    "status": "stable",
+                    "version": "0.7.0"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {},
+                "name": "mgyger"
+            },
+            "description": "Generic Elektuur style symbols, primarily intended for circuit diagrams used for documentation and SPICE simulation.",
+            "description_full": "Elektuur style symbols as introduced in the later 1970s (until the early 1990s when they became more angular).\nThe symbol sizes have been increased by 1.6\u202f% (2\u202fmm grid to 80\u202fmil grid) and the pins realigned to a 2.54\u202fmm (100\u202fmil) grid.\nRecommended Schematic Setup: default line width and wire thickness 0.254\u202fmm (10\u202fmil), junction dot size Small (40\u202fmil), text size 1.27\u202fmm (50\u202fmil), grid 2.54\u202fmm (100\u202fmil), automatically place symbol fields unchecked.",
+            "identifier": "com.gitlab.mgyger.elektuur",
+            "license": "CC0-1.0",
+            "name": "Elektuur Style Symbol Library",
+            "resources": {
+                "Repository": "https://gitlab.com/mgyger/kicad-addons/"
+            },
+            "tags": [
+                "elektuur",
+                "elektor",
+                "symbols",
+                "generic",
+                "documentation",
+                "simulation",
+                "spice",
+                "ngspice",
+                "footprints"
+            ],
+            "type": "library",
+            "versions": [
+                {
+                    "download_sha256": "7c8320973fb7bec5e71ffd24bf57e7f90d0ad4a2069320439ef387f8c71ad116",
+                    "download_size": 87066,
+                    "download_url": "https://gitlab.com/mgyger/kicad-addons/-/raw/main/kicad-elektuur-symbols-0.7.0.zip",
+                    "install_size": 366398,
+                    "kicad_version": "7.0",
                     "status": "stable",
                     "version": "0.7.0"
                 }
