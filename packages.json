@@ -1912,6 +1912,49 @@
                     "version": "0.7.0"
                 }
             ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "github": "https://github.com/ulikoehler",
+                    "web": "https://techoverflow.net"
+                },
+                "name": "Uli K\u00f6hler"
+            },
+            "description": "Hide all silkscreen reference designators for selected footprints",
+            "description_full": "Hide all silkscreen reference designators for selected footprints",
+            "identifier": "com.github.ulikoehler.kicad-bulk-hide-silkscreen-designators",
+            "license": "CC0-1.0",
+            "maintainer": {
+                "contact": {
+                    "github": "https://github.com/ulikoehler",
+                    "web": "https://techoverflow.net"
+                },
+                "name": "Uli K\u00f6hler"
+            },
+            "name": "Bulk hide silkscreen designators",
+            "resources": {
+                "homepage": "https://github.com/ulikoehler/KiCADBulkHideSilkscreenDesignators"
+            },
+            "tags": [
+                "silkscreen",
+                "hide",
+                "visible",
+                "efficiency"
+            ],
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "1ed6606cfe6089b11a4197508db0dd12181443d8128649d362530c34bc03d5e0",
+                    "download_size": 5458,
+                    "download_url": "https://github.com/ulikoehler/KiCADBulkHideSilkscreenDesignators/releases/download/v1.0.0/kicad-package.zip",
+                    "install_size": 5897,
+                    "kicad_version": "6.0",
+                    "status": "stable",
+                    "version": "1.0.0"
+                }
+            ]
         }
     ]
 }
