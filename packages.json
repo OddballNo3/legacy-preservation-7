@@ -448,7 +448,8 @@
             "name": "Board2Pdf",
             "resources": {
                 "Gitlab": "https://gitlab.com/dennevi/Board2Pdf",
-                "Readme": "https://gitlab.com/dennevi/Board2Pdf/-/blob/main/README.md"
+                "Readme": "https://gitlab.com/dennevi/Board2Pdf/-/blob/main/README.md",
+                "Wiki": "http://board2pdf.dennevi.com"
             },
             "tags": [
                 "pcbnew",
@@ -457,6 +458,20 @@
             ],
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "a15ff0537ce436cbc2eab0c8fd3eb4f2a50d857fcbaac6372c712842e009c96f",
+                    "download_size": 129477,
+                    "download_url": "https://gitlab.com/dennevi/kicad-plugins-releases/-/raw/main/Board2Pdf/releases/Board2Pdf_v1.2.zip",
+                    "install_size": 769144,
+                    "kicad_version": "6.0",
+                    "platforms": [
+                        "linux",
+                        "macos",
+                        "windows"
+                    ],
+                    "status": "stable",
+                    "version": "1.2"
+                },
                 {
                     "download_sha256": "7f774bcad2b56d9df72fb625cefb7153c700ad65fc3f5370224251083f560606",
                     "download_size": 61342,
@@ -470,6 +485,21 @@
                     ],
                     "status": "stable",
                     "version": "1.1"
+                },
+                {
+                    "download_sha256": "1aa55bc50f7cfbb16fa5ee8fb86a6c47dbe526b1d487d7066153e21bb2838c3b",
+                    "download_size": 108872,
+                    "download_url": "https://gitlab.com/dennevi/kicad-plugins-releases/-/raw/main/Board2Pdf/releases/Board2Pdf_v0.7.zip",
+                    "install_size": 646866,
+                    "kicad_version": "6.0",
+                    "kicad_version_max": "6.1",
+                    "platforms": [
+                        "linux",
+                        "macos",
+                        "windows"
+                    ],
+                    "status": "testing",
+                    "version": "0.7"
                 }
             ]
         },
@@ -1244,13 +1274,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "f7f559c89f528baff2ee5ae2c76ea8845af39a54b3b0e1e581c3342a9b598ade",
-                    "download_size": 13178,
-                    "download_url": "https://github.com/bennymeg/JLC-Plugin-for-KiCad/releases/download/2.0.0/JLC-Plugin-for-KiCad-2.0.0.zip",
-                    "install_size": 27042,
+                    "download_sha256": "44671b79f4564e2aafed5cbe370f3785a779e42262384067f65b53aa333a2159",
+                    "download_size": 13697,
+                    "download_url": "https://github.com/bennymeg/JLC-Plugin-for-KiCad/releases/download/2.2.0/JLC-Plugin-for-KiCad-2.2.0.zip",
+                    "install_size": 26967,
                     "kicad_version": "6.00",
                     "status": "stable",
-                    "version": "2.0.0"
+                    "version": "2.2.0"
                 }
             ]
         },
