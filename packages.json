@@ -953,10 +953,10 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "6f31f91b457a0eb24aa273ad80c80763fd850e7912d71c9391043c8cb4b2fbdd",
-                    "download_size": 22636,
-                    "download_url": "https://github.com/MitjaNemec/PlaceFootprints/releases/download/2.0.2/PlaceFootprints-2.0.2-pcm.zip",
-                    "install_size": 79377,
+                    "download_sha256": "8756ad42e6286b186295f3b21e8c2af749232ab886baa092613f5be8a6e2bd9b",
+                    "download_size": 22930,
+                    "download_url": "https://github.com/MitjaNemec/PlaceFootprints/releases/download/2.0.3/PlaceFootprints-2.0.3-pcm.zip",
+                    "install_size": 80281,
                     "kicad_version": "7.0",
                     "kicad_version_max": "7.1",
                     "platforms": [
@@ -965,13 +965,13 @@
                         "windows"
                     ],
                     "status": "stable",
-                    "version": "2.0.2"
+                    "version": "2.0.3"
                 },
                 {
-                    "download_sha256": "e627714ee65991578f7217f9df867c75451b9ec94b0648caa211be7f67fa51df",
-                    "download_size": 22535,
-                    "download_url": "https://github.com/MitjaNemec/PlaceFootprints/releases/download/1.2.11/PlaceFootprints-1.2.11-pcm.zip",
-                    "install_size": 78462,
+                    "download_sha256": "a6a838d34fbe07fba0909c22d0bfeed27c5430250dc837f1348c0578237031a8",
+                    "download_size": 22668,
+                    "download_url": "https://github.com/MitjaNemec/PlaceFootprints/releases/download/1.2.12/PlaceFootprints-1.2.12-pcm.zip",
+                    "install_size": 78947,
                     "kicad_version": "6.0",
                     "kicad_version_max": "6.1",
                     "platforms": [
@@ -980,7 +980,7 @@
                         "windows"
                     ],
                     "status": "stable",
-                    "version": "1.2.11"
+                    "version": "1.2.12"
                 }
             ]
         },
@@ -1008,10 +1008,10 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "727d0be0c34ab4636e6ddde26c1ef3893472a0b95afc5a03ef9e1ea30b631d3d",
-                    "download_size": 32357,
-                    "download_url": "https://github.com/MitjaNemec/ReplicateLayout/releases/download/2.0.9/ReplicateLayout-2.0.9-pcm.zip",
-                    "install_size": 118772,
+                    "download_sha256": "6dcb51c812ac5c06d4852cf662b3c382e42acce7fd5b4e0c26abf59193e9ab0b",
+                    "download_size": 32491,
+                    "download_url": "https://github.com/MitjaNemec/ReplicateLayout/releases/download/2.0.10/ReplicateLayout-2.0.10-pcm.zip",
+                    "install_size": 119242,
                     "kicad_version": "6.99",
                     "kicad_version_max": "7.1",
                     "platforms": [
@@ -1020,13 +1020,13 @@
                         "windows"
                     ],
                     "status": "stable",
-                    "version": "2.0.9"
+                    "version": "2.0.10"
                 },
                 {
-                    "download_sha256": "f6d973e114c3b928f87d3d7bcd0fb4978852e7c300b00ad5e2436b4dcf7954c7",
-                    "download_size": 32420,
-                    "download_url": "https://github.com/MitjaNemec/ReplicateLayout/releases/download/1.3.3/ReplicateLayout-1.3.3-pcm.zip",
-                    "install_size": 119144,
+                    "download_sha256": "6480cba669e1c56a41130cb488bc1da8db59591308b4aaed986a6c14f3e294f4",
+                    "download_size": 32596,
+                    "download_url": "https://github.com/MitjaNemec/ReplicateLayout/releases/download/1.3.5/ReplicateLayout-1.3.5-pcm.zip",
+                    "install_size": 119801,
                     "kicad_version": "6.0",
                     "kicad_version_max": "6.1",
                     "platforms": [
@@ -1035,7 +1035,7 @@
                         "windows"
                     ],
                     "status": "stable",
-                    "version": "1.3.3"
+                    "version": "1.3.5"
                 }
             ]
         },
@@ -1226,10 +1226,10 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "f660504f4f2cba7d944859b7ff2fcb6560a7af63bafd6c84351c80b027b2732f",
-                    "download_size": 27822,
-                    "download_url": "https://github.com/MitjaNemec/SaveRestoreLayout/releases/download/2.0.6/SaveRestoreLayout-2.0.6-pcm.zip",
-                    "install_size": 87239,
+                    "download_sha256": "439da12c7a86675f137c67454535224865e1e9bbdb1df595c297e2590df1ffa5",
+                    "download_size": 27953,
+                    "download_url": "https://github.com/MitjaNemec/SaveRestoreLayout/releases/download/2.0.7/SaveRestoreLayout-2.0.7-pcm.zip",
+                    "install_size": 87772,
                     "kicad_version": "6.99",
                     "kicad_version_max": "7.1",
                     "platforms": [
@@ -1238,13 +1238,13 @@
                         "windows"
                     ],
                     "status": "stable",
-                    "version": "2.0.6"
+                    "version": "2.0.7"
                 },
                 {
-                    "download_sha256": "a199a40676ebaae0e3ff668e8ae3c12fab7e767405af0d01fb2db5102d1457f2",
-                    "download_size": 27619,
-                    "download_url": "https://github.com/MitjaNemec/SaveRestoreLayout/releases/download/1.1.10/SaveRestoreLayout-1.1.10-pcm.zip",
-                    "install_size": 85723,
+                    "download_sha256": "d559e12cce0b0ebe8b9c313ce62d0b358ef462fba53de5e063ebed3f0e9cb982",
+                    "download_size": 27742,
+                    "download_url": "https://github.com/MitjaNemec/SaveRestoreLayout/releases/download/1.1.11/SaveRestoreLayout-1.1.11-pcm.zip",
+                    "install_size": 86195,
                     "kicad_version": "6.0.3",
                     "kicad_version_max": "6.1",
                     "platforms": [
@@ -1253,7 +1253,7 @@
                         "windows"
                     ],
                     "status": "stable",
-                    "version": "1.1.10"
+                    "version": "1.1.11"
                 }
             ]
         },
@@ -1323,13 +1323,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "06ccae7f8e2875b5ecf02e8f4663d43efafb2d2823c944653e3a4f82e358d3bf",
-                    "download_size": 9457,
-                    "download_url": "https://gitlab.com/nextpcbofficial/nextpcb-plug-in-for-kicad-files/-/raw/main/NextPCB-Plug-in-for-Kicad-v0.0.1.zip",
-                    "install_size": 14012,
-                    "kicad_version": "6.00",
+                    "download_sha256": "0dd8603e78a183fb47ab2a213d36c41f53a811c3608ba7e0b2d2c7f0f5e87c25",
+                    "download_size": 9694,
+                    "download_url": "https://gitlab.com/nextpcbofficial/nextpcb-plug-in-for-kicad-files/-/raw/main/NextPCB-Plug-in-for-Kicad-v0.0.2.zip",
+                    "install_size": 15039,
+                    "kicad_version": "7.00",
                     "status": "testing",
-                    "version": "0.0.1"
+                    "version": "0.0.2"
                 }
             ]
         },
@@ -1872,22 +1872,13 @@
             "type": "library",
             "versions": [
                 {
-                    "download_sha256": "2adc5cf99253168aad4867abc8f5888dc4663a88774b72bbfc2f32c53c70cb01",
-                    "download_size": 136708,
-                    "download_url": "https://github.com/Alarm-Siren/arduino-kicad-library/releases/download/v4.0.0/arduino-kicad-library-4.0.0-pcm.zip",
-                    "install_size": 787617,
+                    "download_sha256": "f231124b2f3166a82eac100f3804c9fd2e57bf996bb2b0051ed02dcfd1cea80d",
+                    "download_size": 136396,
+                    "download_url": "https://github.com/Alarm-Siren/arduino-kicad-library/releases/download/v4.0.1/arduino-kicad-library-4.0.1-pcm.zip",
+                    "install_size": 774127,
                     "kicad_version": "6.0",
                     "status": "stable",
-                    "version": "4.0.0"
-                },
-                {
-                    "download_sha256": "169329b1c459835261fbce3e2cbc911267e6833aa59b62e478eab99359999ac3",
-                    "download_size": 111164,
-                    "download_url": "https://github.com/Alarm-Siren/arduino-kicad-library/releases/download/v3.0.0/arduino-kicad-library-3.0.0.zip",
-                    "install_size": 636366,
-                    "kicad_version": "6.0",
-                    "status": "stable",
-                    "version": "3.0.0"
+                    "version": "4.0.1"
                 }
             ]
         },
