@@ -2025,13 +2025,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "f9f7e4abca848b88188da3d97f21dc2300ba9949329b034308edd32832066c4d",
-                    "download_size": 9606,
-                    "download_url": "https://gitlab.com/nextpcbofficial/nextpcb-plug-in-for-kicad-files/-/raw/main/NextPCB-JP-Plug-in-for-Kicad-v0.1.0.zip",
-                    "install_size": 14234,
-                    "kicad_version": "6.00",
+                    "download_sha256": "9aab962f29bfbf25f9a0acbbaa510b1d2c4345da2fed4ae31240615db48928b2",
+                    "download_size": 9883,
+                    "download_url": "https://gitlab.com/nextpcbofficial/nextpcb-plug-in-for-kicad-files/-/raw/main/NextPCB-JP-Plug-in-for-Kicad-v0.1.1.zip",
+                    "install_size": 15261,
+                    "kicad_version": "7.00",
                     "status": "testing",
-                    "version": "0.1.0"
+                    "version": "0.1.1"
                 }
             ]
         }
