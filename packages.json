@@ -2034,6 +2034,87 @@
                     "version": "0.1.1"
                 }
             ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "github": "https://github.com/Steffen-W"
+                },
+                "name": "Steffen Wittemeier"
+            },
+            "description": "Import library files from Octopart, Samacsys, Ultralibrarian and Snapeda",
+            "description_full": "Import library files from Octopart, Samacsys, Ultralibrarian and Snapeda.\n For usage and correct setup please read the Readme: \n https://github.com/Steffen-W/Import-LIB-KiCad-Plugin#use-of-the-application",
+            "identifier": "com.github.Steffen-W.impartGUI",
+            "license": "GPL-3.0",
+            "maintainer": {
+                "contact": {
+                    "github": "https://github.com/Steffen-W"
+                },
+                "name": "Steffen Wittemeier"
+            },
+            "name": "impart GUI for KiCad",
+            "resources": {
+                "homepage": "https://github.com/Steffen-W/impartGUI"
+            },
+            "tags": [
+                "import",
+                "library",
+                "octopart",
+                "samacsys",
+                "ultralibrarian",
+                "snapeda"
+            ],
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "9385284e93d21bdd9ed6e73f1afced97f688e6e9d22e40fe3776cb2b83ef201f",
+                    "download_size": 22407,
+                    "download_url": "https://github.com/Steffen-W/Import-LIB-KiCad-Plugin/releases/download/v0.2.0/Import-LIB-KiCad-Plugin.zip",
+                    "install_size": 52605,
+                    "kicad_version": "6.00",
+                    "status": "stable",
+                    "version": "0.2.0"
+                },
+                {
+                    "download_sha256": "bc042534930b3e117a4f25544c7d4cde3441004b763a0635412207906829b88f",
+                    "download_size": 25053,
+                    "download_url": "https://github.com/Steffen-W/Import-LIB-KiCad-Plugin/releases/download/v0.1.1/Import-LIB-KiCad-Plugin.zip",
+                    "install_size": 97762,
+                    "kicad_version": "6.00",
+                    "status": "stable",
+                    "version": "0.1.1"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "web": "https://asukiaaa.blogspot.com"
+                },
+                "name": "Asuki Kono"
+            },
+            "description": "Create gerber files for some PCB order services.",
+            "description_full": "Create zip files which includes gerber files for each PCB services.",
+            "identifier": "com.github.asukiaaa.gerber-to-order",
+            "license": "MIT",
+            "name": "gerber to order",
+            "resources": {
+                "homepage": "https://asukiaaa/gerber_to_order"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "fbe8eeb68cd4d4c204333c9e88dabc502ab969ec1ef6beab097fa9870796a872",
+                    "download_size": 19695,
+                    "download_url": "https://github.com/asukiaaa/gerber_to_order/releases/download/1.0.0/kicad-addon.zip",
+                    "install_size": 32808,
+                    "kicad_version": "6.0",
+                    "status": "stable",
+                    "version": "1.0.0"
+                }
+            ]
         }
     ]
 }
