@@ -1372,10 +1372,24 @@
             },
             "name": "Sierra Quote Plugin",
             "resources": {
-                "homepage": "https://www.protoexpress.com/kb"
+                "homepage": "https://www.protoexpress.com/kicad-quote-plugin/"
             },
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "9614c1c8ade4b96622bc7f8e162b9201b8227f3065d73c47639e06ac3f637993",
+                    "download_size": 214487,
+                    "download_url": "https://kicad-plugin-build-download-link.s3.amazonaws.com/sierra.kicad.order.v_3.zip",
+                    "install_size": 679758,
+                    "kicad_version": "6.0.0",
+                    "platforms": [
+                        "macos",
+                        "windows",
+                        "linux"
+                    ],
+                    "status": "stable",
+                    "version": "3.0"
+                },
                 {
                     "download_sha256": "4d85c248211de37a6b87e631128b376cd0fd760205a95ab03fe705369ef5dabc",
                     "download_size": 242128,
