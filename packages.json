@@ -2129,6 +2129,41 @@
                     "version": "1.0.0"
                 }
             ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "web": "https://circuitbreakerssl.com"
+                },
+                "name": "CircuitBreakers Robotics"
+            },
+            "description": "User-friendly library package for beginners by CircuitBreakers Robotics",
+            "description_full": "CircuitBreakers Robotics KiCAD library pack is a collection of common electronic components libraries for the free and open-source KiCAD PCB design software. The goal of CircuitBreakers KiCAD Libraries is to provide a user-friendly library package  for beginners.",
+            "identifier": "com.github.circuitbreakersrobotics.CB-KiCAD-Libraries",
+            "license": "CC-BY-SA-4.0",
+            "maintainer": {
+                "contact": {
+                    "web": "https://circuitbreakerssl.com"
+                },
+                "name": "CircuitBreakers Robotics"
+            },
+            "name": "CB KiCAD Libraries",
+            "resources": {
+                "GitHub": "https://github.com/circuitbreakersrobotics/CB_KiCAD_Libraries"
+            },
+            "type": "library",
+            "versions": [
+                {
+                    "download_sha256": "4ccf6b9d7cf47da55cc9cf26369ecac3b4899e8790469b3d9c51ad228394fe1f",
+                    "download_size": 32879956,
+                    "download_url": "https://github.com/circuitbreakersrobotics/CB_KiCAD_Libraries/releases/download/v0.3/CB_KiCAD_V7_Libraries_v0.3.zip",
+                    "install_size": 168410755,
+                    "kicad_version": "7",
+                    "status": "development",
+                    "version": "0.3"
+                }
+            ]
         }
     ]
 }
