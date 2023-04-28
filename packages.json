@@ -2153,17 +2153,7 @@
                 "GitHub": "https://github.com/circuitbreakersrobotics/CB_KiCAD_Libraries"
             },
             "type": "library",
-            "versions": [
-                {
-                    "download_sha256": "4ccf6b9d7cf47da55cc9cf26369ecac3b4899e8790469b3d9c51ad228394fe1f",
-                    "download_size": 32879956,
-                    "download_url": "https://github.com/circuitbreakersrobotics/CB_KiCAD_Libraries/releases/download/v0.3/CB_KiCAD_V7_Libraries_v0.3.zip",
-                    "install_size": 168410755,
-                    "kicad_version": "7",
-                    "status": "development",
-                    "version": "0.3"
-                }
-            ]
+            "versions": []
         }
     ]
 }
