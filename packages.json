@@ -1430,13 +1430,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "b1da147eef57d829c3dac7d4f3956d3f491520d52f928abbbdb16cba4595c39e",
-                    "download_size": 9407,
-                    "download_url": "https://github.com/pcbgogodev/PCBGOGO-Plug-in-for-Kicad/releases/download/0.1.0/KiCadToPCBGOGO_v0.1.0.zip",
-                    "install_size": 13827,
+                    "download_sha256": "60d5271a80aa3ebb062f48a17a56a9629726025436f1b100b9337d8fec38d96e",
+                    "download_size": 9716,
+                    "download_url": "https://github.com/pcbgogodev/PCBGOGO-Plug-in-for-Kicad/releases/download/0.1.1/KiCadToPCBGOGO_v0.1.1.zip",
+                    "install_size": 15008,
                     "kicad_version": "6.00",
                     "status": "testing",
-                    "version": "0.1.0"
+                    "version": "0.1.1"
                 }
             ]
         },
@@ -1537,13 +1537,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "16edcc2854269fd7cf706f20974abf2f88ae9583474b4bdde2b0eda686e5062e",
-                    "download_size": 10945,
-                    "download_url": "https://github.com/pcbgogodev/PCBGOGO-JP-Plug-in-for-Kicad/releases/download/0.1.1/KiCadToPCBGOGOJP_v0.1.1.zip",
-                    "install_size": 16322,
+                    "download_sha256": "8867901a893da0c812616673ff59c61e3152e7cd0b3f928f621d01a6be70fbef",
+                    "download_size": 10187,
+                    "download_url": "https://github.com/pcbgogodev/PCBGOGO-JP-Plug-in-for-Kicad/releases/download/0.1.2/KiCadToPCBGOGOJP_v0.1.2.zip",
+                    "install_size": 15241,
                     "kicad_version": "6.00",
                     "status": "testing",
-                    "version": "0.1.1"
+                    "version": "0.1.2"
                 }
             ]
         },
