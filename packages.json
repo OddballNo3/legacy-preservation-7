@@ -1022,10 +1022,10 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "6dcb51c812ac5c06d4852cf662b3c382e42acce7fd5b4e0c26abf59193e9ab0b",
-                    "download_size": 32491,
-                    "download_url": "https://github.com/MitjaNemec/ReplicateLayout/releases/download/2.0.10/ReplicateLayout-2.0.10-pcm.zip",
-                    "install_size": 119242,
+                    "download_sha256": "b32fafc0156450dbb2f5b1ef0d627bd021017aaf7e367e8e999388f43db09e56",
+                    "download_size": 32551,
+                    "download_url": "https://github.com/MitjaNemec/ReplicateLayout/releases/download/2.0.12/ReplicateLayout-2.0.12-pcm.zip",
+                    "install_size": 119458,
                     "kicad_version": "6.99",
                     "kicad_version_max": "7.1",
                     "platforms": [
@@ -1034,7 +1034,7 @@
                         "windows"
                     ],
                     "status": "stable",
-                    "version": "2.0.10"
+                    "version": "2.0.12"
                 },
                 {
                     "download_sha256": "6480cba669e1c56a41130cb488bc1da8db59591308b4aaed986a6c14f3e294f4",
@@ -1240,10 +1240,10 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "439da12c7a86675f137c67454535224865e1e9bbdb1df595c297e2590df1ffa5",
-                    "download_size": 27953,
-                    "download_url": "https://github.com/MitjaNemec/SaveRestoreLayout/releases/download/2.0.7/SaveRestoreLayout-2.0.7-pcm.zip",
-                    "install_size": 87772,
+                    "download_sha256": "7c306ba212998ac3e2497b71ea31aee6f7de503edfb2c2bb8fe4cdcbe21d6eea",
+                    "download_size": 27959,
+                    "download_url": "https://github.com/MitjaNemec/SaveRestoreLayout/releases/download/2.0.8/SaveRestoreLayout-2.0.8-pcm.zip",
+                    "install_size": 87800,
                     "kicad_version": "6.99",
                     "kicad_version_max": "7.1",
                     "platforms": [
@@ -1252,7 +1252,7 @@
                         "windows"
                     ],
                     "status": "stable",
-                    "version": "2.0.7"
+                    "version": "2.0.8"
                 },
                 {
                     "download_sha256": "d559e12cce0b0ebe8b9c313ce62d0b358ef462fba53de5e063ebed3f0e9cb982",
