@@ -888,10 +888,10 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "82c437b2bbc3673aafd395fda68b158c9298bbdc65922078d6811042eabfd247",
-                    "download_size": 16284,
-                    "download_url": "https://github.com/MitjaNemec/Archive3DModels/releases/download/1.0.8/Archive3DModels-1.0.8-pcm.zip",
-                    "install_size": 34720,
+                    "download_sha256": "d7e9552f23f20c4a927b1ef7cb811bf3dec010eeca10cb660c416eb4bba10bfe",
+                    "download_size": 16394,
+                    "download_url": "https://github.com/MitjaNemec/Archive3DModels/releases/download/1.0.9/Archive3DModels-1.0.9-pcm.zip",
+                    "install_size": 35786,
                     "kicad_version": "6.0",
                     "kicad_version_max": "7.0",
                     "platforms": [
@@ -900,7 +900,7 @@
                         "windows"
                     ],
                     "status": "stable",
-                    "version": "1.0.8"
+                    "version": "1.0.9"
                 }
             ]
         },
@@ -1022,10 +1022,10 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "b32fafc0156450dbb2f5b1ef0d627bd021017aaf7e367e8e999388f43db09e56",
-                    "download_size": 32551,
-                    "download_url": "https://github.com/MitjaNemec/ReplicateLayout/releases/download/2.0.12/ReplicateLayout-2.0.12-pcm.zip",
-                    "install_size": 119458,
+                    "download_sha256": "22869be3262a59ee3a25b09f6b9142146fd2373dc63e552aad7afd6d272c8e5d",
+                    "download_size": 32549,
+                    "download_url": "https://github.com/MitjaNemec/ReplicateLayout/releases/download/2.0.13/ReplicateLayout-2.0.13-pcm.zip",
+                    "install_size": 119459,
                     "kicad_version": "6.99",
                     "kicad_version_max": "7.1",
                     "platforms": [
@@ -1034,7 +1034,7 @@
                         "windows"
                     ],
                     "status": "stable",
-                    "version": "2.0.12"
+                    "version": "2.0.13"
                 },
                 {
                     "download_sha256": "6480cba669e1c56a41130cb488bc1da8db59591308b4aaed986a6c14f3e294f4",
