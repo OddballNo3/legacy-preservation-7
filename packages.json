@@ -1215,13 +1215,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "e60eb4914c03e4fd875c762fe4625345f557da24b98e2cafaee59dc0620ffbb3",
-                    "download_size": 10409,
-                    "download_url": "https://github.com/pcbway/PCBWay-Plug-in-for-Kicad/releases/download/0.1.3/KiCadToPCBWay_v0.1.3.zip",
-                    "install_size": 16423,
+                    "download_sha256": "0caa8fe94c60d1fed4186f2dc33850436164f4b44b1366a5921e218803d91131",
+                    "download_size": 11346,
+                    "download_url": "https://github.com/pcbway/PCBWay-Plug-in-for-Kicad/releases/download/0.2.1/KiCadToPCBWay_v0.2.1.zip",
+                    "install_size": 19576,
                     "kicad_version": "6.00",
                     "status": "testing",
-                    "version": "0.1.3"
+                    "version": "0.2.1"
                 }
             ]
         },
