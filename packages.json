@@ -1400,6 +1400,20 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "8a00c87a3ba89474f09de9561ad0c7ad22b4568af11663d426e2f0abc39f40a2",
+                    "download_size": 215378,
+                    "download_url": "https://kicad-plugin-build-download-link.s3.amazonaws.com/sierra.kicad.order.v3.1.zip",
+                    "install_size": 683140,
+                    "kicad_version": "6.0.0",
+                    "platforms": [
+                        "macos",
+                        "windows",
+                        "linux"
+                    ],
+                    "status": "stable",
+                    "version": "3.1"
+                },
+                {
                     "download_sha256": "9614c1c8ade4b96622bc7f8e162b9201b8227f3065d73c47639e06ac3f637993",
                     "download_size": 214487,
                     "download_url": "https://kicad-plugin-build-download-link.s3.amazonaws.com/sierra.kicad.order.v_3.zip",
@@ -1641,6 +1655,21 @@
             ],
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "922f5daac3ad5daeb76fb128ff509a108b37ddfcd4d8bf0902a95e1ab7f3c042",
+                    "download_size": 51780,
+                    "download_url": "https://github.com/jsreynaud/kicad-action-scripts/releases/download/v7.0-0.4.0/kicad-action-scripts_v7.0-0.4.0.zip",
+                    "install_size": 288098,
+                    "kicad_version": "7.0",
+                    "kicad_version_max": "7.0",
+                    "platforms": [
+                        "linux",
+                        "macos",
+                        "windows"
+                    ],
+                    "status": "stable",
+                    "version": "7.0.4"
+                },
                 {
                     "download_sha256": "643ea19928db3a8451d044e9cfa42cd3ee452bc8a72bfc6b0d60f68c1748e5cc",
                     "download_size": 51208,
