@@ -2176,10 +2176,19 @@
             "license": "MIT",
             "name": "gerber to order",
             "resources": {
-                "homepage": "https://asukiaaa/gerber_to_order"
+                "homepage": "https://github.com/asukiaaa/gerber_to_order"
             },
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "c03d99400a62fa2e3ce17699af01d75ea0aca897c8e1d281fa31020b7ecb8fc8",
+                    "download_size": 19858,
+                    "download_url": "https://github.com/asukiaaa/gerber_to_order/releases/download/1.0.2/kicad-addon.zip",
+                    "install_size": 33329,
+                    "kicad_version": "6.0",
+                    "status": "stable",
+                    "version": "1.0.2"
+                },
                 {
                     "download_sha256": "4a937d06316c02b710017d4c96d6905b824acdce993f6d7666cf9df862e91be1",
                     "download_size": 19851,
