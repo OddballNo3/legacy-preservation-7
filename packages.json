@@ -1031,10 +1031,10 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "22869be3262a59ee3a25b09f6b9142146fd2373dc63e552aad7afd6d272c8e5d",
-                    "download_size": 32549,
-                    "download_url": "https://github.com/MitjaNemec/ReplicateLayout/releases/download/2.0.13/ReplicateLayout-2.0.13-pcm.zip",
-                    "install_size": 119459,
+                    "download_sha256": "fc76bf573b030e9ae85b2d0b2c625bf2d6d0ad620ad639d531b7ae4f51f6c7a1",
+                    "download_size": 33421,
+                    "download_url": "https://github.com/MitjaNemec/ReplicateLayout/releases/download/2.1.0/ReplicateLayout-2.1.0-pcm.zip",
+                    "install_size": 127559,
                     "kicad_version": "6.99",
                     "kicad_version_max": "7.1",
                     "platforms": [
@@ -1043,7 +1043,7 @@
                         "windows"
                     ],
                     "status": "stable",
-                    "version": "2.0.13"
+                    "version": "2.1.0"
                 },
                 {
                     "download_sha256": "6480cba669e1c56a41130cb488bc1da8db59591308b4aaed986a6c14f3e294f4",
@@ -2234,6 +2234,41 @@
             },
             "type": "library",
             "versions": []
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "web": "https://github.com/74th"
+                },
+                "name": "Atsushi Morimoto (@74th)"
+            },
+            "description": "high contrast monokai theme arranged by @74th",
+            "description_full": "high contrast monokai theme arranged by @74th",
+            "identifier": "com.github.74th.kicad-highcontrast-monokai-theme.monokai-high-contrast",
+            "license": "MIT",
+            "maintainer": {
+                "contact": {
+                    "web": "https://github.com/74th/kicad-highcontrast-monokai-theme"
+                },
+                "name": "Atsushi Morimoto (@74th)"
+            },
+            "name": "Monokai High Contrast",
+            "resources": {
+                "Github": "https://github.com/74th/kicad-highcontrast-monokai-theme"
+            },
+            "type": "colortheme",
+            "versions": [
+                {
+                    "download_sha256": "a631d510e3ec69d5076c8d105695ae88099b3d16e1f5bf88b00002d1311b7f86",
+                    "download_size": 12585,
+                    "download_url": "https://github.com/74th/kicad-highcontrast-monokai-theme/releases/download/v1.0.1/com.github.74th.kicad-highcontrast-monokai-theme.monokai-high-contrast_v1.0.1_pcm.zip",
+                    "install_size": 20923,
+                    "kicad_version": "6.00",
+                    "status": "stable",
+                    "version": "1.0.1"
+                }
+            ]
         }
     ]
 }
