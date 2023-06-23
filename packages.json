@@ -2130,7 +2130,7 @@
             },
             "name": "impart GUI for KiCad",
             "resources": {
-                "homepage": "https://github.com/Steffen-W/impartGUI"
+                "homepage": "https://github.com/Steffen-W/Import-LIB-KiCad-Plugin"
             },
             "tags": [
                 "import",
@@ -2142,6 +2142,15 @@
             ],
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "9850811d03e4c2bb3e84ec4f15dd31238600aa0b1481a8c4978319761da27e78",
+                    "download_size": 24870,
+                    "download_url": "https://github.com/Steffen-W/Import-LIB-KiCad-Plugin/releases/download/v0.3.0/Import-LIB-KiCad-Plugin.zip",
+                    "install_size": 57178,
+                    "kicad_version": "6.00",
+                    "status": "stable",
+                    "version": "0.3.0"
+                },
                 {
                     "download_sha256": "9385284e93d21bdd9ed6e73f1afced97f688e6e9d22e40fe3776cb2b83ef201f",
                     "download_size": 22407,
