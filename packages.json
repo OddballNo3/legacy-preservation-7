@@ -1947,13 +1947,13 @@
             "type": "library",
             "versions": [
                 {
-                    "download_sha256": "f231124b2f3166a82eac100f3804c9fd2e57bf996bb2b0051ed02dcfd1cea80d",
-                    "download_size": 136396,
-                    "download_url": "https://github.com/Alarm-Siren/arduino-kicad-library/releases/download/v4.0.1/arduino-kicad-library-4.0.1-pcm.zip",
-                    "install_size": 774127,
+                    "download_sha256": "4c47616f08c15c8d97f038ad374b8f0a308fcac3331d1d2052b8881021ca7cef",
+                    "download_size": 154324,
+                    "download_url": "https://github.com/Alarm-Siren/arduino-kicad-library/releases/download/v4.1.0/arduino-kicad-library-4.1.0-pcm.zip",
+                    "install_size": 876145,
                     "kicad_version": "6.0",
                     "status": "stable",
-                    "version": "4.0.1"
+                    "version": "4.1.0"
                 }
             ]
         },
