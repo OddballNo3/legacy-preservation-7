@@ -1035,10 +1035,10 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "fc76bf573b030e9ae85b2d0b2c625bf2d6d0ad620ad639d531b7ae4f51f6c7a1",
-                    "download_size": 33421,
-                    "download_url": "https://github.com/MitjaNemec/ReplicateLayout/releases/download/2.1.0/ReplicateLayout-2.1.0-pcm.zip",
-                    "install_size": 127559,
+                    "download_sha256": "0885180a83d251ab76a7f952248e69af7415ee67e319bcda0497e73ffda41021",
+                    "download_size": 34105,
+                    "download_url": "https://github.com/MitjaNemec/ReplicateLayout/releases/download/2.1.3/ReplicateLayout-2.1.3-pcm.zip",
+                    "install_size": 129993,
                     "kicad_version": "6.99",
                     "kicad_version_max": "7.1",
                     "platforms": [
@@ -1047,7 +1047,7 @@
                         "windows"
                     ],
                     "status": "stable",
-                    "version": "2.1.0"
+                    "version": "2.1.3"
                 },
                 {
                     "download_sha256": "6480cba669e1c56a41130cb488bc1da8db59591308b4aaed986a6c14f3e294f4",
@@ -1315,13 +1315,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "44671b79f4564e2aafed5cbe370f3785a779e42262384067f65b53aa333a2159",
-                    "download_size": 13697,
-                    "download_url": "https://github.com/bennymeg/JLC-Plugin-for-KiCad/releases/download/2.2.0/JLC-Plugin-for-KiCad-2.2.0.zip",
-                    "install_size": 26967,
+                    "download_sha256": "f015affbeacef6217c0da80f53ecf4d143c304d795bc6f5913a9844425e300e3",
+                    "download_size": 14636,
+                    "download_url": "https://github.com/bennymeg/JLC-Plugin-for-KiCad/releases/download/3.0.0/JLC-Plugin-for-KiCad-3.0.0.zip",
+                    "install_size": 31053,
                     "kicad_version": "6.00",
                     "status": "stable",
-                    "version": "2.2.0"
+                    "version": "3.0.0"
                 }
             ]
         },
@@ -1779,6 +1779,15 @@
             ],
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "27c68e121f312cf0761a062fecc8b071997fce135c47801682402e8be62a231b",
+                    "download_size": 22174,
+                    "download_url": "https://github.com/adamws/kicad-kbplacer/releases/download/v0.5/kicad-kbplacer.zip",
+                    "install_size": 65533,
+                    "kicad_version": "6.0",
+                    "status": "stable",
+                    "version": "0.5"
+                },
                 {
                     "download_sha256": "b04e271dcec90745f786659bddabece2a378d6de626b30c95cc8a2822426222d",
                     "download_size": 17579,
