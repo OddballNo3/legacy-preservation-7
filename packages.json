@@ -901,10 +901,10 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "d7e9552f23f20c4a927b1ef7cb811bf3dec010eeca10cb660c416eb4bba10bfe",
-                    "download_size": 16394,
-                    "download_url": "https://github.com/MitjaNemec/Archive3DModels/releases/download/1.0.9/Archive3DModels-1.0.9-pcm.zip",
-                    "install_size": 35786,
+                    "download_sha256": "1a24acfff4d324dab903d442473c7d533b7422e6b0f03b152d8c81835b74b2f0",
+                    "download_size": 16368,
+                    "download_url": "https://github.com/MitjaNemec/Archive3DModels/releases/download/1.0.10/Archive3DModels-1.0.10-pcm.zip",
+                    "install_size": 35774,
                     "kicad_version": "6.0",
                     "kicad_version_max": "7.0",
                     "platforms": [
@@ -913,7 +913,7 @@
                         "windows"
                     ],
                     "status": "stable",
-                    "version": "1.0.9"
+                    "version": "1.0.10"
                 }
             ]
         },
@@ -980,10 +980,10 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "8756ad42e6286b186295f3b21e8c2af749232ab886baa092613f5be8a6e2bd9b",
-                    "download_size": 22930,
-                    "download_url": "https://github.com/MitjaNemec/PlaceFootprints/releases/download/2.0.3/PlaceFootprints-2.0.3-pcm.zip",
-                    "install_size": 80281,
+                    "download_sha256": "00cbafcb7e578c8b4fe84e9fc45f50467c100a5d1fb25d5da87adb9b33fdabae",
+                    "download_size": 23970,
+                    "download_url": "https://github.com/MitjaNemec/PlaceFootprints/releases/download/2.1.2/PlaceFootprints-2.1.2-pcm.zip",
+                    "install_size": 92692,
                     "kicad_version": "7.0",
                     "kicad_version_max": "7.1",
                     "platforms": [
@@ -992,7 +992,7 @@
                         "windows"
                     ],
                     "status": "stable",
-                    "version": "2.0.3"
+                    "version": "2.1.2"
                 },
                 {
                     "download_sha256": "a6a838d34fbe07fba0909c22d0bfeed27c5430250dc837f1348c0578237031a8",
