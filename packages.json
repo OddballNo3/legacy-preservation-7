@@ -2355,6 +2355,41 @@
                     "version": "1.0"
                 }
             ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "web": "https://github.com/Sajitha-Aldeniya"
+                },
+                "name": "Sajitha Aldeniya"
+            },
+            "description": "Save circuits as blocks and reuse them later in different projects or in the same project. ",
+            "description_full": "A plug-in can be used to save circuits as blocks. Then these circuit blocks can be reused in different projects. This plug-in aims to reduce schematic drawing time significantly. \nTo create a schematic block, first, select the circuit and copy it to the clipboard (Ctrl+C). Then open up the plug-in and give it a name by writing it in the text field at the top. Click the \u201cSave Block\u201d Button to save it in the working directory. If you want to change the working directory, you can click the \u201cChange Working Directory\u201d button. All the blocks are saved in the working directory. Also, all the blocks in that directory will be listed in the List box. \nTo import a Schematic Block to the project, first, select the Block in the plugin and click \u201cImport Selected Block to Clipboard\u201d. Go to the schematic and paste it on the sheet. ",
+            "identifier": "com.github.Sajitha-Aldeniya.KiCAD-Schematic-Blocks-Plugin",
+            "license": "MIT",
+            "maintainer": {
+                "contact": {
+                    "web": "https://github.com/Sajitha-Aldeniya/KiCAD-Schematic-Blocks-Plugin"
+                },
+                "name": "Sajitha Aldeniya"
+            },
+            "name": "Schematic Blocks Plug-In",
+            "resources": {
+                "homepage": "https://github.com/Sajitha-Aldeniya/KiCAD-Schematic-Blocks-Plugin"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "fcff8020f497017db902540e9776949379cc96c30ff265f06ab83219735134ef",
+                    "download_size": 8270,
+                    "download_url": "https://github.com/Sajitha-Aldeniya/KiCAD-Schematic-Blocks-Plugin/releases/download/v0.1/Schematic_Block_Plugin_v0.1.zip",
+                    "install_size": 19326,
+                    "kicad_version": "6",
+                    "status": "testing",
+                    "version": "0.1"
+                }
+            ]
         }
     ]
 }
