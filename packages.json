@@ -781,13 +781,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "ed3778fc79a96e33affe0da5bc057163022ed9fc645a3fa01e5156e4a7ac60cd",
-                    "download_size": 9544,
-                    "download_url": "https://github.com/yaqwsx/KiKit/releases/download/v1.1.0/pcm-kikit.zip",
-                    "install_size": 10590,
+                    "download_sha256": "af7d8142f9820ab2ab8aaf0ff4b1668744a97100908251d372b9ba4813e23550",
+                    "download_size": 9533,
+                    "download_url": "https://github.com/yaqwsx/KiKit/releases/download/v1.4.0/pcm-kikit.zip",
+                    "install_size": 10579,
                     "kicad_version": "6.0",
                     "status": "stable",
-                    "version": "1.1.0"
+                    "version": "1.4.0"
                 }
             ]
         },
@@ -820,13 +820,13 @@
             "type": "library",
             "versions": [
                 {
-                    "download_sha256": "241314947e56983287a9fa4a74286c5eae5de6421374b5983127e68f9f144d48",
-                    "download_size": 11217,
-                    "download_url": "https://github.com/yaqwsx/KiKit/releases/download/v1.1.0/pcm-kikit-lib.zip",
-                    "install_size": 14934,
+                    "download_sha256": "927c818e9b593830840c46000c32b48051ee3053f37431ef0f7712365c7030e1",
+                    "download_size": 11218,
+                    "download_url": "https://github.com/yaqwsx/KiKit/releases/download/v1.4.0/pcm-kikit-lib.zip",
+                    "install_size": 14935,
                     "kicad_version": "6.0",
                     "status": "stable",
-                    "version": "1.1.0"
+                    "version": "1.4.0"
                 }
             ]
         },
@@ -2400,6 +2400,80 @@
                     "kicad_version": "6",
                     "status": "testing",
                     "version": "0.1"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "email": "gaurav@gauravmanek.com",
+                    "web": "https://gauravmanek.com/"
+                },
+                "name": "Gaurav Manek"
+            },
+            "description": "Place keys according to a KLE specificaiton",
+            "description_full": "Places footprints according to a keyboard-layout-editor.com specification. Only moves keys that are not at a valid position, so swapping keys is simple!",
+            "identifier": "com.github.gauravmm.kleplacement",
+            "license": "MIT",
+            "maintainer": {
+                "contact": {
+                    "email": "gaurav@gauravmanek.com",
+                    "web": "https://gauravmanek.com/"
+                },
+                "name": "Gaurav Manek"
+            },
+            "name": "KLEPlacement",
+            "resources": {
+                "homepage": "https://github.com/gauravmm/KLEPlacement"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "41bc9614738721739459401a2822ce68f17ae0e6258ce0e745ded6eea7bd1793",
+                    "download_size": 10044,
+                    "download_url": "https://github.com/gauravmm/KLEPlacement/releases/download/1.0.1/package.zip",
+                    "install_size": 19494,
+                    "kicad_version": "7.0",
+                    "status": "stable",
+                    "version": "1.0.1"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "email": "gaurav@gauravmanek.com",
+                    "web": "https://gauravmanek.com/"
+                },
+                "name": "Gaurav Manek"
+            },
+            "description": "Enforce sub-PCB layouts for sub-schematics",
+            "description_full": "Define a sub-PCB next to your sub-schematic file, and HierarchicalPCB will propagate that layout to the final PCB. Organize your PCB layouts for maximum reusability!",
+            "identifier": "com.github.gauravmm.hierarchicalpcb",
+            "license": "MIT",
+            "maintainer": {
+                "contact": {
+                    "email": "gaurav@gauravmanek.com",
+                    "web": "https://gauravmanek.com/"
+                },
+                "name": "Gaurav Manek"
+            },
+            "name": "HierarchicalPCB",
+            "resources": {
+                "homepage": "https://github.com/gauravmm/HierarchicalPcb"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "8186cf0502f9f6c9d982144302d336e891adeb49f6928526d6e5036a0044001d",
+                    "download_size": 25154,
+                    "download_url": "https://github.com/gauravmm/HierarchicalPcb/releases/download/1.0.0/package.zip",
+                    "install_size": 52023,
+                    "kicad_version": "7.0",
+                    "status": "stable",
+                    "version": "1.0.0"
                 }
             ]
         }
