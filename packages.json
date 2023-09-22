@@ -2476,6 +2476,45 @@
                     "version": "1.0.0"
                 }
             ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "github": "https://github.com/sparkfun",
+                    "twitter": "https://twitter.com/sparkfun",
+                    "web": "https://sparkfun.com"
+                },
+                "name": "SparkFun"
+            },
+            "description": "SparkFun's simple PCB panelizer for KiCad 7",
+            "description_full": "Converts a single PCB into a panel of multiple PCBs with v-scores in between",
+            "identifier": "com.github.sparkfun.SparkFunKiCadPanelizer",
+            "license": "MIT",
+            "maintainer": {
+                "contact": {
+                    "github": "https://github.com/sparkfun",
+                    "twitter": "https://twitter.com/sparkfun",
+                    "web": "https://sparkfun.com"
+                },
+                "name": "SparkFun"
+            },
+            "name": "SparkFun KiCad Panelizer",
+            "resources": {
+                "homepage": "https://github.com/sparkfun/SparkFun_KiCad_Panelizer"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "9567015c8aaa68e1b6e0f8ed90fec89189b6f6ea74042912656d8ba76fb5c8e0",
+                    "download_size": 21655,
+                    "download_url": "https://github.com/sparkfun/SparkFun_KiCad_Panelizer/releases/download/v1.0.1/SparkFunKiCadPanelizer-1.0.1-pcm.zip",
+                    "install_size": 85813,
+                    "kicad_version": "7.0",
+                    "status": "stable",
+                    "version": "1.0.1"
+                }
+            ]
         }
     ]
 }
