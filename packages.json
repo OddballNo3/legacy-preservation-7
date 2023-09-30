@@ -1315,13 +1315,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "f015affbeacef6217c0da80f53ecf4d143c304d795bc6f5913a9844425e300e3",
-                    "download_size": 14636,
-                    "download_url": "https://github.com/bennymeg/JLC-Plugin-for-KiCad/releases/download/3.0.0/JLC-Plugin-for-KiCad-3.0.0.zip",
-                    "install_size": 31053,
+                    "download_sha256": "812d65d9e1ebbbdb3e11c7678a97ebc3ec2cfd996ac6b7cc0608bab606f26ff5",
+                    "download_size": 15624,
+                    "download_url": "https://github.com/bennymeg/JLC-Plugin-for-KiCad/releases/download/3.1.0/JLC-Plugin-for-KiCad-3.1.0.zip",
+                    "install_size": 34041,
                     "kicad_version": "6.00",
                     "status": "stable",
-                    "version": "3.0.0"
+                    "version": "3.1.0"
                 }
             ]
         },
@@ -2554,6 +2554,15 @@
             ],
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "3b9060b3bddddd4d25849bf57cfeb86a5d1c41badd793e5e0c08617a3fd4e68f",
+                    "download_size": 22257,
+                    "download_url": "https://github.com/Steffen-W/KiCad-Parasitics/releases/download/2023.09.29/KiCad-Parasitics.zip",
+                    "install_size": 65128,
+                    "kicad_version": "7.00",
+                    "status": "stable",
+                    "version": "2023.09.29"
+                },
                 {
                     "download_sha256": "a1e147532caf614aeec4c93466ced794c2dfef9f75dc058fb77d12b7a5835e6b",
                     "download_size": 46452,
