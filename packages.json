@@ -2555,6 +2555,15 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "c69fc13633bc22587fa8848c832e60fc653b193c161d2df1ceb4fe38bbcd3838",
+                    "download_size": 22604,
+                    "download_url": "https://github.com/Steffen-W/KiCad-Parasitics/releases/download/2023.10.11/KiCad-Parasitics.zip",
+                    "install_size": 67026,
+                    "kicad_version": "7.00",
+                    "status": "stable",
+                    "version": "2023.10.11"
+                },
+                {
                     "download_sha256": "3b9060b3bddddd4d25849bf57cfeb86a5d1c41badd793e5e0c08617a3fd4e68f",
                     "download_size": 22257,
                     "download_url": "https://github.com/Steffen-W/KiCad-Parasitics/releases/download/2023.09.29/KiCad-Parasitics.zip",
