@@ -1735,23 +1735,34 @@
             "$schema": "https://go.kicad.org/pcm/schemas/v1",
             "author": {
                 "contact": {
-                    "web": "https://adamws.github.io/"
+                    "web": "https://adamws.github.io"
                 },
-                "name": "Adam Wysocki (adamws)"
+                "name": "adamws"
             },
             "description": "Plugin for mechanical keyboard design",
-            "description_full": "Plugin for mechanical keyboard design.\nIt features automatic key placement based on popular layout description from www.keyboard-layout-editor.com",
+            "description_full": "Plugin for mechanical keyboard design.\nIt features automatic key placement and routing based on various layout descriptions like <a href='www.keyboard-layout-editor.com'>kle</a>, <a href='www.github.com/ergogen/ergogen'>ergogen</a> and <a href='www.caniusevia.com'>via</a>.\nTo learn more visit project's homepage.",
             "identifier": "com.github.adamws.kicad-kbplacer",
             "license": "GPL-3.0",
             "name": "Keyboard footprints placer",
             "resources": {
-                "homepage": "https://github.com/adamws/kicad-kbplacer"
+                "Bug Tracker": "https://github.com/adamws/kicad-kbplacer/issues",
+                "Homepage": "https://github.com/adamws/kicad-kbplacer",
+                "Sponsor": "https://ko-fi.com/adamws"
             },
             "tags": [
                 "keyboard"
             ],
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "00e414b6030cdff997e5b6598e05e9fd403e84ae67c13b866aedf3fce923bab4",
+                    "download_size": 141892,
+                    "download_url": "https://github.com/adamws/kicad-kbplacer/releases/download/v0.7/kbplacer-0.7.zip",
+                    "install_size": 138688,
+                    "kicad_version": "6.0",
+                    "status": "stable",
+                    "version": "0.7"
+                },
                 {
                     "download_sha256": "a368b94979642144a97d74d0af3bb655435deee56d81e5df19dbd78aaeaafa6a",
                     "download_size": 38823,
