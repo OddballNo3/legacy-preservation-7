@@ -2668,6 +2668,15 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "5367448e63cd824a60f47d85fdd379e7072eaceab6e93d2a2af3791a4b54aa25",
+                    "download_size": 12911,
+                    "download_url": "https://git.jaseg.de/kimesh.git/plain/de.jaseg.kimesh.plugin-v1.0.1.zip?h=v1.0.1",
+                    "install_size": 45187,
+                    "kicad_version": "7.99",
+                    "status": "stable",
+                    "version": "1.0.1"
+                },
+                {
                     "download_sha256": "59da3a8a13be001fb6f5eee9e1d346f4beee6c0d736856b2da205db290ad21a6",
                     "download_size": 12895,
                     "download_url": "https://git.jaseg.de/kimesh.git/plain/de.jaseg.kimesh.plugin-v1.0.0.zip?h=v1.0.0",
@@ -2698,6 +2707,15 @@
             },
             "type": "library",
             "versions": [
+                {
+                    "download_sha256": "00bc9b6e264ee4f72324909e40dbc2d7d2ec6e91d150639d52492fe305c17620",
+                    "download_size": 822997,
+                    "download_url": "https://git.jaseg.de/kimesh.git/plain/de.jaseg.kimesh.footprints-v1.0.1.zip?h=v1.0.1",
+                    "install_size": 4803868,
+                    "kicad_version": "7.99",
+                    "status": "stable",
+                    "version": "1.0.1"
+                },
                 {
                     "download_sha256": "e0c1a2752090def465afa6f6c38baeb74a6544e79e87de3019087c41a3f2790e",
                     "download_size": 822342,
