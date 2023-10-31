@@ -1404,6 +1404,20 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "9f28ea1a1a4f1414e51ac92445e9fd657f23781187f1aa69c68eff167a59aea6",
+                    "download_size": 212872,
+                    "download_url": "https://kicad-plugin-build-download-link.s3.amazonaws.com/sierra.kicad.order.v4.1.zip",
+                    "install_size": 2050175,
+                    "kicad_version": "6.0.0",
+                    "platforms": [
+                        "macos",
+                        "windows",
+                        "linux"
+                    ],
+                    "status": "stable",
+                    "version": "4.1"
+                },
+                {
                     "download_sha256": "8a9e6e4e3b8a9915380d41b266f8a759319ecdb0c77ae93736306872c1ab12eb",
                     "download_size": 212742,
                     "download_url": "https://kicad-plugin-build-download-link.s3.amazonaws.com/sierra.kicad.order.v4.0.zip",
@@ -1479,6 +1493,15 @@
             },
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "9806754c2448c6d4d6ea704f2627b2b31448fa39e8c4aa8c400dc19cecda0222",
+                    "download_size": 4568228,
+                    "download_url": "https://github.com/freerouting/freerouting/raw/master/integrations/KiCad/kicad-freerouting-1.9.0.zip",
+                    "install_size": 5086728,
+                    "kicad_version": "6.0",
+                    "status": "stable",
+                    "version": "1.9.0"
+                },
                 {
                     "download_sha256": "ba428e2abe408ea5d3b97b451514b1e6ba5defe04a917e27b48c40e48d0d52b8",
                     "download_size": 4309439,
@@ -2668,6 +2691,15 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "25b2cc22a77ae145f3cfda263b09a1fd23fa26fddc05f023b02cddfb4b0939fe",
+                    "download_size": 13439,
+                    "download_url": "https://git.jaseg.de/kimesh.git/plain/de.jaseg.kimesh.plugin-v1.1.0.zip?h=v1.1.0",
+                    "install_size": 48310,
+                    "kicad_version": "7.99",
+                    "status": "stable",
+                    "version": "1.1.0"
+                },
+                {
                     "download_sha256": "5367448e63cd824a60f47d85fdd379e7072eaceab6e93d2a2af3791a4b54aa25",
                     "download_size": 12911,
                     "download_url": "https://git.jaseg.de/kimesh.git/plain/de.jaseg.kimesh.plugin-v1.0.1.zip?h=v1.0.1",
@@ -2707,6 +2739,15 @@
             },
             "type": "library",
             "versions": [
+                {
+                    "download_sha256": "ce2c4849fafc3b3aa0ce7c2c9c5a7256181f5e24a59cb5b901da06a8ffb9e0a7",
+                    "download_size": 912925,
+                    "download_url": "https://git.jaseg.de/kimesh.git/plain/de.jaseg.kimesh.footprints-v1.1.0.zip?h=v1.1.0",
+                    "install_size": 5091564,
+                    "kicad_version": "7.99",
+                    "status": "stable",
+                    "version": "1.1.0"
+                },
                 {
                     "download_sha256": "00bc9b6e264ee4f72324909e40dbc2d7d2ec6e91d150639d52492fe305c17620",
                     "download_size": 822997,
