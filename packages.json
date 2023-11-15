@@ -2776,6 +2776,45 @@
                     "version": "1.0.0"
                 }
             ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "web": "https://github.com/DIaLOGIKa-GmbH"
+                },
+                "name": "Tim Goll, DIaLOGIKa"
+            },
+            "description": "Generates PCB coils for KiCad",
+            "description_full": "Toolkit for generating PCB coils from within KiCad and using them as footprints.\n\nAll parameters can be set from within a UI that can be found in the action toolbar.",
+            "identifier": "com.github.DIaLOGIKa-GmbH.kicad-coil-creator",
+            "license": "GPL-3.0",
+            "name": "PCB Coil Generator",
+            "resources": {
+                "homepage": "https://github.com/DIaLOGIKa-GmbH/kicad-coil-creator"
+            },
+            "tags": [
+                "coils",
+                "inductors",
+                "toolkit"
+            ],
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "8b40bafa272671d433dcb56f2e96107f0afc0acd622089e24195389422837b90",
+                    "download_size": 17346,
+                    "download_url": "https://github.com/DIaLOGIKa-GmbH/kicad-coil-creator/releases/download/v1.0.0/coil_generator_v1.0.0.zip",
+                    "install_size": 38033,
+                    "kicad_version": "7.00",
+                    "platforms": [
+                        "linux",
+                        "macos",
+                        "windows"
+                    ],
+                    "status": "stable",
+                    "version": "1.0.0"
+                }
+            ]
         }
     ]
 }
