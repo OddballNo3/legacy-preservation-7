@@ -2824,6 +2824,84 @@
                     "version": "1.0.0"
                 }
             ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "github": "https://github.com/sparkfun",
+                    "twitter": "https://twitter.com/sparkfun",
+                    "web": "https://sparkfun.com"
+                },
+                "name": "SparkFun"
+            },
+            "description": "SparkFun's simple PCB CAMmer (Gerber generator) for KiCad 7",
+            "description_full": "Generates the Gerber and drill files for a KiCad PCB and zips them",
+            "identifier": "com.github.sparkfun.SparkFunKiCadCAMmer",
+            "license": "MIT",
+            "maintainer": {
+                "contact": {
+                    "github": "https://github.com/sparkfun",
+                    "twitter": "https://twitter.com/sparkfun",
+                    "web": "https://sparkfun.com"
+                },
+                "name": "SparkFun"
+            },
+            "name": "SparkFun KiCad CAMmer",
+            "resources": {
+                "homepage": "https://github.com/sparkfun/SparkFun_KiCad_CAMmer"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "c95f2f6caaeb516945f579314b7ca8e2e1ee0ee51126737b244a91a76ff7951d",
+                    "download_size": 14603,
+                    "download_url": "https://github.com/sparkfun/SparkFun_KiCad_CAMmer/releases/download/v1.0.0/SparkFunKiCadCAMmer-1.0.0-pcm.zip",
+                    "install_size": 38626,
+                    "kicad_version": "7.0",
+                    "status": "stable",
+                    "version": "1.0.0"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "github": "https://github.com/lethalbit",
+                    "mastodon": "https://chaos.social/@lethalbit",
+                    "website": "https://lethalbit.net"
+                },
+                "name": "Aki Van Ness"
+            },
+            "description": "A dark and vibrant color scheme by @lethalbit",
+            "description_full": "A dark and vibrant color scheme by @lethalbit",
+            "identifier": "net.lethalbit.arcana",
+            "license": "CC-BY-NC-SA-4.0",
+            "maintainer": {
+                "contact": {
+                    "github": "https://github.com/lethalbit",
+                    "mastodon": "https://chaos.social/@lethalbit",
+                    "website": "https://lethalbit.net"
+                },
+                "name": "Aki Van Ness"
+            },
+            "name": "Arcana",
+            "resources": {
+                "github": "https://github.com/lethalbit/arcana-kicad"
+            },
+            "type": "colortheme",
+            "versions": [
+                {
+                    "download_sha256": "a1192841d2a273df686bf97bcea5fff38f1ee7eaa84269403d42b124b8caaa05",
+                    "download_size": 13029,
+                    "download_url": "https://github.com/lethalbit/arcana-kicad/releases/download/2023.11.21/kicad-arcana.zip",
+                    "install_size": 20206,
+                    "kicad_version": "7.0",
+                    "status": "stable",
+                    "version": "2023.11.21"
+                }
+            ]
         }
     ]
 }
