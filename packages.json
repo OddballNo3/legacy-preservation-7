@@ -1348,17 +1348,7 @@
                 "homepage": "https://gitlab.com/nextpcbofficial/NextPCB-Plug-in-for-Kicad"
             },
             "type": "plugin",
-            "versions": [
-                {
-                    "download_sha256": "0dd8603e78a183fb47ab2a213d36c41f53a811c3608ba7e0b2d2c7f0f5e87c25",
-                    "download_size": 9694,
-                    "download_url": "https://gitlab.com/nextpcbofficial/nextpcb-plug-in-for-kicad-files/-/raw/main/NextPCB-Plug-in-for-Kicad-v0.0.2.zip",
-                    "install_size": 15039,
-                    "kicad_version": "7.00",
-                    "status": "testing",
-                    "version": "0.0.2"
-                }
-            ]
+            "versions": []
         },
         {
             "$schema": "https://go.kicad.org/pcm/schemas/v1",
@@ -1778,6 +1768,15 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "defeb0972716db4d425f5ea4cfd389571b70b7df492bbc66d7ec9b5d182f53df",
+                    "download_size": 145740,
+                    "download_url": "https://github.com/adamws/kicad-kbplacer/releases/download/v0.8/kbplacer-0.8.zip",
+                    "install_size": 142378,
+                    "kicad_version": "6.0",
+                    "status": "stable",
+                    "version": "0.8"
+                },
+                {
                     "download_sha256": "00e414b6030cdff997e5b6598e05e9fd403e84ae67c13b866aedf3fce923bab4",
                     "download_size": 141892,
                     "download_url": "https://github.com/adamws/kicad-kbplacer/releases/download/v0.7/kbplacer-0.7.zip",
@@ -2130,17 +2129,7 @@
                 "homepage": "https://gitlab.com/nextpcbofficial/NextPCB-JP-Plug-in-for-Kicad"
             },
             "type": "plugin",
-            "versions": [
-                {
-                    "download_sha256": "9aab962f29bfbf25f9a0acbbaa510b1d2c4345da2fed4ae31240615db48928b2",
-                    "download_size": 9883,
-                    "download_url": "https://gitlab.com/nextpcbofficial/nextpcb-plug-in-for-kicad-files/-/raw/main/NextPCB-JP-Plug-in-for-Kicad-v0.1.1.zip",
-                    "install_size": 15261,
-                    "kicad_version": "7.00",
-                    "status": "testing",
-                    "version": "0.1.1"
-                }
-            ]
+            "versions": []
         },
         {
             "$schema": "https://go.kicad.org/pcm/schemas/v1",
@@ -2522,6 +2511,15 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "d91ad40eb859901f1f05379b5f89f74187cdcb26523bed2dc44ce1a584baa106",
+                    "download_size": 24894,
+                    "download_url": "https://github.com/sparkfun/SparkFun_KiCad_Panelizer/releases/download/v1.1.1/SparkFunKiCadPanelizer-1.1.1-pcm.zip",
+                    "install_size": 101150,
+                    "kicad_version": "7.0",
+                    "status": "stable",
+                    "version": "1.1.1"
+                },
+                {
                     "download_sha256": "0ab982585b102ec0ce2e32296f661b1a7aefff909e2f26c7872afe981c8bafc5",
                     "download_size": 24659,
                     "download_url": "https://github.com/sparkfun/SparkFun_KiCad_Panelizer/releases/download/v1.1.0/SparkFunKiCadPanelizer-1.1.0-pcm.zip",
@@ -2854,6 +2852,15 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "f72f39d5e1625fdd696d049dbf6a2ab252345fa15b2439c4336f872324fe956e",
+                    "download_size": 14896,
+                    "download_url": "https://github.com/sparkfun/SparkFun_KiCad_CAMmer/releases/download/v1.0.1/SparkFunKiCadCAMmer-1.0.1-pcm.zip",
+                    "install_size": 40286,
+                    "kicad_version": "7.0",
+                    "status": "stable",
+                    "version": "1.0.1"
+                },
+                {
                     "download_sha256": "c95f2f6caaeb516945f579314b7ca8e2e1ee0ee51126737b244a91a76ff7951d",
                     "download_size": 14603,
                     "download_url": "https://github.com/sparkfun/SparkFun_KiCad_CAMmer/releases/download/v1.0.0/SparkFunKiCadCAMmer-1.0.0-pcm.zip",
@@ -2944,6 +2951,35 @@
                     "kicad_version": "6.0",
                     "status": "testing",
                     "version": "2023.8.17"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "web": "https://kazarians.dev"
+                },
+                "name": "SK Electronics Consulting"
+            },
+            "description": "Gereates various types of PCB trace inductors",
+            "description_full": "A collection of footprint wizards to generate PCB trace inductors.",
+            "identifier": "com.github.SK-Electronics-Consulting.kicad-coil-generators",
+            "license": "GPL-3.0",
+            "name": "KiCAD Coil Generator",
+            "resources": {
+                "homepage": "https://github.com/SK-Electronics-Consulting/kicad-coil-generators"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "dc4ac6abaa23558de3023bfce5ca1348a4a57f12ffcfcd3183010d8080fc98fa",
+                    "download_size": 3619,
+                    "download_url": "https://github.com/SK-Electronics-Consulting/kicad-coil-generators/releases/download/v1.0.0/kicad-coil-generator-v1_0_0.zip",
+                    "install_size": 16419,
+                    "kicad_version": "7.0",
+                    "status": "stable",
+                    "version": "1.0.0"
                 }
             ]
         }
