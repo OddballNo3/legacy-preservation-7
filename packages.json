@@ -2935,22 +2935,14 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "09935e8bbcbb5849a5a04ad13609d41c1bb6fcb02797a78d4d100b4a1f970c79",
-                    "download_size": 113413,
-                    "download_url": "https://gitee.com/HQNEXTPCB/hq-kicad-plugin-release/raw/master/KiCAD-PCM-2023.10.27.zip",
-                    "install_size": 743453,
+                    "download_sha256": "3f5b71d43e63dcf72b70bb5829f1475804623fe916158c76529f46cd1776245c",
+                    "download_size": 121140,
+                    "download_url": "https://gitee.com/HQNEXTPCB/hq-kicad-plugin-release/raw/master/KiCAD-PCM-2023.12.25.zip",
+                    "install_size": 794164,
                     "kicad_version": "6.0",
+                    "kicad_version_max": "7.0",
                     "status": "testing",
-                    "version": "2023.10.27"
-                },
-                {
-                    "download_sha256": "cdb8f9c13a7cb1a65001bbf731b5c225ef84712592acbd29c8e0186bca9dd24b",
-                    "download_size": 23888,
-                    "download_url": "https://gitee.com/HQNEXTPCB/hq-kicad-plugin-release/raw/master/KiCAD-PCM-2023.8.17.zip",
-                    "install_size": 94419,
-                    "kicad_version": "6.0",
-                    "status": "testing",
-                    "version": "2023.8.17"
+                    "version": "2023.12.25"
                 }
             ]
         },
