@@ -2974,6 +2974,37 @@
                     "version": "1.0.0"
                 }
             ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "web": "https://adamws.github.io"
+                },
+                "name": "adamws"
+            },
+            "description": "KiCad plugin for git",
+            "description_full": "Git actions directly from KiCad's PCB editor window",
+            "identifier": "com.github.adamws.kicad-git",
+            "license": "GPL-3.0",
+            "name": "Git plugin",
+            "resources": {
+                "Bug Tracker": "https://github.com/adamws/kicad-git/issues",
+                "Homepage": "https://github.com/adamws/kicad-git",
+                "Sponsor": "https://ko-fi.com/adamws"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "a5e3135204c562e216cfce92cd13714a89287c5a63cc5a6f24835ceef6484061",
+                    "download_size": 16807,
+                    "download_url": "https://github.com/adamws/kicad-git/releases/download/v0.1/kicad_git-0.1.zip",
+                    "install_size": 15885,
+                    "kicad_version": "7.0",
+                    "status": "stable",
+                    "version": "0.1"
+                }
+            ]
         }
     ]
 }
