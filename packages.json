@@ -3005,6 +3005,35 @@
                     "version": "0.1"
                 }
             ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "email": "john.hryb.4@gmail.com"
+                },
+                "name": "John Hryb"
+            },
+            "description": "Replaces selected via(s) with identical footprint to make thermal relief for soldering.",
+            "description_full": "This is for DIY circuit boards with vias in copper pour that need to be soldered to. Use this along with the \"Do not tent vias\" option. I'm soldering a wire from the top to bottom via pad but you can use this to solder eyelets too. The original via is deleted to eliminate repeated drill hits.",
+            "identifier": "com.github.JohnHryb.ThermalReliefVia",
+            "license": "GPL-2.0",
+            "name": "Thermal Relief Via",
+            "resources": {
+                "homepage": "https://github.com/Hrybmo/com.github.JohnHryb.ThermalReliefVia"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "80c7939f872ebfd68a841eb516a295005ce324d452f30e2e745ea365bb2809bd",
+                    "download_size": 16666,
+                    "download_url": "https://github.com/Hrybmo/com.github.JohnHryb.ThermalReliefVia/raw/v0.1.2/Archive/ThermalReliefVia_0.1.2.zip",
+                    "install_size": 17629,
+                    "kicad_version": "7.0",
+                    "status": "testing",
+                    "version": "0.1.2"
+                }
+            ]
         }
     ]
 }
