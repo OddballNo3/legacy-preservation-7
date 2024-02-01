@@ -2943,6 +2943,15 @@
                     "kicad_version_max": "7.0",
                     "status": "testing",
                     "version": "2023.12.25"
+                },
+                {
+                    "download_sha256": "83d70ca896ff44edc9fd4cfe075055993b95fcc290f3725d88709a0a809ea983",
+                    "download_size": 120534,
+                    "download_url": "https://gitee.com/HQNEXTPCB/hq-kicad-plugin-release/raw/master/KiCAD-PCM-1.0.0.zip",
+                    "install_size": 793513,
+                    "kicad_version": "6.0",
+                    "status": "stable",
+                    "version": "1.0.0"
                 }
             ]
         },
