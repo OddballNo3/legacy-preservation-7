@@ -2511,6 +2511,15 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "b2c735bcc341fff955a4a8db1da4183251ea2a775810e629ff2384d12a8322fe",
+                    "download_size": 24910,
+                    "download_url": "https://github.com/sparkfun/SparkFun_KiCad_Panelizer/releases/download/v1.1.2/SparkFunKiCadPanelizer-1.1.2-pcm.zip",
+                    "install_size": 101173,
+                    "kicad_version": "7.0",
+                    "status": "stable",
+                    "version": "1.1.2"
+                },
+                {
                     "download_sha256": "d91ad40eb859901f1f05379b5f89f74187cdcb26523bed2dc44ce1a584baa106",
                     "download_size": 24894,
                     "download_url": "https://github.com/sparkfun/SparkFun_KiCad_Panelizer/releases/download/v1.1.1/SparkFunKiCadPanelizer-1.1.1-pcm.zip",
@@ -3179,6 +3188,41 @@
                     "kicad_version": "6.0",
                     "status": "stable",
                     "version": "1.0"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "web": "https://github.com/clovergit"
+                },
+                "name": "CloverGit"
+            },
+            "description": "A theme that is rich in technology, Inspired by Altium Circuit Studio",
+            "description_full": "Designed by @CloverGit, Inspired by Altium Circuit Studio.\n Read more at https://github.com/clovergit/kicad-theme-skyline",
+            "identifier": "com.github.clovergit.kicad-theme-skyline",
+            "license": "MIT",
+            "maintainer": {
+                "contact": {
+                    "web": "https://github.com/clovergit"
+                },
+                "name": "CloverGit"
+            },
+            "name": "Skyline",
+            "resources": {
+                "Github": "https://github.com/clovergit/kicad-theme-skyline"
+            },
+            "type": "colortheme",
+            "versions": [
+                {
+                    "download_sha256": "7525662df15bb60a26cacef26fe4effc6e7bd4ae18578cafd8fac0713c88db3d",
+                    "download_size": 10462,
+                    "download_url": "https://github.com/clovergit/kicad-theme-skyline/releases/download/v1.0.1/kicad-theme-skyline.zip",
+                    "install_size": 16183,
+                    "kicad_version": "7.0",
+                    "status": "stable",
+                    "version": "1.0.1"
                 }
             ]
         }
