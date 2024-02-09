@@ -3225,6 +3225,38 @@
                     "version": "1.0.1"
                 }
             ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "github": "https://github.com/markh-de"
+                },
+                "name": "Mark H\u00e4mmerling"
+            },
+            "description": "PCB Assembly Variant Selection for KiCad",
+            "description_full": "This plugin provides multi-aspect PCB assembly variant selection.\nIt assigns component values and attributes (such as 'Do not populate') according to variation rules specified in footprint fields.\n\u2014 Key Concepts \u2014\n\u2022 Support for multiple independent variation aspects (i.e., dimensions, degrees of freedom) per design.\n\u2022 Variation rules are fully contained in native design files (no external configuration files) and portable (copying components to another design keeps their variation specification intact).\n\u2022 Seamless integration of the choice selection process, giving the impression of a native KiCad feature.\n\u2022 Component values and attributes are modified in place, enabling compatibility with all exporters that work on the actual component data.\n\u2014 Documentation and Demo Project \u2014\nThe variation rule syntax specification and rule examples can be found in the 'Documentation' resource link.\nA demo KiCad project is contained in the source code repository, which can be downloaded as an archive from the 'Source and Demo' resource link.\n\u2014 Support \u2014\nIf you find bugs or want to discuss ideas or questions, please follow the 'Issue Tracker' resource link.",
+            "identifier": "de.markh.kivar",
+            "license": "MIT",
+            "name": "KiVar",
+            "resources": {
+                "Documentation": "https://github.com/markh-de/KiVar/blob/main/README.md#usage",
+                "Issue Tracker": "https://github.com/markh-de/KiVar/issues",
+                "License": "https://raw.githubusercontent.com/markh-de/KiVar/main/LICENSE",
+                "Source and Demo": "https://github.com/markh-de/KiVar/archive/refs/heads/main.zip"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "c718e43460a645ce4b6fd50f114d2e6db3b633af3a367f0d63f981cb813cbc13",
+                    "download_size": 13650,
+                    "download_url": "https://github.com/markh-de/KiVar/releases/download/v0.1.2/kivar-v0.1.2-pcm.zip",
+                    "install_size": 37409,
+                    "kicad_version": "7.0",
+                    "status": "testing",
+                    "version": "0.1.2"
+                }
+            ]
         }
     ]
 }
