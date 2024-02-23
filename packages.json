@@ -138,10 +138,10 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "6a1d20d9fb476b8c6f6093afa97d7953e63de225b5fef816b0fe21a01047985c",
-                    "download_size": 149530,
-                    "download_url": "https://github.com/openscopeproject/InteractiveHtmlBom/releases/download/v2.8.0/InteractiveHtmlBom_v2.8.0_pcm.zip",
-                    "install_size": 727202,
+                    "download_sha256": "f9ae167076321d01d77e91c05aeba8e50522dd22433fb042ef3bb2f0bb726f11",
+                    "download_size": 149857,
+                    "download_url": "https://github.com/openscopeproject/InteractiveHtmlBom/releases/download/v2.9.0/InteractiveHtmlBom_v2.9.0_pcm.zip",
+                    "install_size": 728477,
                     "kicad_version": "6.0",
                     "platforms": [
                         "linux",
@@ -149,7 +149,7 @@
                         "windows"
                     ],
                     "status": "stable",
-                    "version": "2.8.0"
+                    "version": "2.9.0"
                 }
             ]
         },
@@ -1938,10 +1938,10 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "41c219052294c9f903fbebcf4cf553c07a1bfac043848eb69f42f885dbcd249f",
-                    "download_size": 9144,
-                    "download_url": "https://github.com/openscopeproject/TransformIt/releases/download/v1.1/TransformIt_v1.1_pcm.zip",
-                    "install_size": 21063,
+                    "download_sha256": "7d93db4f0444ada004861ce19ce5c6c99f00c5b8e4cd3c32e02e45a7faa3f189",
+                    "download_size": 10063,
+                    "download_url": "https://github.com/openscopeproject/TransformIt/releases/download/v1.2/TransformIt_v1.2_pcm.zip",
+                    "install_size": 24964,
                     "kicad_version": "7.0",
                     "platforms": [
                         "linux",
@@ -1949,7 +1949,7 @@
                         "windows"
                     ],
                     "status": "stable",
-                    "version": "1.1"
+                    "version": "1.2"
                 }
             ]
         },
