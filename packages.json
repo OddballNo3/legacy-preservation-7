@@ -176,17 +176,7 @@
                 "Github": "https://github.com/pointhi/kicad-color-schemes"
             },
             "type": "colortheme",
-            "versions": [
-                {
-                    "download_sha256": "d862b897c8981c17cfc2f77839c82db25bdf8a9a25561e4b38c5a00bbee29ed1",
-                    "download_size": 6429,
-                    "download_url": "https://github.com/pointhi/kicad-color-schemes/releases/download/2021-12-05/com.github.pointhi.kicad-color-schemes.eagle-dark_v1.1_pcm.zip",
-                    "install_size": 10196,
-                    "kicad_version": "5.99",
-                    "status": "stable",
-                    "version": "1.1"
-                }
-            ]
+            "versions": []
         },
         {
             "$schema": "https://go.kicad.org/pcm/schemas/v1",
