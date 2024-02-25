@@ -970,10 +970,25 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "00cbafcb7e578c8b4fe84e9fc45f50467c100a5d1fb25d5da87adb9b33fdabae",
-                    "download_size": 23970,
-                    "download_url": "https://github.com/MitjaNemec/PlaceFootprints/releases/download/2.1.2/PlaceFootprints-2.1.2-pcm.zip",
-                    "install_size": 92692,
+                    "download_sha256": "3a9a1a22369b68c83a585f096de74f5b42176fa91cbb6b7756b060d10d6ec60e",
+                    "download_size": 23871,
+                    "download_url": "https://github.com/MitjaNemec/PlaceFootprints/releases/download/3.0.0/PlaceFootprints-3.0.0-pcm.zip",
+                    "install_size": 93545,
+                    "kicad_version": "7.99",
+                    "kicad_version_max": "8.1",
+                    "platforms": [
+                        "linux",
+                        "macos",
+                        "windows"
+                    ],
+                    "status": "stable",
+                    "version": "3.0.0"
+                },
+                {
+                    "download_sha256": "b7c63488bf8f670b3d0a1da32f7a88443ede6c83be6111a1f0d4392e2f2f32f2",
+                    "download_size": 23999,
+                    "download_url": "https://github.com/MitjaNemec/PlaceFootprints/releases/download/2.1.3/PlaceFootprints-2.1.3-pcm.zip",
+                    "install_size": 93076,
                     "kicad_version": "7.0",
                     "kicad_version_max": "7.1",
                     "platforms": [
@@ -982,7 +997,7 @@
                         "windows"
                     ],
                     "status": "stable",
-                    "version": "2.1.2"
+                    "version": "2.1.3"
                 },
                 {
                     "download_sha256": "a6a838d34fbe07fba0909c22d0bfeed27c5430250dc837f1348c0578237031a8",
@@ -1024,6 +1039,21 @@
             ],
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "35a13bdc22c29562201c62175983165a6f39b6f1dd954a9cd24e44bf3f543582",
+                    "download_size": 34298,
+                    "download_url": "https://github.com/MitjaNemec/ReplicateLayout/releases/download/3.0.2/ReplicateLayout-3.0.2-pcm.zip",
+                    "install_size": 131163,
+                    "kicad_version": "7.99",
+                    "kicad_version_max": "8.1",
+                    "platforms": [
+                        "linux",
+                        "macos",
+                        "windows"
+                    ],
+                    "status": "stable",
+                    "version": "3.0.2"
+                },
                 {
                     "download_sha256": "0885180a83d251ab76a7f952248e69af7415ee67e319bcda0497e73ffda41021",
                     "download_size": 34105,
@@ -1243,10 +1273,25 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "7c306ba212998ac3e2497b71ea31aee6f7de503edfb2c2bb8fe4cdcbe21d6eea",
-                    "download_size": 27959,
-                    "download_url": "https://github.com/MitjaNemec/SaveRestoreLayout/releases/download/2.0.8/SaveRestoreLayout-2.0.8-pcm.zip",
-                    "install_size": 87800,
+                    "download_sha256": "ca748f3f39b51d477099e6c382ce87100575277e5b34c727ffab8a9d9d8acd8b",
+                    "download_size": 29560,
+                    "download_url": "https://github.com/MitjaNemec/SaveRestoreLayout/releases/download/3.0.1/SaveRestoreLayout-3.0.1-pcm.zip",
+                    "install_size": 95998,
+                    "kicad_version": "7.99",
+                    "kicad_version_max": "8.1",
+                    "platforms": [
+                        "linux",
+                        "macos",
+                        "windows"
+                    ],
+                    "status": "stable",
+                    "version": "3.0.1"
+                },
+                {
+                    "download_sha256": "2794187b9a55d1add132e8b35ebe6b525fba831f6fbfc123d673257bbeb52ecc",
+                    "download_size": 28692,
+                    "download_url": "https://github.com/MitjaNemec/SaveRestoreLayout/releases/download/2.1.2/SaveRestoreLayout-2.1.2-pcm.zip",
+                    "install_size": 91184,
                     "kicad_version": "6.99",
                     "kicad_version_max": "7.1",
                     "platforms": [
@@ -1255,7 +1300,7 @@
                         "windows"
                     ],
                     "status": "stable",
-                    "version": "2.0.8"
+                    "version": "2.1.2"
                 },
                 {
                     "download_sha256": "d559e12cce0b0ebe8b9c313ce62d0b358ef462fba53de5e063ebed3f0e9cb982",
@@ -1758,11 +1803,21 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "77b3459d26382b09c74e71212feb7dd511e0c4e3a470b0d596658e6d12abd15e",
+                    "download_size": 184169,
+                    "download_url": "https://github.com/adamws/kicad-kbplacer/releases/download/v0.9/kbplacer-0.9.zip",
+                    "install_size": 180359,
+                    "kicad_version": "6.0",
+                    "status": "stable",
+                    "version": "0.9"
+                },
+                {
                     "download_sha256": "defeb0972716db4d425f5ea4cfd389571b70b7df492bbc66d7ec9b5d182f53df",
                     "download_size": 145740,
                     "download_url": "https://github.com/adamws/kicad-kbplacer/releases/download/v0.8/kbplacer-0.8.zip",
                     "install_size": 142378,
                     "kicad_version": "6.0",
+                    "kicad_version_max": "7.0.11",
                     "status": "stable",
                     "version": "0.8"
                 },
@@ -1772,6 +1827,7 @@
                     "download_url": "https://github.com/adamws/kicad-kbplacer/releases/download/v0.7/kbplacer-0.7.zip",
                     "install_size": 138688,
                     "kicad_version": "6.0",
+                    "kicad_version_max": "7.0.11",
                     "status": "stable",
                     "version": "0.7"
                 },
@@ -1781,6 +1837,7 @@
                     "download_url": "https://github.com/adamws/kicad-kbplacer/releases/download/v0.6/kicad-kbplacer.zip",
                     "install_size": 113988,
                     "kicad_version": "6.0",
+                    "kicad_version_max": "7.0.11",
                     "status": "stable",
                     "version": "0.6"
                 },
@@ -3245,6 +3302,45 @@
                     "kicad_version": "7.0",
                     "status": "testing",
                     "version": "0.1.2"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "github": "https://github.com/MitjaNemec"
+                },
+                "name": "Mitja Nemec"
+            },
+            "description": "Swap stubs",
+            "description_full": "Swaps the ratsnest between two pins and also swaps the lables in the schematics to keep the schematis in sync",
+            "identifier": "com.github.MitjaNemec.SwapStubs",
+            "license": "GPL-2.0",
+            "name": "SwapStubs",
+            "resources": {
+                "homepage": "https://github.com/MitjaNemec/SwapStubs"
+            },
+            "tags": [
+                "pcbnew",
+                "swap"
+            ],
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "6b710881451fdf42d9a0d7dbbfeb1a3ee6507553c4ffc272856333b3f297bc5f",
+                    "download_size": 19315,
+                    "download_url": "https://github.com/MitjaNemec/SwapStubs/releases/download/1.0.5/SwapStubs-1.0.5-pcm.zip",
+                    "install_size": 46656,
+                    "kicad_version": "8.0",
+                    "kicad_version_max": "8.1",
+                    "platforms": [
+                        "linux",
+                        "macos",
+                        "windows"
+                    ],
+                    "status": "stable",
+                    "version": "1.0.5"
                 }
             ]
         }
