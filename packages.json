@@ -771,13 +771,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "af7d8142f9820ab2ab8aaf0ff4b1668744a97100908251d372b9ba4813e23550",
+                    "download_sha256": "5d2a77022916cfb8be33a69b736bb52e002fb5bce830558952564e8a0305c658",
                     "download_size": 9533,
-                    "download_url": "https://github.com/yaqwsx/KiKit/releases/download/v1.4.0/pcm-kikit.zip",
+                    "download_url": "https://github.com/yaqwsx/KiKit/releases/download/v1.5.0/pcm-kikit.zip",
                     "install_size": 10579,
                     "kicad_version": "6.0",
                     "status": "stable",
-                    "version": "1.4.0"
+                    "version": "1.5.0"
                 }
             ]
         },
@@ -810,13 +810,13 @@
             "type": "library",
             "versions": [
                 {
-                    "download_sha256": "927c818e9b593830840c46000c32b48051ee3053f37431ef0f7712365c7030e1",
+                    "download_sha256": "18a04eba556a29361652017a454506d4d731a52307201ff4f695ad2e881c37e0",
                     "download_size": 11218,
-                    "download_url": "https://github.com/yaqwsx/KiKit/releases/download/v1.4.0/pcm-kikit-lib.zip",
+                    "download_url": "https://github.com/yaqwsx/KiKit/releases/download/v1.5.0/pcm-kikit-lib.zip",
                     "install_size": 14935,
                     "kicad_version": "6.0",
                     "status": "stable",
-                    "version": "1.4.0"
+                    "version": "1.5.0"
                 }
             ]
         },
@@ -936,13 +936,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "554d13596266486d0683b1631f409a0e1bd756e0284289bf81a0f3f524324642",
-                    "download_size": 12472,
-                    "download_url": "https://github.com/aislerhq/PushForKiCad/releases/download/0.1.9/PushForKiCad-0.1.9-pcm.zip",
-                    "install_size": 19117,
-                    "kicad_version": "7.00",
+                    "download_sha256": "f1f880f514dd845a12f720d46a9302ff38957bdf0a40343d063340f9b1143f38",
+                    "download_size": 12397,
+                    "download_url": "https://github.com/aislerhq/PushForKiCad/releases/download/0.2.1/PushForKiCad-0.2.1-pcm.zip",
+                    "install_size": 18837,
+                    "kicad_version": "8.00",
                     "status": "stable",
-                    "version": "0.1.9"
+                    "version": "0.2.1"
                 }
             ]
         },
