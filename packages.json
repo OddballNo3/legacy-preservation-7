@@ -1351,13 +1351,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "812d65d9e1ebbbdb3e11c7678a97ebc3ec2cfd996ac6b7cc0608bab606f26ff5",
-                    "download_size": 15624,
-                    "download_url": "https://github.com/bennymeg/JLC-Plugin-for-KiCad/releases/download/3.1.0/JLC-Plugin-for-KiCad-3.1.0.zip",
-                    "install_size": 34041,
+                    "download_sha256": "70d15ba812e59e0e26b5a4a45822e4f29e134f257b91bfa0009c468a98cb5abf",
+                    "download_size": 16983,
+                    "download_url": "https://github.com/bennymeg/JLC-Plugin-for-KiCad/releases/download/4.1.0/JLC-Plugin-for-KiCad-4.1.0.zip",
+                    "install_size": 41101,
                     "kicad_version": "6.00",
                     "status": "stable",
-                    "version": "3.1.0"
+                    "version": "4.1.0"
                 }
             ]
         },
