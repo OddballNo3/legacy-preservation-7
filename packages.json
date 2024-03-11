@@ -3001,23 +3001,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "3f5b71d43e63dcf72b70bb5829f1475804623fe916158c76529f46cd1776245c",
-                    "download_size": 121140,
-                    "download_url": "https://gitee.com/HQNEXTPCB/hq-kicad-plugin-release/raw/master/KiCAD-PCM-2023.12.25.zip",
-                    "install_size": 794164,
-                    "kicad_version": "6.0",
-                    "kicad_version_max": "7.0",
-                    "status": "testing",
-                    "version": "2023.12.25"
-                },
-                {
-                    "download_sha256": "83d70ca896ff44edc9fd4cfe075055993b95fcc290f3725d88709a0a809ea983",
-                    "download_size": 120534,
-                    "download_url": "https://gitee.com/HQNEXTPCB/hq-kicad-plugin-release/raw/master/KiCAD-PCM-1.0.0.zip",
-                    "install_size": 793513,
+                    "download_sha256": "b7fe8f330bb0c668241e147b42f5d1e0c1f48ea4898c6d0d901286acc576bf74",
+                    "download_size": 109810,
+                    "download_url": "https://gitee.com/HQNEXTPCB/hq-kicad-plugin-release/raw/master/KiCAD-PCM-1.1.0.zip",
+                    "install_size": 791357,
                     "kicad_version": "6.0",
                     "status": "stable",
-                    "version": "1.0.0"
+                    "version": "1.1.0"
                 }
             ]
         },
