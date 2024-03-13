@@ -2966,6 +2966,15 @@
             "type": "colortheme",
             "versions": [
                 {
+                    "download_sha256": "1a1b0030cc8f5b60d2b8a680d9dbc34b0ea697f12eed47744c93956f70a047fb",
+                    "download_size": 13283,
+                    "download_url": "https://github.com/lethalbit/arcana-kicad/releases/download/2024.02.25/kicad-arcana.zip",
+                    "install_size": 20337,
+                    "kicad_version": "7.0",
+                    "status": "stable",
+                    "version": "2024.02.25"
+                },
+                {
                     "download_sha256": "a1192841d2a273df686bf97bcea5fff38f1ee7eaa84269403d42b124b8caaa05",
                     "download_size": 13029,
                     "download_url": "https://github.com/lethalbit/arcana-kicad/releases/download/2023.11.21/kicad-arcana.zip",
