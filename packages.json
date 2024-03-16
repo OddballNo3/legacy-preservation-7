@@ -1770,13 +1770,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "89fb94dd1e31034a4fc754a71e5b601e23ac27ed268c1fa5a6dea59ddbaf7a8f",
-                    "download_size": 176146,
-                    "download_url": "https://github.com/JarrettR/Stretch/releases/download/1.2.1/Stretch-1.2.1-pcm.zip",
-                    "install_size": 624198,
-                    "kicad_version": "7.0",
+                    "download_sha256": "34e7c5f475a5a10e4c3a13ecae87dcba07f43f006fcdf26227e8dbc113d73219",
+                    "download_size": 49077,
+                    "download_url": "https://github.com/JarrettR/Stretch/releases/download/1.3/Stretch-1.3-pcm.zip",
+                    "install_size": 155931,
+                    "kicad_version": "8.0",
                     "status": "stable",
-                    "version": "1.2.1"
+                    "version": "1.3"
                 }
             ]
         },
