@@ -1909,13 +1909,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "7b1ddf0238d22172784c41a28b089239984e2915da1cd72372cb509436ca2fac",
-                    "download_size": 28495,
-                    "download_url": "https://github.com/cooked/kimotor/releases/download/v0.1.1/kimotor-pcm.zip",
-                    "install_size": 91726,
+                    "download_sha256": "93d8e058af7bd750c58187cdbe0fd46aad37436bc563a38ed8f6ae05cd78cbfe",
+                    "download_size": 28817,
+                    "download_url": "https://github.com/cooked/kimotor/releases/download/v0.1.2/kimotor-pcm.zip",
+                    "install_size": 102997,
                     "kicad_version": "6.0",
                     "status": "development",
-                    "version": "0.1.1"
+                    "version": "0.1.2"
                 }
             ]
         },
