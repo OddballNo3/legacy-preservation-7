@@ -3319,10 +3319,10 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "6b710881451fdf42d9a0d7dbbfeb1a3ee6507553c4ffc272856333b3f297bc5f",
+                    "download_sha256": "34aedc1bda6264de7bdf8dec10529cd63608c9d5e3b7114cf958e9f58c431895",
                     "download_size": 19315,
-                    "download_url": "https://github.com/MitjaNemec/SwapStubs/releases/download/1.0.5/SwapStubs-1.0.5-pcm.zip",
-                    "install_size": 46656,
+                    "download_url": "https://github.com/MitjaNemec/SwapStubs/releases/download/1.0.6/SwapStubs-1.0.6-pcm.zip",
+                    "install_size": 46662,
                     "kicad_version": "8.0",
                     "kicad_version_max": "8.1",
                     "platforms": [
@@ -3331,7 +3331,7 @@
                         "windows"
                     ],
                     "status": "stable",
-                    "version": "1.0.5"
+                    "version": "1.0.6"
                 }
             ]
         },
