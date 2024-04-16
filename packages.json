@@ -2083,6 +2083,7 @@
                     "download_url": "https://gitlab.com/mgyger/kicad-addons/-/raw/main/kicad-oktizer-0.7.0.zip",
                     "install_size": 27122,
                     "kicad_version": "5.1",
+                    "kicad_version_max": "7.0",
                     "status": "stable",
                     "version": "0.7.0"
                 }
@@ -3134,6 +3135,15 @@
             },
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "04de7595987df8e08a967e595effc8f912511023074f5df493937c58aac4d862",
+                    "download_size": 16389,
+                    "download_url": "https://github.com/30350n/pcb2blender/releases/download/v2.10-k8.0-b4.1/pcb2blender_exporter_2-10.zip",
+                    "install_size": 28145,
+                    "kicad_version": "8.0",
+                    "status": "stable",
+                    "version": "2.10"
+                },
                 {
                     "download_sha256": "58bd89250c49b3d95c112a68de14a773bfc9148ce72af72f5fe47757009e0d78",
                     "download_size": 16387,
