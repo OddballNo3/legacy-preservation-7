@@ -2228,6 +2228,15 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "3c4c926d7a00bce0edfcd1ad20ba3be52bb2494f529b2c6198081525dbc32262",
+                    "download_size": 27837,
+                    "download_url": "https://github.com/Steffen-W/Import-LIB-KiCad-Plugin/releases/download/2024.04.08/Import-LIB-KiCad-Plugin.zip",
+                    "install_size": 72143,
+                    "kicad_version": "6.00",
+                    "status": "stable",
+                    "version": "2024.04.08"
+                },
+                {
                     "download_sha256": "747bfdbfc34edc160cbf6f77462c16aa5064c68c1adc076930a1a1c7fef0f695",
                     "download_size": 27824,
                     "download_url": "https://github.com/Steffen-W/Import-LIB-KiCad-Plugin/releases/download/2024.02.24/Import-LIB-KiCad-Plugin.zip",
@@ -2253,24 +2262,6 @@
                     "kicad_version": "6.00",
                     "status": "stable",
                     "version": "0.3.0"
-                },
-                {
-                    "download_sha256": "9385284e93d21bdd9ed6e73f1afced97f688e6e9d22e40fe3776cb2b83ef201f",
-                    "download_size": 22407,
-                    "download_url": "https://github.com/Steffen-W/Import-LIB-KiCad-Plugin/releases/download/v0.2.0/Import-LIB-KiCad-Plugin.zip",
-                    "install_size": 52605,
-                    "kicad_version": "6.00",
-                    "status": "stable",
-                    "version": "0.2.0"
-                },
-                {
-                    "download_sha256": "bc042534930b3e117a4f25544c7d4cde3441004b763a0635412207906829b88f",
-                    "download_size": 25053,
-                    "download_url": "https://github.com/Steffen-W/Import-LIB-KiCad-Plugin/releases/download/v0.1.1/Import-LIB-KiCad-Plugin.zip",
-                    "install_size": 97762,
-                    "kicad_version": "6.00",
-                    "status": "stable",
-                    "version": "0.1.1"
                 }
             ]
         },
