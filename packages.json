@@ -1819,6 +1819,15 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "3bcdd250efe404121866bb5fd1e2beffacf012e9d35cf39f785fef7474e6ef1f",
+                    "download_size": 191521,
+                    "download_url": "https://github.com/adamws/kicad-kbplacer/releases/download/v0.10/kbplacer-0.10.zip",
+                    "install_size": 187425,
+                    "kicad_version": "6.0",
+                    "status": "stable",
+                    "version": "0.10"
+                },
+                {
                     "download_sha256": "77b3459d26382b09c74e71212feb7dd511e0c4e3a470b0d596658e6d12abd15e",
                     "download_size": 184169,
                     "download_url": "https://github.com/adamws/kicad-kbplacer/releases/download/v0.9/kbplacer-0.9.zip",
@@ -3049,6 +3058,15 @@
             },
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "54a0a5882e5bc4c557424f352f88877303c6bc95e86d6a66cd804f2cf17cdf7d",
+                    "download_size": 8755,
+                    "download_url": "https://github.com/adamws/kicad-git/releases/download/v0.3/kicad_git-0.3.zip",
+                    "install_size": 7947,
+                    "kicad_version": "7.0",
+                    "status": "stable",
+                    "version": "0.3"
+                },
                 {
                     "download_sha256": "f0ac36a2cfef71f0f5756ae74011a4bc7e849fcb7f59f75172036ff93b1bc101",
                     "download_size": 8605,
