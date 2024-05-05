@@ -3028,13 +3028,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "952535bef57e34d3d395e51f5764c5441abfb436236aac3d1c61cc6a92575b4d",
-                    "download_size": 13905,
-                    "download_url": "https://github.com/SK-Electronics-Consulting/kicad-coil-generators/releases/download/v1.1.0/kicad-coil-generator-v1_1_0.zip",
-                    "install_size": 47181,
-                    "kicad_version": "7.0",
+                    "download_sha256": "2a5c6f8587a1682ff97b6109fda3656808f82888fa90e4367ebe4a77cca9409f",
+                    "download_size": 28287,
+                    "download_url": "https://github.com/SK-Electronics-Consulting/kicad-coil-generators/releases/download/v1.2.0/kicad-coil-generator-v1_2_0.zip",
+                    "install_size": 93505,
+                    "kicad_version": "8.0",
                     "status": "stable",
-                    "version": "1.1.0"
+                    "version": "1.2.0"
                 }
             ]
         },
