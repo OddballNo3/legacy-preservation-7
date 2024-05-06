@@ -2554,6 +2554,15 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "14f4edcffcdb58c995ad05808eef20378e932952a335f5b19fe34c0a71571b56",
+                    "download_size": 1339432,
+                    "download_url": "https://github.com/gauravmm/HierarchicalPcb/releases/download/1.1.0/package.zip",
+                    "install_size": 11107312,
+                    "kicad_version": "8.0",
+                    "status": "stable",
+                    "version": "1.1.0"
+                },
+                {
                     "download_sha256": "8186cf0502f9f6c9d982144302d336e891adeb49f6928526d6e5036a0044001d",
                     "download_size": 25154,
                     "download_url": "https://github.com/gauravmm/HierarchicalPcb/releases/download/1.0.0/package.zip",
