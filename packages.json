@@ -850,6 +850,15 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "300501596a945dc78392aeaff57078e3af66fca510b65776dda9e400a6653eeb",
+                    "download_size": 7775467,
+                    "download_url": "https://github.com/gregdavill/KiBuzzard/releases/download/1.6.0/KiBuzzard-1.6.0-pcm.zip",
+                    "install_size": 27631911,
+                    "kicad_version": "5.99",
+                    "status": "stable",
+                    "version": "1.6.0"
+                },
+                {
                     "download_sha256": "d786fea64ba6576a58524888ad139d713f138514fb75a80b74d3f44c88649404",
                     "download_size": 7673952,
                     "download_url": "https://github.com/gregdavill/KiBuzzard/releases/download/1.5.0/KiBuzzard-1.5.0-pcm.zip",
@@ -857,15 +866,6 @@
                     "kicad_version": "6.0",
                     "status": "stable",
                     "version": "1.5.0"
-                },
-                {
-                    "download_sha256": "a077d5bd4622aa6fa96ed9c28acd74635a8865c65b220de42ca844b0994ca5b5",
-                    "download_size": 7774425,
-                    "download_url": "https://github.com/gregdavill/KiBuzzard/releases/download/1.3.0/KiBuzzard-1.3.0-pcm.zip",
-                    "install_size": 25632774,
-                    "kicad_version": "6.0",
-                    "status": "stable",
-                    "version": "1.3.0"
                 }
             ]
         },
