@@ -1430,6 +1430,20 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "0c009335dfa42b412ff6f610b31e90bdf648818bcb34086e08b1550b317a5cf6",
+                    "download_size": 213895,
+                    "download_url": "https://kicad-plugin-build-download-link.s3.amazonaws.com/sierra.kicad.order.v4.2.zip",
+                    "install_size": 2055998,
+                    "kicad_version": "6.0.0",
+                    "platforms": [
+                        "macos",
+                        "windows",
+                        "linux"
+                    ],
+                    "status": "stable",
+                    "version": "4.2"
+                },
+                {
                     "download_sha256": "9f28ea1a1a4f1414e51ac92445e9fd657f23781187f1aa69c68eff167a59aea6",
                     "download_size": 212872,
                     "download_url": "https://kicad-plugin-build-download-link.s3.amazonaws.com/sierra.kicad.order.v4.1.zip",
