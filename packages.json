@@ -3482,6 +3482,43 @@
                     "version": "1.0"
                 }
             ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "github": "https://github.com/TheJigsApp",
+                    "web": "https://www.thejigsapp.com"
+                },
+                "name": "The JigsApp"
+            },
+            "description": "Generate a test point report from a schematic",
+            "description_full": "Uses the fabrication property of pads to mark them as test points. The plugin reads those properties and generates a spreadsheet with the pad identifiers, nets, characteristics, and position on the board. The report is generated in the standard JigsApp format.",
+            "identifier": "com.github.TheJigsApp.kicadtestpoints-pcm",
+            "license": "LGPL-3.0",
+            "maintainer": {
+                "contact": {
+                    "github": "https://github.com/TheJigsApp",
+                    "web": "https://www.thejigsapp.com"
+                },
+                "name": "The JigsApp"
+            },
+            "name": "KiCad Testpoints",
+            "resources": {
+                "homepage": "https://github.com/TheJigsApp/kicad-testpoints-pcm"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "9ffffa4ef07cd2454406b48ee667f7afec7a288678908593cfa7bdb7e2171939",
+                    "download_size": 10766,
+                    "download_url": "https://github.com/TheJigsApp/kicad-testpoints-pcm/releases/download/v0.1.7/kicadtestpoints-0.1.7-pcm.zip",
+                    "install_size": 16282,
+                    "kicad_version": "8.0",
+                    "status": "stable",
+                    "version": "0.1.7"
+                }
+            ]
         }
     ]
 }
