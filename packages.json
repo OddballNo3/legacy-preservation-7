@@ -3540,7 +3540,7 @@
                 },
                 "name": "Tobias Naegele"
             },
-            "name": "Cut tracks at line intersection",
+            "name": "Cut tracks at line",
             "resources": {
                 "homepage": "https://github.com/tnaegele/KiCADCutTracksAtLine"
             },
@@ -3551,6 +3551,15 @@
             ],
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "eaa152a159207366c6f1cf9a768f13a9fbdedb33015f4fe8e4f9953d0ab38e60",
+                    "download_size": 4694,
+                    "download_url": "https://github.com/tnaegele/KiCADCutTracksAtLine/releases/download/v1.1/kicad-package.zip",
+                    "install_size": 7812,
+                    "kicad_version": "8.0",
+                    "status": "stable",
+                    "version": "1.1"
+                },
                 {
                     "download_sha256": "6da485ec9431a8be31c73a5a2ee1cc61c3643507e905cf02e6e5cefb7819e156",
                     "download_size": 4549,
