@@ -3510,6 +3510,15 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "87f8a9b4dc2773bc83c3100a2bd9176a3db1f998e0a3e020cf72e18287d0f4b8",
+                    "download_size": 11750,
+                    "download_url": "https://github.com/TheJigsApp/kicad-testpoints-pcm/releases/download/v0.1.8/kicadtestpoints-0.1.8-pcm.zip",
+                    "install_size": 19540,
+                    "kicad_version": "8.0",
+                    "status": "stable",
+                    "version": "0.1.8"
+                },
+                {
                     "download_sha256": "9ffffa4ef07cd2454406b48ee667f7afec7a288678908593cfa7bdb7e2171939",
                     "download_size": 10766,
                     "download_url": "https://github.com/TheJigsApp/kicad-testpoints-pcm/releases/download/v0.1.7/kicadtestpoints-0.1.7-pcm.zip",
