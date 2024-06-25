@@ -3001,41 +3001,6 @@
             "$schema": "https://go.kicad.org/pcm/schemas/v1",
             "author": {
                 "contact": {
-                    "email": "jzzhuang666@gmail.com"
-                },
-                "name": "NextPCB"
-            },
-            "description": "Start prototype and assembly by sending files to NextPCB with just one click\nAutomatic extract key parameters from pcbnew and get real-time quotation within KiCad",
-            "description_full": "Click this plugin for high quality prototyping and assembly services, NextPCB will commit to meeting your needs to the greatest extent.\n\nWhen you click NextPCB Plug-in button, we will export these files in your project:\n\n1. Gerber files in correct format for production\n2. IPC-Netlist file\n3. Bom-file that includes all information of components (please note designator, quantity, MPN/part number, package/footprint are necessary)\n4. Pick and Place-file used in assembly\n\nYou can click \"Save to Cart\" to place an order immediately after uploading the files ( usually only takes a few seconds), our engineers will double check the files before the production.\n\nAbout NextPCB:\n\nNextPCB is a Chinese company specializing in PCB prototyping and assembly, devotes to offer one-stop service. The build-time for standard PCBs is 24hrs. Our upgraded material with TG150-160 costs as low as $5/10pcs while our remarkable after-sale services are standing by for any questions you may encounter. As a sponsor of KiCad, we will always support its development.",
-            "identifier": "com.github.SYSUeric66.kicad-amf-plugin",
-            "license": "MIT",
-            "maintainer": {
-                "contact": {
-                    "email": "jzzhuang666@gmail.com"
-                },
-                "name": "NextPCB"
-            },
-            "name": "HQPCB / HQ NextPCB Quote & Order",
-            "resources": {
-                "Github": "https://github.com/SYSUeric66/kicad-amf-plugin"
-            },
-            "type": "plugin",
-            "versions": [
-                {
-                    "download_sha256": "b7fe8f330bb0c668241e147b42f5d1e0c1f48ea4898c6d0d901286acc576bf74",
-                    "download_size": 109810,
-                    "download_url": "https://gitee.com/HQNEXTPCB/hq-kicad-plugin-release/raw/master/KiCAD-PCM-1.1.0.zip",
-                    "install_size": 791357,
-                    "kicad_version": "6.0",
-                    "status": "stable",
-                    "version": "1.1.0"
-                }
-            ]
-        },
-        {
-            "$schema": "https://go.kicad.org/pcm/schemas/v1",
-            "author": {
-                "contact": {
                     "web": "https://kazarians.dev"
                 },
                 "name": "SK Electronics Consulting"
@@ -3577,6 +3542,111 @@
                     "kicad_version": "8.0",
                     "status": "stable",
                     "version": "1.0"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "email": "zhanghaf60@gmail.com"
+                },
+                "name": "Huaqiu"
+            },
+            "description": "Start prototype and assembly by sending files to HQ PCB with just one click\nAutomatic extract key parameters from pcbnew and get real-time quotation within KiCad",
+            "description_full": "Click this plugin for high quality prototyping and assembly services, HQ PCB will commit to meeting your needs to the greatest extent.\n\nWhen you click HQ PCB Plug-in button, we will export these files in your project:\n\n1. Gerber files in correct format for production\n2. IPC-Netlist file\n3. Bom-file that includes all information of components (please note designator, quantity, MPN/part number, package/footprint are necessary)\n4. Pick and Place-file used in assembly\n\nYou can click \"Save to Cart\" to place an order immediately after uploading the files ( usually only takes a few seconds), our engineers will double check the files before the production.\n\nAbout HQ PCB:\n\nHQ PCB is a Chinese company specializing in PCB prototyping and assembly, devotes to offer one-stop service. The build-time for standard PCBs is 24hrs. Our upgraded material with TG150-160 costs as low as $5/10pcs while our remarkable after-sale services are standing by for any questions you may encounter. As a sponsor of KiCad, we will always support its development.",
+            "identifier": "com.github.Huaqiu-Electronics.kicad-hqpcb-plugin",
+            "license": "MIT",
+            "maintainer": {
+                "contact": {
+                    "email": "zhanghaf60@gmail.com"
+                },
+                "name": "Huaqiu"
+            },
+            "name": "HQ PCB",
+            "resources": {
+                "Github": "https://github.com/Huaqiu-Electronics/kicad-hqpcb-plugin.git"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "21533d76969b3897367e7f677842754ed7d47355e7f8994806618536a77538a9",
+                    "download_size": 871478,
+                    "download_url": "https://gitee.com/HQNEXTPCB/hq-kicad-plugin-release/raw/master/KiCAD-HQPCB-1.6.0.zip",
+                    "install_size": 3022619,
+                    "kicad_version": "7.0",
+                    "status": "stable",
+                    "version": "1.6.0"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "email": "zhanghaf60@gmail.com"
+                },
+                "name": "Huaqiu"
+            },
+            "description": "By sending Gerber files to HQDFM, achieve one-click analysis of potential PCB design hazards.",
+            "description_full": "HQ DFM is committed to meeting your high-quality design risk analysis needs to the fullest extent possible. \n\nThe plugin analyzes more than 10 design risk issues in PCBs, including signal integrity, discontinuous traces, smallest trace spacing, pad spacing, hatched copper pour, hole diameter, board edge clearance, holes on SMD pads, missing Smask openings and more, helping you eliminate production difficulties and design flaws. \n\nHQDFM analyzes design risks with one click, provides optimization solutions, and manufacturing simpler.",
+            "identifier": "com.github.Huaqiu-Electronics.kicad-hqdfm-plugin",
+            "license": "MIT",
+            "maintainer": {
+                "contact": {
+                    "email": "zhanghaf60@gmail.com"
+                },
+                "name": "Huaqiu"
+            },
+            "name": "HQ DFM",
+            "resources": {
+                "Github": "https://github.com/Huaqiu-Electronics/kicad-hqdfm-plugin.git"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "057a71791065e0061188e0a00e4d66cbade77215412045d49ceac5b1944b32fa",
+                    "download_size": 2780518,
+                    "download_url": "https://gitee.com/HQNEXTPCB/kicad-hqdfm-plugin-release/raw/master/KICAD-HQDFM-0.9.0.zip",
+                    "install_size": 5149431,
+                    "kicad_version": "8.0",
+                    "status": "stable",
+                    "version": "0.9.0"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "email": "zhanghaf60@gmail.com"
+                },
+                "name": "Huaqiu"
+            },
+            "description": "Start prototype and assembly by sending files to NextPCB with just one click\nAutomatic extract key parameters from pcbnew and get real-time quotation within KiCad",
+            "description_full": "Click this plugin for high quality prototyping and assembly services, NextPCB will commit to meeting your needs to the greatest extent.\n\nWhen you click NextPCB Plug-in button, we will export these files in your project:\n\n1. Gerber files in correct format for production\n2. IPC-Netlist file\n3. Bom-file that includes all information of components (please note designator, quantity, MPN/part number, package/footprint are necessary)\n4. Pick and Place-file used in assembly\n\nYou can click \"Save to Cart\" to place an order immediately after uploading the files ( usually only takes a few seconds), our engineers will double check the files before the production.\n\nAbout NextPCB:\n\nNextPCB is a Chinese company specializing in PCB prototyping and assembly, devotes to offer one-stop service. The build-time for standard PCBs is 24hrs. Our upgraded material with TG150-160 costs as low as $5/10pcs while our remarkable after-sale services are standing by for any questions you may encounter. As a sponsor of KiCad, we will always support its development.",
+            "identifier": "com.github.Huaqiu-Electronics.kicad-nextpcb-plugin",
+            "license": "MIT",
+            "maintainer": {
+                "contact": {
+                    "email": "zhanghaf60@gmail.com"
+                },
+                "name": "Huaqiu"
+            },
+            "name": "NextPCB",
+            "resources": {
+                "Github": "https://github.com/Huaqiu-Electronics/kicad-nextpcb-plugin.git"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "f7b8c831d87208ce3a3040572d8f9773e032d0cc7af76b7eed5a3687b7bcae55",
+                    "download_size": 893571,
+                    "download_url": "https://gitee.com/HQNEXTPCB/hq-kicad-plugin-release/raw/master/KiCAD-NextPCB-1.9.3.zip",
+                    "install_size": 893571,
+                    "kicad_version": "7.0",
+                    "status": "stable",
+                    "version": "1.9.3"
                 }
             ]
         }
