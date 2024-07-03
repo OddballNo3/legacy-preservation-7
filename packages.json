@@ -3570,13 +3570,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "21533d76969b3897367e7f677842754ed7d47355e7f8994806618536a77538a9",
-                    "download_size": 871478,
-                    "download_url": "https://gitee.com/HQNEXTPCB/hq-kicad-plugin-release/raw/master/KiCAD-HQPCB-1.6.0.zip",
-                    "install_size": 3022619,
+                    "download_sha256": "6dfbeb48ae7f5be8ff5188d99e898190e5a6e2313f62caa88c5ec3d263a7c539",
+                    "download_size": 1812667,
+                    "download_url": "https://gitee.com/HQNEXTPCB/hq-kicad-plugin-release/raw/master/KiCAD-HQPCB-1.6.2.zip",
+                    "install_size": 5513977,
                     "kicad_version": "7.0",
                     "status": "stable",
-                    "version": "1.6.0"
+                    "version": "1.6.2"
                 }
             ]
         },
@@ -3605,13 +3605,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "d353dda109d3b6cc676592acb832bc0573d158505d0ada3058137780f6b7ea03",
-                    "download_size": 2772374,
-                    "download_url": "https://gitee.com/HQNEXTPCB/kicad-hqdfm-plugin-release/raw/master/KICAD-HQDFM-0.9.2.zip",
-                    "install_size": 5176837,
+                    "download_sha256": "9ffda992393294206bac6c59eee2adb22f891ea8397235496dab5fe53762ebf5",
+                    "download_size": 2787188,
+                    "download_url": "https://gitee.com/HQNEXTPCB/kicad-hqdfm-plugin-release/raw/master/KICAD-HQDFM-0.9.3.zip",
+                    "install_size": 5210348,
                     "kicad_version": "8.0",
                     "status": "stable",
-                    "version": "0.9.2"
+                    "version": "0.9.3"
                 }
             ]
         },
@@ -3640,13 +3640,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "f7b8c831d87208ce3a3040572d8f9773e032d0cc7af76b7eed5a3687b7bcae55",
-                    "download_size": 893571,
-                    "download_url": "https://gitee.com/HQNEXTPCB/hq-kicad-plugin-release/raw/master/KiCAD-NextPCB-1.9.3.zip",
-                    "install_size": 893571,
+                    "download_sha256": "aa74f09789d8913af8db937fc979cadb915d4f71f6873e6e27748d6dd309c464",
+                    "download_size": 891939,
+                    "download_url": "https://gitee.com/HQNEXTPCB/hq-kicad-plugin-release/raw/master/KiCAD-NextPCB-1.9.4.zip",
+                    "install_size": 3098227,
                     "kicad_version": "7.0",
                     "status": "stable",
-                    "version": "1.9.3"
+                    "version": "1.9.4"
                 }
             ]
         }
