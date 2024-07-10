@@ -1240,13 +1240,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "8c45a26a6a98fe95686ef434878a8f13b0fa65177e37df8eade9d903d92a7407",
-                    "download_size": 11384,
-                    "download_url": "https://github.com/pcbway/PCBWay-Plug-in-for-Kicad/releases/download/0.3.1/KiCadToPCBWay_v0.3.1.zip",
-                    "install_size": 19737,
+                    "download_sha256": "66cb5242373607ffe60f4ab4f1067e85acf98408adb1a3b23f9fc2e4f25904ff",
+                    "download_size": 13084,
+                    "download_url": "https://github.com/pcbway/PCBWay-Plug-in-for-Kicad/releases/download/v1.0.0/KiCadToPCBWay_v1.0.0.zip",
+                    "install_size": 26307,
                     "kicad_version": "6.00",
-                    "status": "testing",
-                    "version": "0.3.1"
+                    "status": "stable",
+                    "version": "1.0.0"
                 }
             ]
         },
@@ -2772,13 +2772,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "9ef8c2222b130e4422758080bd591a1d3055fdb2576e808846befa1bbe47b5ce",
-                    "download_size": 12994,
-                    "download_url": "https://github.com/pcbway/PCBWay-Fabrication-Toolkit-for-KiCad/releases/download/v0.1.1/PCBWayFabricationToolkitForKiCad.zip",
-                    "install_size": 21438,
+                    "download_sha256": "c1eaf2280df986995f77f89b10a25f3063769ad7a7e24769c2975f328d0ac460",
+                    "download_size": 14650,
+                    "download_url": "https://github.com/pcbway/PCBWay-Fabrication-Toolkit-for-KiCad/releases/download/v1.0.0/PCBWayFabricationToolkitForKiCad.zip",
+                    "install_size": 27770,
                     "kicad_version": "6.00",
-                    "status": "testing",
-                    "version": "0.1.1"
+                    "status": "stable",
+                    "version": "1.0.0"
                 }
             ]
         },
