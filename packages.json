@@ -3676,6 +3676,52 @@
                     "version": "1.9.5"
                 }
             ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "github": "https://github.com/TheJigsApp",
+                    "web": "https://www.thejigsapp.com"
+                },
+                "name": "The JigsApp"
+            },
+            "description": "Declaratively place components using a spreadsheet",
+            "description_full": "Flip, mirror, move, rotate, and move components based off inputs from a spreadsheet. Enforce a form-factor, keep mechanical placements under version control, and allow updating of a templated design based. Easily enforce grids or maintain test point patterns.",
+            "identifier": "com.github.TheJigsApp.kicad-parts-placer-pcm",
+            "license": "LGPL-2.1",
+            "maintainer": {
+                "contact": {
+                    "github": "https://github.com/TheJigsApp",
+                    "web": "https://www.thejigsapp.com"
+                },
+                "name": "The JigsApp"
+            },
+            "name": "Parts Placer",
+            "resources": {
+                "homepage": "https://github.com/TheJigsApp/kicad-parts-placer-pcm"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "7fd7dcfc4cddcc2cca5a31608a97cdca5a38a5345da20374503d03a96159efba",
+                    "download_size": 13520,
+                    "download_url": "https://github.com/TheJigsApp/kicad-parts-placer-pcm/releases/download/v0.1.2/kicad-parts-placer-0.1.2-pcm.zip",
+                    "install_size": 30689,
+                    "kicad_version": "8.0",
+                    "status": "stable",
+                    "version": "0.1.2"
+                },
+                {
+                    "download_sha256": "c03b7f8d9129adffeaa6c3a21f8f10c34366ff0935188c75a434d32ada79befe",
+                    "download_size": 17658,
+                    "download_url": "https://github.com/TheJigsApp/kicad-parts-placer-pcm/releases/download/v0.1.1/kicad-parts-placer-0.1.1-pcm.zip",
+                    "install_size": 39528,
+                    "kicad_version": "8.0",
+                    "status": "stable",
+                    "version": "0.1.1"
+                }
+            ]
         }
     ]
 }
