@@ -3606,13 +3606,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "792c05010b51af9f8d0cefa5b18e94fcf00a9d492a17eb52a370b8a3ef34fb20",
-                    "download_size": 1816487,
-                    "download_url": "https://gitee.com/HQNEXTPCB/hq-kicad-plugin-release/raw/master/KiCAD-HQPCB-1.6.3.zip",
-                    "install_size": 5521892,
+                    "download_sha256": "46563134352ee79f300435035ae82f37785ff9d98edc328df83c23c9eed53d47",
+                    "download_size": 1825862,
+                    "download_url": "https://gitee.com/HQNEXTPCB/hq-kicad-plugin-release/raw/master/KiCAD-HQPCB-1.6.5.zip",
+                    "install_size": 5548447,
                     "kicad_version": "7.0",
                     "status": "stable",
-                    "version": "1.6.3"
+                    "version": "1.6.5"
                 }
             ]
         },
