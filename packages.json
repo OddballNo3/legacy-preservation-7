@@ -463,6 +463,20 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "6d9c64215c75cd4329c3f75b0290368e2d919482cf02631db19cf01f48e6029f",
+                    "download_size": 399553,
+                    "download_url": "https://gitlab.com/dennevi/kicad-plugins-releases/-/raw/main/Board2Pdf/releases/Board2Pdf_v1.5.zip",
+                    "install_size": 1884879,
+                    "kicad_version": "6.0",
+                    "platforms": [
+                        "linux",
+                        "macos",
+                        "windows"
+                    ],
+                    "status": "stable",
+                    "version": "1.5"
+                },
+                {
                     "download_sha256": "3cf9966dddb3d45aee338383a03bece34a5d387063e43608c038debb1f3751c0",
                     "download_size": 354169,
                     "download_url": "https://gitlab.com/dennevi/kicad-plugins-releases/-/raw/main/Board2Pdf/releases/Board2Pdf_v1.3.zip",
@@ -3641,13 +3655,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "a404838bcf8ed3e9779a653f869477b8e225a542a7418ae9fd81113195c5c323",
-                    "download_size": 2780548,
-                    "download_url": "https://gitee.com/HQNEXTPCB/kicad-hqdfm-plugin-release/raw/master/KICAD-HQDFM-0.9.4.zip",
-                    "install_size": 5136236,
+                    "download_sha256": "3c9861492bc2d2ef80d45461b4dfffcc8d0337035454eb12186d372b853499ad",
+                    "download_size": 2779659,
+                    "download_url": "https://gitee.com/HQNEXTPCB/kicad-hqdfm-plugin-release/raw/master/KICAD-HQDFM-0.9.5.zip",
+                    "install_size": 5131788,
                     "kicad_version": "8.0",
                     "status": "stable",
-                    "version": "0.9.4"
+                    "version": "0.9.5"
                 }
             ]
         },
