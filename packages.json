@@ -3418,10 +3418,10 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "34aedc1bda6264de7bdf8dec10529cd63608c9d5e3b7114cf958e9f58c431895",
-                    "download_size": 19315,
-                    "download_url": "https://github.com/MitjaNemec/SwapStubs/releases/download/1.0.6/SwapStubs-1.0.6-pcm.zip",
-                    "install_size": 46662,
+                    "download_sha256": "fff9ceea7eaae2cac4f86369b54dfda8facfbf66f7509ae3c5d9c7b4b4d03bec",
+                    "download_size": 19460,
+                    "download_url": "https://github.com/MitjaNemec/SwapStubs/releases/download/1.0.7/SwapStubs-1.0.7-pcm.zip",
+                    "install_size": 47492,
                     "kicad_version": "8.0",
                     "kicad_version_max": "8.1",
                     "platforms": [
@@ -3430,7 +3430,7 @@
                         "windows"
                     ],
                     "status": "stable",
-                    "version": "1.0.6"
+                    "version": "1.0.7"
                 }
             ]
         },
@@ -3743,6 +3743,35 @@
                     "kicad_version": "8.0",
                     "status": "stable",
                     "version": "0.1.1"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "mail": "kontakt@seige.digital"
+                },
+                "name": "Leander Seige (seige.digital GbR)"
+            },
+            "description": "Sets the hole diameter of all pads in the PCB to a specified value.",
+            "description_full": "The SetHoleDiameter plugin is a KiCad action plugin that sets the hole diameter of all pads in the PCB to a fixed size. The default value is 0.8mm. When manufacturing and drilling PCBs by hand, it can happen that holes are drilled that are smaller than the holes in the original footprints. In this case, drilling leaves a small ring of PCB base material without copper around the hole. This causes problems when soldering. Setting all holes to a minimum diameter ensures that each hole is surrounded by copper.",
+            "identifier": "com.github.seigedigital.setholediameterpluginforkicad",
+            "license": "GPL",
+            "name": "Set Hole Diameter",
+            "resources": {
+                "homepage": "https://github.com/seigedigital/setholediameterpluginforkicad"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "c22144bdeee917763e12a9c7f748da22ad1f0490782ba65b764bdb99447d6e91",
+                    "download_size": 6366,
+                    "download_url": "https://github.com/seigedigital/setholediameterpluginforkicad/releases/download/v1.0.3/SetHoleDiameterPlugin-1.0.3.zip",
+                    "install_size": 7713,
+                    "kicad_version": "8.0",
+                    "status": "stable",
+                    "version": "1.0.3"
                 }
             ]
         }
