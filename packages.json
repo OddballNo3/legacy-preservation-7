@@ -2936,18 +2936,18 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "8b40bafa272671d433dcb56f2e96107f0afc0acd622089e24195389422837b90",
-                    "download_size": 17346,
-                    "download_url": "https://github.com/DIaLOGIKa-GmbH/kicad-coil-creator/releases/download/v1.0.0/coil_generator_v1.0.0.zip",
-                    "install_size": 38033,
-                    "kicad_version": "7.00",
+                    "download_sha256": "065ac4987312ebb6425509d0b1e1c9da5ac531498eb8512beab3864c5496fc8f",
+                    "download_size": 21968,
+                    "download_url": "https://github.com/DIaLOGIKa-GmbH/kicad-coil-creator/releases/download/v2.0.0/coil_generator_v2.0.0.zip",
+                    "install_size": 52636,
+                    "kicad_version": "8.00",
                     "platforms": [
                         "linux",
                         "macos",
                         "windows"
                     ],
                     "status": "stable",
-                    "version": "1.0.0"
+                    "version": "2.0.0"
                 }
             ]
         },
