@@ -310,7 +310,7 @@
                 "name": "Dawid Cis\u0142o"
             },
             "description": "Symbol and Footprint library focused on improving schematic and PCB readability and aesthetics, mainly intended for hobbyist use",
-            "description_full": "Current version: 3.0\n\nYou need to manually update the library tables in the Library Manager. Refer to the links below for documentation and installation instructions.\n\nAlternate KiCad Library contains over 30000 symbols and 9200 footprints.\n New symbols include opamps, voltage comparators, instrumentation amplifiers, difference amplifiers, differential amplifiers and more.\nNew footprints include Potentiometers, SIP packages and new variants for existing libraries.\n\n",
+            "description_full": "Current version: 4.0\n\nCheck your settings in preferences -> packages and updates.\nIf you have the default library nickname prefix 'PCM_', proceed to install version 4.0.1.\nIf you don't want that prefix, leave that field blank and choose version 4.0 from the list below.\nRefer to documentation via the links below if you have any trouble\n\nAlternate KiCad Library contains over 36700 symbols and 10400 footprints.\n Version 4.0 adds LED, Voltage regulator and crystal symbol libraries, LED footprint libraries and various improvements and bugfixes to existing symbols and footprints.\n\n",
             "identifier": "com.github.dawidcislo.alternate-kicad-library",
             "license": "CC-BY-SA",
             "name": "Alternate Kicad Library",
@@ -324,6 +324,24 @@
             ],
             "type": "library",
             "versions": [
+                {
+                    "download_sha256": "e7237b61a896384f8e54f908d598f3e3dfec83c1cbeb2a8d729e771b3512fde9",
+                    "download_size": 29004220,
+                    "download_url": "https://github.com/DawidCislo/Alternate-KiCad-Library/releases/download/v4.0n/com_github_alternate_kicad_library.zip",
+                    "install_size": 140884345,
+                    "kicad_version": "8.0",
+                    "status": "stable",
+                    "version": "4.0.1"
+                },
+                {
+                    "download_sha256": "3b9b93dad1aca4c1df6c4042aa91fb424e96504a191870dc7546d881b1a742eb",
+                    "download_size": 29002713,
+                    "download_url": "https://github.com/DawidCislo/Alternate-KiCad-Library/releases/download/v4.0/com_github_alternate_kicad_library.zip",
+                    "install_size": 140740689,
+                    "kicad_version": "8.0",
+                    "status": "stable",
+                    "version": "4.0"
+                },
                 {
                     "download_sha256": "55da0f126d556400a0511b75fc1543f91e5a4de1645cafbf057c307cb51a9e46",
                     "download_size": 24209427,
