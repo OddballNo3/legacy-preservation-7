@@ -3844,6 +3844,36 @@
                     "version": "1.0.3"
                 }
             ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "web": "https://adamws.github.io"
+                },
+                "name": "adamws"
+            },
+            "description": "Add vias using various patterns",
+            "description_full": "Add vias using various patterns",
+            "identifier": "com.github.adamws.kicad-via-patterns",
+            "license": "MIT",
+            "name": "Via Patterns",
+            "resources": {
+                "Bug Tracker": "https://github.com/adamws/kicad-via-patterns/issues",
+                "Homepage": "https://github.com/adamws/kicad-via-patterns"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "e2455b68bf279861c76314c72a30561e138e5254f7e6f83ae96be99da73dd3aa",
+                    "download_size": 22873,
+                    "download_url": "https://github.com/adamws/kicad-via-patterns/releases/download/v0.1/kicad_via_patterns-0.1.zip",
+                    "install_size": 21831,
+                    "kicad_version": "7.0",
+                    "status": "development",
+                    "version": "0.1"
+                }
+            ]
         }
     ]
 }
