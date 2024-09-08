@@ -3865,6 +3865,15 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "926407d5d1b9a7188f749cd06d37bc95725ca639ca20eee0767170bb8d075697",
+                    "download_size": 28249,
+                    "download_url": "https://github.com/adamws/kicad-via-patterns/releases/download/v0.2/kicad_via_patterns-0.2.zip",
+                    "install_size": 27207,
+                    "kicad_version": "7.0",
+                    "status": "stable",
+                    "version": "0.2"
+                },
+                {
                     "download_sha256": "e2455b68bf279861c76314c72a30561e138e5254f7e6f83ae96be99da73dd3aa",
                     "download_size": 22873,
                     "download_url": "https://github.com/adamws/kicad-via-patterns/releases/download/v0.1/kicad_via_patterns-0.1.zip",
