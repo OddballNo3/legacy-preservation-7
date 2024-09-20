@@ -3614,7 +3614,7 @@
                 },
                 "name": "The JigsApp"
             },
-            "description": "Generate a test point report from a schematic",
+            "description": "Generate testpoint reports",
             "description_full": "Uses the fabrication property of pads to mark them as test points. The plugin reads those properties and generates a spreadsheet with the pad identifiers, nets, characteristics, and position on the board. The report is generated in the standard JigsApp format.",
             "identifier": "com.github.TheJigsApp.kicadtestpoints-pcm",
             "license": "LGPL-3.0",
@@ -3625,12 +3625,21 @@
                 },
                 "name": "The JigsApp"
             },
-            "name": "KiCad Testpoints",
+            "name": "KiCAD Testpoints",
             "resources": {
                 "homepage": "https://github.com/TheJigsApp/kicad-testpoints-pcm"
             },
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "7b548576a57534e4370fade2bcc3ecbef79cac99f4a2b83806ea636fe5e7eb11",
+                    "download_size": 16213,
+                    "download_url": "https://github.com/TheJigsApp/kicad-testpoints-pcm/releases/download/v0.1.11/kicadtestpoints-0.1.11-pcm.zip",
+                    "install_size": 29172,
+                    "kicad_version": "8.0",
+                    "status": "stable",
+                    "version": "0.1.11"
+                },
                 {
                     "download_sha256": "87f8a9b4dc2773bc83c3100a2bd9176a3db1f998e0a3e020cf72e18287d0f4b8",
                     "download_size": 11750,
@@ -3817,7 +3826,7 @@
                 "name": "The JigsApp"
             },
             "description": "Declaratively place components using a spreadsheet",
-            "description_full": "Flip, mirror, move, rotate, and move components based off inputs from a spreadsheet. Enforce a form-factor, keep mechanical placements under version control, and allow updating of a templated design based. Easily enforce grids or maintain test point patterns.",
+            "description_full": "Flip, mirror, move, rotate, and move components based off inputs from a spreadsheet. Enforce a form-factor, keep mechanical placements under version control, and allow updating of a templated based design. Easily enforce grids or maintain test point patterns.",
             "identifier": "com.github.TheJigsApp.kicad-parts-placer-pcm",
             "license": "LGPL-2.1",
             "maintainer": {
@@ -3833,6 +3842,15 @@
             },
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "5218581233047f5b5a766f1196cea764aeff5a3d65a886b240897f0ba45a4c6d",
+                    "download_size": 14983,
+                    "download_url": "https://github.com/TheJigsApp/kicad-parts-placer-pcm/releases/download/v0.1.11/kicad-parts-placer-0.1.11-pcm.zip",
+                    "install_size": 35404,
+                    "kicad_version": "8.0",
+                    "status": "stable",
+                    "version": "0.1.11"
+                },
                 {
                     "download_sha256": "7fd7dcfc4cddcc2cca5a31608a97cdca5a38a5345da20374503d03a96159efba",
                     "download_size": 13520,
