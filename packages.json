@@ -3253,7 +3253,7 @@
                 },
                 "name": "Bobbe"
             },
-            "description": "Export PCB 3D Models from Pcbnew to Blender",
+            "description": "Export PCB 3D Models from KiCad to Blender",
             "description_full": "The pcb2blender workflow lets you create professionally looking product renders of all your KiCad projects in minutes! Simply export your board as a .pcb3d file in KiCad, import it into Blender and start creating!\n(Note for Linux/macOS users: If you run into any issues, make sure you're running python 3.10).\nIf you want to support this project, you can do so at https://github.com/sponsors/30350n",
             "identifier": "com.github.30350n.pcb2blender",
             "license": "GPL-3.0",
@@ -3271,6 +3271,15 @@
             },
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "4b4cc92dde6d434861d2ecd76a76b22c20a8f69b6fa2ff6595fe7c10f2a0939a",
+                    "download_size": 16407,
+                    "download_url": "https://github.com/30350n/pcb2blender/releases/download/v2.13-k8.0-b4.2/pcb2blender_exporter_v2-13_k8-0.zip",
+                    "install_size": 27870,
+                    "kicad_version": "8.0",
+                    "status": "stable",
+                    "version": "2.13"
+                },
                 {
                     "download_sha256": "0499e61afa8828e6f07af326fb1f622491cf218820bc09970fd74df616ee5459",
                     "download_size": 16461,
@@ -3936,6 +3945,47 @@
                     "kicad_version": "7.0",
                     "status": "development",
                     "version": "0.1"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "web": "https://github.com/jacmie"
+                },
+                "name": "jacmie"
+            },
+            "description": "Positioning & Orientation of footprints in the PCB Editor",
+            "description_full": "Positioning & Orientation of footprints in the PCB Editor\n- get footprints position and orientation\n- work interactively, drag footprints and update data table\n- set new position and orientation and update PCB editor\n- sort data in the table by the columns\n- save/open position and orientation configuration files\n- check log for changes\n- GUI highlighting and tooltips",
+            "identifier": "com.github.jacmie.PosOrient",
+            "license": "GPL-3.0",
+            "maintainer": {
+                "contact": {
+                    "web": "https://github.com/jacmie"
+                },
+                "name": "jacmie"
+            },
+            "name": "PosOrient",
+            "resources": {
+                "homepage": "https://github.com/jacmie/PosOrient"
+            },
+            "tags": [
+                "kicad",
+                "footprint",
+                "position",
+                "orientation"
+            ],
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "76cd1ca90da74a7b8aca3cda9766898b85d48e923f1772106c6d2e569170bf2f",
+                    "download_size": 8200,
+                    "download_url": "https://github.com/jacmie/PosOrient/releases/download/v1.1.1/PosOrient_v1.1.1.zip",
+                    "install_size": 21999,
+                    "kicad_version": "8.0",
+                    "status": "stable",
+                    "version": "1.1.1"
                 }
             ]
         }
