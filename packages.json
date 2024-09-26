@@ -1300,13 +1300,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "66cb5242373607ffe60f4ab4f1067e85acf98408adb1a3b23f9fc2e4f25904ff",
-                    "download_size": 13084,
-                    "download_url": "https://github.com/pcbway/PCBWay-Plug-in-for-Kicad/releases/download/v1.0.0/KiCadToPCBWay_v1.0.0.zip",
-                    "install_size": 26307,
+                    "download_sha256": "61b4e8cdfaeef7ed6f8ec48938478f9f981ded9a65d4052d2f484af756e95c42",
+                    "download_size": 13106,
+                    "download_url": "https://github.com/pcbway/PCBWay-Plug-in-for-Kicad/releases/download/v1.0.1/KiCadToPCBWay_v1.0.1.zip",
+                    "install_size": 26539,
                     "kicad_version": "6.00",
                     "status": "stable",
-                    "version": "1.0.0"
+                    "version": "1.0.1"
                 }
             ]
         },
@@ -2854,13 +2854,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "c1eaf2280df986995f77f89b10a25f3063769ad7a7e24769c2975f328d0ac460",
-                    "download_size": 14650,
-                    "download_url": "https://github.com/pcbway/PCBWay-Fabrication-Toolkit-for-KiCad/releases/download/v1.0.0/PCBWayFabricationToolkitForKiCad.zip",
-                    "install_size": 27770,
+                    "download_sha256": "b362d7223a25bcac11b35cb66553106bed9535f4652352a259f833a4832f4cfc",
+                    "download_size": 14674,
+                    "download_url": "https://github.com/pcbway/PCBWay-Fabrication-Toolkit-for-KiCad/releases/download/v1.0.1/PCBWayFabricationToolkitForKiCad_v1.0.1.zip",
+                    "install_size": 28030,
                     "kicad_version": "6.00",
                     "status": "stable",
-                    "version": "1.0.0"
+                    "version": "1.0.1"
                 }
             ]
         },
