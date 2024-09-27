@@ -3474,6 +3474,15 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "11c4b0ae1806c71fe867a31f1c484a04f12a4b14affdeb16915e92cb563860e2",
+                    "download_size": 21715,
+                    "download_url": "https://github.com/markh-de/KiVar/releases/download/v0.4.1/kivar-0.4.1-pcm.zip",
+                    "install_size": 63183,
+                    "kicad_version": "8.0",
+                    "status": "testing",
+                    "version": "0.4.1"
+                },
+                {
                     "download_sha256": "511a58cd03b9960695f37574748b74a1c6299308166b97b56cd8a1c88dd5c26d",
                     "download_size": 20591,
                     "download_url": "https://github.com/markh-de/KiVar/releases/download/v0.4.0/kivar-0.4.0-pcm.zip",
