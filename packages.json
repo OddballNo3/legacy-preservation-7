@@ -3852,13 +3852,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "c404176ee788fe27ea655e2c71519606d3a2da4789758f28d8a7ae875aea804b",
-                    "download_size": 901171,
-                    "download_url": "https://gitee.com/HQNEXTPCB/hq-kicad-plugin-release/raw/master/KiCAD-NextPCB-2.0.3.zip",
-                    "install_size": 3114423,
+                    "download_sha256": "bf42a8e57b203484a5e790c3513ba6f9f0200eebc5fbfc0930941727fa760851",
+                    "download_size": 902035,
+                    "download_url": "https://gitee.com/HQNEXTPCB/hq-kicad-plugin-release/raw/master/KiCAD-NextPCB-2.0.4.zip",
+                    "install_size": 3118595,
                     "kicad_version": "7.0",
                     "status": "stable",
-                    "version": "2.0.3"
+                    "version": "2.0.4"
                 }
             ]
         },
