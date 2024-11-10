@@ -3300,6 +3300,16 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "3fe3f6395bf2bd485b6eb7627190548c03c6dac53e16eb17811ba27fa8d1982e",
+                    "download_size": 16430,
+                    "download_url": "https://github.com/30350n/pcb2blender/releases/download/v2.15-k8.0-b4.2/pcb2blender_exporter_v2-15_k8-0.zip",
+                    "install_size": 27943,
+                    "kicad_version": "8.0",
+                    "kicad_version_max": "8.0",
+                    "status": "stable",
+                    "version": "2.15"
+                },
+                {
                     "download_sha256": "4b4cc92dde6d434861d2ecd76a76b22c20a8f69b6fa2ff6595fe7c10f2a0939a",
                     "download_size": 16407,
                     "download_url": "https://github.com/30350n/pcb2blender/releases/download/v2.13-k8.0-b4.2/pcb2blender_exporter_v2-13_k8-0.zip",
