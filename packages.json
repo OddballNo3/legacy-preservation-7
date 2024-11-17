@@ -3557,11 +3557,21 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "dbcc864b740b789d2e5a2121e62b4bb3b808c1b9624567cbab6a7d0f11f7e02b",
+                    "download_size": 22143,
+                    "download_url": "https://github.com/markh-de/KiVar/releases/download/v0.4.2/kivar-0.4.2-pcm.zip",
+                    "install_size": 65739,
+                    "kicad_version": "8.0",
+                    "status": "testing",
+                    "version": "0.4.2"
+                },
+                {
                     "download_sha256": "11c4b0ae1806c71fe867a31f1c484a04f12a4b14affdeb16915e92cb563860e2",
                     "download_size": 21715,
                     "download_url": "https://github.com/markh-de/KiVar/releases/download/v0.4.1/kivar-0.4.1-pcm.zip",
                     "install_size": 63183,
                     "kicad_version": "8.0",
+                    "kicad_version_max": "8.90",
                     "status": "testing",
                     "version": "0.4.1"
                 },
@@ -3571,6 +3581,7 @@
                     "download_url": "https://github.com/markh-de/KiVar/releases/download/v0.4.0/kivar-0.4.0-pcm.zip",
                     "install_size": 60475,
                     "kicad_version": "8.0",
+                    "kicad_version_max": "8.90",
                     "status": "testing",
                     "version": "0.4.0"
                 },
@@ -3580,6 +3591,7 @@
                     "download_url": "https://github.com/markh-de/KiVar/releases/download/v0.3.0/kivar-0.3.0-pcm.zip",
                     "install_size": 61593,
                     "kicad_version": "8.0",
+                    "kicad_version_max": "8.90",
                     "status": "testing",
                     "version": "0.3.0"
                 },
@@ -3589,6 +3601,7 @@
                     "download_url": "https://github.com/markh-de/KiVar/releases/download/v0.2.1/kivar-0.2.1-pcm.zip",
                     "install_size": 54251,
                     "kicad_version": "8.0",
+                    "kicad_version_max": "8.90",
                     "status": "testing",
                     "version": "0.2.1"
                 },
@@ -3598,6 +3611,7 @@
                     "download_url": "https://github.com/markh-de/KiVar/releases/download/v0.1.2/kivar-v0.1.2-pcm.zip",
                     "install_size": 37409,
                     "kicad_version": "7.0",
+                    "kicad_version_max": "8.90",
                     "status": "testing",
                     "version": "0.1.2"
                 }
