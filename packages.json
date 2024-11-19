@@ -3886,13 +3886,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "0bc950d197cde249ed8b9587f3b3a3a1cc30f45f7d17eef5eebc7eaf168da5ce",
-                    "download_size": 2837300,
-                    "download_url": "https://gitee.com/HQNEXTPCB/kicad-hqdfm-plugin-release/raw/master/KICAD-HQDFM-1.0.1.zip",
-                    "install_size": 5267414,
+                    "download_sha256": "66fad2c5eefe5088f39b19109e26cf6d6ca6e83d75a8f074580689417c2eb49f",
+                    "download_size": 2832936,
+                    "download_url": "https://gitee.com/HQNEXTPCB/kicad-hqdfm-plugin-release/raw/master/KICAD-HQDFM-1.0.2.zip",
+                    "install_size": 5225327,
                     "kicad_version": "8.0",
                     "status": "stable",
-                    "version": "1.0.1"
+                    "version": "1.0.2"
                 }
             ]
         },
