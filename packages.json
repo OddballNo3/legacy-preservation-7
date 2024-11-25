@@ -4085,13 +4085,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "76cd1ca90da74a7b8aca3cda9766898b85d48e923f1772106c6d2e569170bf2f",
-                    "download_size": 8200,
-                    "download_url": "https://github.com/jacmie/PosOrient/releases/download/v1.1.1/PosOrient_v1.1.1.zip",
-                    "install_size": 21999,
+                    "download_sha256": "7e9c09868630b4e033decb0870964e2dc885afcc58063ce3610fc62553accccf",
+                    "download_size": 8800,
+                    "download_url": "https://github.com/jacmie/PosOrient/releases/download/v1.1.3/PosOrient_v1.1.3.zip",
+                    "install_size": 24973,
                     "kicad_version": "8.0",
                     "status": "stable",
-                    "version": "1.1.1"
+                    "version": "1.1.3"
                 }
             ]
         },
