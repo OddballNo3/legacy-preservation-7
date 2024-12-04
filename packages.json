@@ -4135,6 +4135,36 @@
                     "version": "1.3.2"
                 }
             ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "mail": "hza2002@foxmail.com",
+                    "web": "https://nand.fun"
+                },
+                "name": "Bill Hu"
+            },
+            "description": "A KiCAD adoptation of the Gruvbox Light theme",
+            "description_full": "Gruvbox is a popular theme. Gruvbox all the things!",
+            "identifier": "com.github.hza2002.kicad-gruvbox-light-theme",
+            "license": "MIT",
+            "name": "Gruvbox Light",
+            "resources": {
+                "homepage": "https://github.com/hza2002/kicad-gruvbox-light-theme"
+            },
+            "type": "colortheme",
+            "versions": [
+                {
+                    "download_sha256": "20232f1f53f13aa180d37ad1c2f5050e11cfb9d7f90442dd7c361424720446f7",
+                    "download_size": 5210,
+                    "download_url": "https://github.com/hza2002/kicad-gruvbox-light-theme/releases/download/v1.0/Gruvbox_Light_v1.0.zip",
+                    "install_size": 10849,
+                    "kicad_version": "6",
+                    "status": "stable",
+                    "version": "1.0"
+                }
+            ]
         }
     ]
 }
