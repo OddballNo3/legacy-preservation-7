@@ -1005,6 +1005,7 @@
                 },
                 "name": "AISLER B.V."
             },
+            "category": "fab",
             "description": "Push your layout to AISLER with just one click for instant Powerful Prototyping",
             "description_full": "Want to use Powerful Prototyping or Amazing Assembly from AISLER? This plugin will provide you with a convenient one-click push to our service.\nWhen you click the AISLER Push-Button we will export your project's\n\u2022 Gerber Files in the right format, so that production will run ultra-smooth\n\u2022 IPC-Netlist-File to enable Smart Tests for production so that you get feedback down to the tiniest trace on how to improve your design for production\n\u2022 BOM-file to import all components you have already assigned in your project\n\u2022 P'n'P-file to get your project ready for assembly\nOnce the upload (which will only take a couple of seconds) is complete you can place your order within less than one minute. If you iterate on your design and click the push button again, we will make sure your project is only stored as a new revision on our server.\nAbout AISLER:\nAISLER makes hardware less hard by providing simple electronics manufacturing for everyone. We are based in Europe and focus on amazingly affordable prices, super swift delivery and outstanding customer support. We are KiCad Platinum Sponsor as we donate a significant amount of our revenues made from KiCad designs back to the project.",
             "identifier": "com.github.aislerhq.PushForKiCad",
@@ -1324,6 +1325,7 @@
                 },
                 "name": "PCBWay.com"
             },
+            "category": "fab",
             "description": "Start prototype and assembly by sending files to PCBWay with just one click.",
             "description_full": "Click this plugin for high quality prototyping and assembly services, PCBWay will commit to meeting your needs to the greatest extent.\n\nWhen you click PCBWay Plug-in button, we will export these files in your project:\n\n1. Gerber files in correct format for production\n2. IPC-Netlist file\n3. Bom-file that includes all information of components (please note designator, quantity, MPN/part number, package/footprint are necessary)\n4. Pick and Place-file used in assembly\n\nYou can click \"Save to Cart\" to place an order immediately after uploading the files ( usually only takes a few seconds), our engineers will double check the files before the production.\n\nAbout PCBWay:\n\nPCBWay is a Chinese company specializing in PCB prototyping and assembly, devotes to offer one-stop service. The build-time for standard PCBs is 24hrs. Our upgraded material with TG150-160 costs as low as $5/10pcs while our remarkable after-sale services are standing by for any questions you may encounter. As a sponsor of KiCad, we will always support its development.",
             "identifier": "com.github.pcbway.PCBWay-Plug-in-for-Kicad",
@@ -1524,6 +1526,7 @@
                 },
                 "name": "Sierra Circuits"
             },
+            "category": "fab",
             "description": "Get an instant quote and order without leaving KiCad.",
             "description_full": "Our plugin saves you time since you no longer need to output the data to send it to the PCB house. This also spares you from the errors that come with this step. Because, trust us, as a manufacturer, we see designers sending the wrong data every day, causing delays and money.\n So here's how it works: once you have completed the layout, all you need to do is go to Tools and External Plugins, and select Sierra Circuits Quote.\n A window will pop-up and show the specifications. Our plugin reads the design for a smooth quote process. Most of the board information will be automatically filled out, such as the dimensions and layer number. It is then up to you to choose the thickness, surface finish, etc. \n Review the parameters, pick the quantity and turn time, get assembly if needed, and place your order.This is as simple as it sounds!",
             "identifier": "sierra.kicad.order",
@@ -1592,6 +1595,7 @@
                 },
                 "name": "PCBGOGO.com"
             },
+            "category": "fab",
             "description": "Start prototype and assembly by sending files to PCBGOGO with just one click.",
             "description_full": "Click this plugin for high quality prototyping and assembly services, PCBGOGO will commit to meeting your needs to the greatest extent.\n\nWhen you click PCBGOGO Plug-in button, we will export these files in your project:\n\n1. Gerber files in correct format for production\n2. IPC-Netlist file\n3. Bom-file that includes all information of components (please note designator, quantity, MPN/part number, package/footprint are necessary)\n4. Pick and Place-file used in assembly\n\nYou can click \"Save to Cart\" to place an order immediately after uploading the files ( usually only takes a few seconds), our engineers will double check the files before the production.\n\nAbout PCBGOGO:\n\nPCBGOGO is a Chinese company specializing in PCB prototyping and assembly, devotes to offer one-stop service. The build-time for standard PCBs is 24hrs. Our upgraded material with TG150-160 costs as low as $5/10pcs while our remarkable after-sale services are standing by for any questions you may encounter. As a sponsor of KiCad, we will always support its development.",
             "identifier": "com.github.pcbgogo.PCBGOGO-Plug-in-for-Kicad",
@@ -1607,17 +1611,7 @@
                 "homepage": "https://github.com/pcbgogodev/PCBGOGO-Plug-in-for-Kicad"
             },
             "type": "plugin",
-            "versions": [
-                {
-                    "download_sha256": "60d5271a80aa3ebb062f48a17a56a9629726025436f1b100b9337d8fec38d96e",
-                    "download_size": 9716,
-                    "download_url": "https://github.com/pcbgogodev/PCBGOGO-Plug-in-for-Kicad/releases/download/0.1.1/KiCadToPCBGOGO_v0.1.1.zip",
-                    "install_size": 15008,
-                    "kicad_version": "6.00",
-                    "status": "testing",
-                    "version": "0.1.1"
-                }
-            ]
+            "versions": []
         },
         {
             "$schema": "https://go.kicad.org/pcm/schemas/v1",
@@ -1735,6 +1729,7 @@
                 },
                 "name": "PCBGOGO.jp"
             },
+            "category": "fab",
             "description": "PCBGOGO\u3092\u9001\u4fe1\u3057\u3066\u3001\u57fa\u677f\u88fd\u9020\u3068\u90e8\u54c1\u5b9f\u88c5\u30b5\u30fc\u30d3\u30b9\u3092\u5229\u7528\u3057\u307e\u3057\u3087\u3046\u3002",
             "description_full": "KiCad\u3067\u30d7\u30ea\u30f3\u30c8\u57fa\u677f\u306e\u8a2d\u8a08\u304c\u5b8c\u4e86\u3059\u308b\u3068\u3001PCBGOGO\u30d7\u30e9\u30b0\u30a4\u30f3\u30dc\u30bf\u30f3\u3092\u30af\u30ea\u30c3\u30af\u3059\u308b\n\u3053\u3068\u3067\u3059\u3050\u306b\u898b\u7a4d\u308a\u3092\u3059\u308b\u3053\u3068\u304c\u3067\u304d\u3001PCBGOGO\u30a6\u30a7\u30d6\u7c21\u5358\u898b\u7a4d\u3082\u308a\u30da\u30fc\u30b8\u306b\u30d7\u30ea\u30f3\u30c8\n\u57fa\u677f\u306e\u30ec\u30a4\u30a2\u30a6\u30c8\u30d5\u30a1\u30a4\u30eb\u304c\u9001\u4fe1\u3055\u308c\u3001\u88fd\u9020\u4fa1\u683c\u304c\u81ea\u52d5\u7684\u306b\u8a08\u7b97\u3055\u308c\u307e\u3059\u3002\n\u6ce8\u610f\u70b9\uff1a\u30c7\u30d5\u30a9\u30eb\u30c8\u306e\u6ce8\u6587\u6570\u91cf\u306f5\u500b\u3067\u3059\u3002\nPCBGOGO\u306b\u3064\u3044\u3066\nPCBGOGO\u306f\u3001\u30af\u30a4\u30c3\u30af\u30bf\u30fc\u30f3PCB\u306e\u8a66\u4f5c\u54c1\u3084\u30d7\u30ea\u30f3\u30c8\u57fa\u677f\u306e\u7d44\u307f\u7acb\u3066\u3060\u3051\u3067\u306a\u304f\u3001\n\u4e2d\u30fb\u5c0f\u5bb9\u91cf\u306e\u30d7\u30ea\u30f3\u30c8\u57fa\u677f\u306e\u88fd\u9020\u306b\u3082\u9ad8\u3044\u5c02\u9580\u6027\u306b\u7279\u5316\u3057\u3066\u3044\u307e\u3059\u3002\u4e09\u3064\u306e\u5de5\u5834\u304c\n17,000\u5e73\u65b9\u30e1\u30fc\u30c8\u30eb\u4ee5\u4e0a\u306e\u898f\u6a21\u3067\u8a2d\u7acb\u3055\u308c\u3066\u3044\u307e\u3059\u3002",
             "identifier": "com.github.pcbgogo.PCBGOGO-JP-Plug-in-for-Kicad",
@@ -1750,17 +1745,7 @@
                 "homepage": "https://github.com/pcbgogodev/PCBGOGO-JP-Plug-in-for-Kicad"
             },
             "type": "plugin",
-            "versions": [
-                {
-                    "download_sha256": "8867901a893da0c812616673ff59c61e3152e7cd0b3f928f621d01a6be70fbef",
-                    "download_size": 10187,
-                    "download_url": "https://github.com/pcbgogodev/PCBGOGO-JP-Plug-in-for-Kicad/releases/download/0.1.2/KiCadToPCBGOGOJP_v0.1.2.zip",
-                    "install_size": 15241,
-                    "kicad_version": "6.00",
-                    "status": "testing",
-                    "version": "0.1.2"
-                }
-            ]
+            "versions": []
         },
         {
             "$schema": "https://go.kicad.org/pcm/schemas/v1",
@@ -2933,6 +2918,7 @@
                 },
                 "name": "PCBWay.com"
             },
+            "category": "fab",
             "description": "Export production files (gerber file, bom file, pnp file) with one click.",
             "description_full": "Toolkit for automating PCB fabrication process with KiCad and PCBWay.\n    Export the following production files to your local device with just one click:\n    1. Gerber files in correct format for production.\n    2. IPC-Netlist file.\n    3.Bom-file that includes all information of components.\n    4.Pick and Place-file used in assembly.\n    \n    About PCBWay:\n    \n    PCBWay is a Chinese company specializing in PCB prototyping and assembly, devotes to offer one-stop service. The build-time for standard PCB is 24hrs. Our upgraded material with TG150-160 costs as low as $5/10pcs while our remarkable after-sale services are standing by for any questions you may encounter.\n    As a sponsor of KiCad, we will always support its development.",
             "identifier": "com.github.pcbway.PCBWay-Fabrication-Toolkit-for-KiCad",
@@ -3857,6 +3843,7 @@
                 },
                 "name": "Huaqiu"
             },
+            "category": "fab",
             "description": "Start prototype and assembly by sending files to HQ PCB with just one click\nAutomatic extract key parameters from pcbnew and get real-time quotation within KiCad",
             "description_full": "Click this plugin for high quality prototyping and assembly services, HQ PCB will commit to meeting your needs to the greatest extent.\n\nWhen you click HQ PCB Plug-in button, we will export these files in your project:\n\n1. Gerber files in correct format for production\n2. IPC-Netlist file\n3. Bom-file that includes all information of components (please note designator, quantity, MPN/part number, package/footprint are necessary)\n4. Pick and Place-file used in assembly\n\nYou can click \"Save to Cart\" to place an order immediately after uploading the files ( usually only takes a few seconds), our engineers will double check the files before the production.\n\nAbout HQ PCB:\n\nHQ PCB is a Chinese company specializing in PCB prototyping and assembly, devotes to offer one-stop service. The build-time for standard PCBs is 24hrs. Our upgraded material with TG150-160 costs as low as $5/10pcs while our remarkable after-sale services are standing by for any questions you may encounter. As a sponsor of KiCad, we will always support its development.",
             "identifier": "com.github.Huaqiu-Electronics.kicad-hqpcb-plugin",
@@ -3927,6 +3914,7 @@
                 },
                 "name": "Huaqiu"
             },
+            "category": "fab",
             "description": "Start prototype and assembly by sending files to NextPCB with just one click\nAutomatic extract key parameters from pcbnew and get real-time quotation within KiCad",
             "description_full": "Click this plugin for high quality prototyping and assembly services, NextPCB will commit to meeting your needs to the greatest extent.\n\nWhen you click NextPCB Plug-in button, we will export these files in your project:\n\n1. Gerber files in correct format for production\n2. IPC-Netlist file\n3. Bom-file that includes all information of components (please note designator, quantity, MPN/part number, package/footprint are necessary)\n4. Pick and Place-file used in assembly\n\nYou can click \"Save to Cart\" to place an order immediately after uploading the files ( usually only takes a few seconds), our engineers will double check the files before the production.\n\nAbout NextPCB:\n\nNextPCB is a Chinese company specializing in PCB prototyping and assembly, devotes to offer one-stop service. The build-time for standard PCBs is 24hrs. Our upgraded material with TG150-160 costs as low as $5/10pcs while our remarkable after-sale services are standing by for any questions you may encounter. As a sponsor of KiCad, we will always support its development.",
             "identifier": "com.github.Huaqiu-Electronics.kicad-nextpcb-plugin",
