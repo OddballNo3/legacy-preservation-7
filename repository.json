@@ -8,15 +8,15 @@
     },
     "name": "KiCad official repository",
     "packages": {
-        "sha256": "c8a99a38b5f9375957e31355d06fdff67d6d49b8022fa9c15946e5ab84271bfb",
-        "update_time_utc": "2025-01-15 11:01:46",
-        "update_timestamp": 1736938906,
+        "sha256": "317a114d03b060e8707f7c2e9714404fba40b8a8f128934b27ad7e4cbe1d4cab",
+        "update_time_utc": "2025-01-19 11:01:38",
+        "update_timestamp": 1737284498,
         "url": "https://gitlab.com/kicad/addons/repository/-/raw/main/packages.json"
     },
     "resources": {
-        "sha256": "d354296526d5318ead1f481c6a37ba23732c803ef32c1b4571278484c530179f",
-        "update_time_utc": "2025-01-15 11:01:46",
-        "update_timestamp": 1736938906,
+        "sha256": "66408b4c5389876991fc6549dea7ac01e7e2ebdbb15502722c2517a78fd97f79",
+        "update_time_utc": "2025-01-19 11:01:38",
+        "update_timestamp": 1737284498,
         "url": "https://gitlab.com/kicad/addons/repository/-/jobs/artifacts/main/raw/artifacts/resources.zip?job=update"
     }
 }
