@@ -1985,11 +1985,21 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "50b939474a7e8dc8325be4d3002771a7b146b239983c5585004219641a25ecef",
+                    "download_size": 215523,
+                    "download_url": "https://github.com/adamws/kicad-kbplacer/releases/download/v0.13/kbplacer-0.13.zip",
+                    "install_size": 211025,
+                    "kicad_version": "6.0",
+                    "status": "stable",
+                    "version": "0.13"
+                },
+                {
                     "download_sha256": "3dbfa0e922139d5babb1a1f7af1a36e219e6c61cafc6d8bd927bdb797dc86511",
                     "download_size": 212446,
                     "download_url": "https://github.com/adamws/kicad-kbplacer/releases/download/v0.12/kbplacer-0.12.zip",
                     "install_size": 208106,
                     "kicad_version": "6.0",
+                    "kicad_version_max": "8.0.9",
                     "status": "stable",
                     "version": "0.12"
                 },
@@ -1999,6 +2009,7 @@
                     "download_url": "https://github.com/adamws/kicad-kbplacer/releases/download/v0.11/kbplacer-0.11.zip",
                     "install_size": 197716,
                     "kicad_version": "6.0",
+                    "kicad_version_max": "8.0.9",
                     "status": "stable",
                     "version": "0.11"
                 },
@@ -2008,6 +2019,7 @@
                     "download_url": "https://github.com/adamws/kicad-kbplacer/releases/download/v0.10/kbplacer-0.10.zip",
                     "install_size": 187425,
                     "kicad_version": "6.0",
+                    "kicad_version_max": "8.0.9",
                     "status": "stable",
                     "version": "0.10"
                 },
@@ -2017,6 +2029,7 @@
                     "download_url": "https://github.com/adamws/kicad-kbplacer/releases/download/v0.9/kbplacer-0.9.zip",
                     "install_size": 180359,
                     "kicad_version": "6.0",
+                    "kicad_version_max": "8.0.9",
                     "status": "stable",
                     "version": "0.9"
                 },
