@@ -493,6 +493,21 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "cb2e9a1d506176e30f63ab6cf6778c6605bc731fecfc6aee467db0da89009f85",
+                    "download_size": 409593,
+                    "download_url": "https://links.dennevi.com/Board2Pdf_v1.9.1.zip",
+                    "install_size": 1703175,
+                    "kicad_version": "6.0",
+                    "kicad_version_max": "9.0",
+                    "platforms": [
+                        "linux",
+                        "macos",
+                        "windows"
+                    ],
+                    "status": "stable",
+                    "version": "1.9.1"
+                },
+                {
                     "download_sha256": "3def52f4273137cb43c96a2bcceafce31d64bca8bb8cad576a88a7938fab1f24",
                     "download_size": 409586,
                     "download_url": "https://links.dennevi.com/Board2Pdf_v1.9.0.zip",
