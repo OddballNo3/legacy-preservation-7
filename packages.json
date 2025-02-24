@@ -4278,6 +4278,76 @@
                     "version": "1.2.0"
                 }
             ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "web": "https://github.com/HaydenHu/Space-Filling-Curve"
+                },
+                "name": "Hayden Hu"
+            },
+            "description": "Generate space-filled curves, square, circle, and rectangular outer contours.",
+            "description_full": "Hilbert, Moore, and Peano curves, and generate their circular and rectangular curves.",
+            "identifier": "com.github.HaydenHu.Space-Filling-Curve",
+            "license": "GPL-3.0",
+            "maintainer": {
+                "contact": {
+                    "web": "https://github.com/HaydenHu/Space-Filling-Curve"
+                },
+                "name": "Hayden Hu"
+            },
+            "name": "Space-Filling_Curve",
+            "resources": {
+                "homepage": "https://github.com/HaydenHu/Space-Filling-Curve"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "e055ac9af8d9a5eafabf261d972787b1fb7c9d4c7d67b706fce819e166671d02",
+                    "download_size": 76381,
+                    "download_url": "https://github.com/HaydenHu/Space-Filling-Curve/releases/download/1.0/Space-Filling-Curve.zip",
+                    "install_size": 86881,
+                    "kicad_version": "8.0",
+                    "status": "stable",
+                    "version": "1.0"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "web": "https://github.com/HaydenHu/kicad-text-postion-size"
+                },
+                "name": "Hayden Hu"
+            },
+            "description": "Set properties such as text size and position in batches.",
+            "description_full": "Additions and enhancements to KICAD's built-in text editor.",
+            "identifier": "com.github.HaydenHu.kicad-text-postion-size",
+            "license": "GPL-3.0",
+            "maintainer": {
+                "contact": {
+                    "web": "https://github.com/HaydenHu/kicad-text-postion-size"
+                },
+                "name": "Hayden Hu"
+            },
+            "name": "TextPostionSize",
+            "resources": {
+                "homepage": "https://github.com/HaydenHu/kicad-text-postion-size"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "bb53950e97b0a3050a007ffad47aa40b697395198eec3fdccf792cb93dffe4ea",
+                    "download_size": 24927,
+                    "download_url": "https://github.com/HaydenHu/kicad-text-postion-size/releases/download/1.0/TextPostionSize.zip",
+                    "install_size": 44249,
+                    "kicad_version": "8.0",
+                    "status": "stable",
+                    "version": "1.0"
+                }
+            ]
         }
     ]
 }
