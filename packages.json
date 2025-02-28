@@ -3942,13 +3942,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "6ba134060bf9eaee651d751d8358c3555884e8505f1002edf6bc14dc8ada35e2",
-                    "download_size": 2048570,
-                    "download_url": "https://gitee.com/HQNEXTPCB/hq-kicad-plugin-release/raw/master/KiCAD-HQPCB-2.0.6.zip",
-                    "install_size": 5786381,
+                    "download_sha256": "fa28b30524de4413a26e19bc76aaa6fac32d9e04b42a8e58f5d074e4b2b49182",
+                    "download_size": 2052546,
+                    "download_url": "https://raw.githubusercontent.com/Huaqiu-Electronics/kicad-hqpcb-zip/refs/heads/master/KiCAD-HQPCB-2.0.7.zip",
+                    "install_size": 5790477,
                     "kicad_version": "7.0",
                     "status": "stable",
-                    "version": "2.0.6"
+                    "version": "2.0.7"
                 }
             ]
         },
@@ -3977,13 +3977,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "85e0e95819a3a321362f6232766a4a44ddebd752c237b6ba984f49e96435fa3e",
-                    "download_size": 2837992,
-                    "download_url": "https://raw.githubusercontent.com/Huaqiu-Electronics/kicad-hqdfm-zip/refs/heads/master/KICAD-HQDFM-2.0.1.zip",
-                    "install_size": 5266240,
+                    "download_sha256": "6164369921a112d55bcdf0e5b20cbdfa93dfc1ea6626e2d164e0a181e755a7d5",
+                    "download_size": 2836183,
+                    "download_url": "https://raw.githubusercontent.com/Huaqiu-Electronics/kicad-hqdfm-zip/refs/heads/master/KICAD-HQDFM-2.0.2.zip",
+                    "install_size": 5749909,
                     "kicad_version": "9.0",
                     "status": "stable",
-                    "version": "2.0.1"
+                    "version": "2.0.2"
                 },
                 {
                     "download_sha256": "9d57dad0d69109f797ff12ac4b6fa91b3464338c51877b84ae1d5e21847e2b1a",
