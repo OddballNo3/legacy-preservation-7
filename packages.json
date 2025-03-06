@@ -2542,6 +2542,15 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "17bcd2fad6ed7bc902b8aebd7ab66ac974ed70ae7fffea55f291221a06ad8052",
+                    "download_size": 20163,
+                    "download_url": "https://github.com/asukiaaa/gerber_to_order/releases/download/1.0.7/kicad-addon.zip",
+                    "install_size": 34426,
+                    "kicad_version": "7.0",
+                    "status": "stable",
+                    "version": "1.0.7"
+                },
+                {
                     "download_sha256": "517ac8cd2b60ae3a1dfa1351f5574c279ed82a78b881feabfb9e85b6db1a722e",
                     "download_size": 19952,
                     "download_url": "https://github.com/asukiaaa/gerber_to_order/releases/download/1.0.6/kicad-addon.zip",
@@ -4005,13 +4014,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "f786239228e679056ed5e3ec62be0ceae4e74e692714d69719c78b4810462227",
-                    "download_size": 902542,
-                    "download_url": "https://gitee.com/HQNEXTPCB/hq-kicad-plugin-release/raw/master/KiCAD-NextPCB-2.0.6.zip",
-                    "install_size": 3119655,
+                    "download_sha256": "507ba1663f5c4bb9cee9a44a3361e8c73ff7af32080f2a522969746262320fc7",
+                    "download_size": 906001,
+                    "download_url": "https://raw.githubusercontent.com/Huaqiu-Electronics/kicad-hqpcb-zip/refs/heads/master/KiCAD-NextPCB-2.0.7.zip",
+                    "install_size": 3123350,
                     "kicad_version": "7.0",
                     "status": "stable",
-                    "version": "2.0.6"
+                    "version": "2.0.7"
                 }
             ]
         },
