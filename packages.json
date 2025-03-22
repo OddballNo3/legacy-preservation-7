@@ -2557,6 +2557,15 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "69ac0d0d54dfe9653c74c4eb7d6c946533fe0a11b8a9f7de054b836bcee1560e",
+                    "download_size": 20124,
+                    "download_url": "https://github.com/asukiaaa/gerber_to_order/releases/download/1.0.8/kicad-addon.zip",
+                    "install_size": 34295,
+                    "kicad_version": "7.0",
+                    "status": "stable",
+                    "version": "1.0.8"
+                },
+                {
                     "download_sha256": "17bcd2fad6ed7bc902b8aebd7ab66ac974ed70ae7fffea55f291221a06ad8052",
                     "download_size": 20163,
                     "download_url": "https://github.com/asukiaaa/gerber_to_order/releases/download/1.0.7/kicad-addon.zip",
