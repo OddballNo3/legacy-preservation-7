@@ -3975,7 +3975,7 @@
                 },
                 "name": "Huaqiu"
             },
-            "description": "By sending Gerber files to HQDFM, achieve one-click analysis of potential PCB design hazards.",
+            "description": "HQDFM achieve one-click analysis of potential PCB design hazards.",
             "description_full": "HQ DFM is committed to meeting your high-quality design risk analysis needs to the fullest extent possible. \n\nThe plugin analyzes more than 10 design risk issues in PCBs, including signal integrity, discontinuous traces, smallest trace spacing, pad spacing, hatched copper pour, hole diameter, board edge clearance, holes on SMD pads, missing Smask openings and more, helping you eliminate production difficulties and design flaws. \n\nHQDFM analyzes design risks with one click, provides optimization solutions, and manufacturing simpler.",
             "identifier": "com.github.Huaqiu-Electronics.kicad-hqdfm-plugin",
             "license": "MIT",
@@ -3992,23 +3992,23 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "6164369921a112d55bcdf0e5b20cbdfa93dfc1ea6626e2d164e0a181e755a7d5",
-                    "download_size": 2836183,
-                    "download_url": "https://raw.githubusercontent.com/Huaqiu-Electronics/kicad-hqdfm-zip/refs/heads/master/KICAD-HQDFM-2.0.2.zip",
-                    "install_size": 5749909,
+                    "download_sha256": "346b310006ec4328b3b735f5962c857571b27a7456e4eb28539957820a746b5a",
+                    "download_size": 2847415,
+                    "download_url": "https://raw.githubusercontent.com/Huaqiu-Electronics/kicad-hqdfm-zip/refs/heads/master/KICAD-HQDFM-2.0.3.zip",
+                    "install_size": 5273595,
                     "kicad_version": "9.0",
                     "status": "stable",
-                    "version": "2.0.2"
+                    "version": "2.0.3"
                 },
                 {
-                    "download_sha256": "9d57dad0d69109f797ff12ac4b6fa91b3464338c51877b84ae1d5e21847e2b1a",
-                    "download_size": 2835575,
-                    "download_url": "https://gitee.com/HQNEXTPCB/kicad-hqdfm-plugin-release/raw/master/KICAD-HQDFM-1.0.3.zip",
-                    "install_size": 5252912,
+                    "download_sha256": "d571e203edab5b5aaf44ebf72e5d10dc64b2d1097443ec82c5ced1158117f268",
+                    "download_size": 2825789,
+                    "download_url": "https://raw.githubusercontent.com/Huaqiu-Electronics/kicad-hqdfm-zip/refs/heads/master/KICAD-HQDFM-1.0.5.zip",
+                    "install_size": 5282388,
                     "kicad_version": "8.0",
                     "kicad_version_max": "8.0.9",
                     "status": "stable",
-                    "version": "1.0.3"
+                    "version": "1.0.5"
                 }
             ]
         },
