@@ -1024,10 +1024,10 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "e6eddf57954bffe8e3566adcfaa20b55dcbd314a2e22cab56458bb3ff5cf5393",
-                    "download_size": 16419,
-                    "download_url": "https://github.com/MitjaNemec/Archive3DModels/releases/download/1.0.14/Archive3DModels-1.0.14-pcm.zip",
-                    "install_size": 36644,
+                    "download_sha256": "83c0e0d25d26d6372ff0f6086a21fb83137055440e5aa7314e2e269b328631d1",
+                    "download_size": 17476,
+                    "download_url": "https://github.com/MitjaNemec/Archive3DModels/releases/download/1.0.15/Archive3DModels-1.0.15-pcm.zip",
+                    "install_size": 39898,
                     "kicad_version": "6.0",
                     "kicad_version_max": "9.1",
                     "platforms": [
@@ -1036,7 +1036,7 @@
                         "windows"
                     ],
                     "status": "stable",
-                    "version": "1.0.14"
+                    "version": "1.0.15"
                 }
             ]
         },
@@ -1104,10 +1104,25 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "3a9a1a22369b68c83a585f096de74f5b42176fa91cbb6b7756b060d10d6ec60e",
-                    "download_size": 23871,
-                    "download_url": "https://github.com/MitjaNemec/PlaceFootprints/releases/download/3.0.0/PlaceFootprints-3.0.0-pcm.zip",
-                    "install_size": 93545,
+                    "download_sha256": "f6686a3465854984676d7b60553e4861cd0a6e348343529643a474cec3a25954",
+                    "download_size": 25080,
+                    "download_url": "https://github.com/MitjaNemec/PlaceFootprints/releases/download/4.0.0/PlaceFootprints-4.0.0-pcm.zip",
+                    "install_size": 97713,
+                    "kicad_version": "9.0",
+                    "kicad_version_max": "9.1",
+                    "platforms": [
+                        "linux",
+                        "macos",
+                        "windows"
+                    ],
+                    "status": "stable",
+                    "version": "4.0.0"
+                },
+                {
+                    "download_sha256": "fc9a6c98ed8ab0a64607567c4888cafc3cd71db12aad66a52aba35b8ef17ab8c",
+                    "download_size": 24080,
+                    "download_url": "https://github.com/MitjaNemec/PlaceFootprints/releases/download/3.0.1/PlaceFootprints-3.0.1-pcm.zip",
+                    "install_size": 94597,
                     "kicad_version": "7.99",
                     "kicad_version_max": "8.1",
                     "platforms": [
@@ -1116,13 +1131,13 @@
                         "windows"
                     ],
                     "status": "stable",
-                    "version": "3.0.0"
+                    "version": "3.0.1"
                 },
                 {
-                    "download_sha256": "b7c63488bf8f670b3d0a1da32f7a88443ede6c83be6111a1f0d4392e2f2f32f2",
-                    "download_size": 23999,
-                    "download_url": "https://github.com/MitjaNemec/PlaceFootprints/releases/download/2.1.3/PlaceFootprints-2.1.3-pcm.zip",
-                    "install_size": 93076,
+                    "download_sha256": "9b4ab5f3b5578dfbbe0dd40dd08461b06d5f22489c1be2e1fd31447e6863f2da",
+                    "download_size": 23950,
+                    "download_url": "https://github.com/MitjaNemec/PlaceFootprints/releases/download/2.1.4/PlaceFootprints-2.1.4-pcm.zip",
+                    "install_size": 93238,
                     "kicad_version": "7.0",
                     "kicad_version_max": "7.1",
                     "platforms": [
@@ -1131,7 +1146,7 @@
                         "windows"
                     ],
                     "status": "stable",
-                    "version": "2.1.3"
+                    "version": "2.1.4"
                 },
                 {
                     "download_sha256": "a6a838d34fbe07fba0909c22d0bfeed27c5430250dc837f1348c0578237031a8",
@@ -1174,10 +1189,10 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "dce9cb209b355faf24367f6d61bbbd1eb61275109b0f577bb02145a84face45c",
-                    "download_size": 34378,
-                    "download_url": "https://github.com/MitjaNemec/ReplicateLayout/releases/download/4.0.1/ReplicateLayout-4.0.1-pcm.zip",
-                    "install_size": 131110,
+                    "download_sha256": "55eef6f316d0fcb71d77cf0d9b3e6e4341df83297c1841b9df9d96d26e2db44d",
+                    "download_size": 35430,
+                    "download_url": "https://github.com/MitjaNemec/ReplicateLayout/releases/download/4.0.2/ReplicateLayout-4.0.2-pcm.zip",
+                    "install_size": 134339,
                     "kicad_version": "9.0",
                     "kicad_version_max": "9.1",
                     "platforms": [
@@ -1186,7 +1201,7 @@
                         "windows"
                     ],
                     "status": "stable",
-                    "version": "4.0.1"
+                    "version": "4.0.2"
                 },
                 {
                     "download_sha256": "644df634011d9464f6506ad99c44ec66178ca13982a3740c94e115ad3b0de13c",
@@ -1437,6 +1452,21 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "255cd005289e338575e3b15dc03d85aaf8ec1ef2089256034eedf9a87c95599c",
+                    "download_size": 30448,
+                    "download_url": "https://github.com/MitjaNemec/SaveRestoreLayout/releases/download/4.0.0/SaveRestoreLayout-4.0.0-pcm.zip",
+                    "install_size": 98149,
+                    "kicad_version": "9.0",
+                    "kicad_version_max": "9.1",
+                    "platforms": [
+                        "linux",
+                        "macos",
+                        "windows"
+                    ],
+                    "status": "stable",
+                    "version": "4.0.0"
+                },
+                {
                     "download_sha256": "ca748f3f39b51d477099e6c382ce87100575277e5b34c727ffab8a9d9d8acd8b",
                     "download_size": 29560,
                     "download_url": "https://github.com/MitjaNemec/SaveRestoreLayout/releases/download/3.0.1/SaveRestoreLayout-3.0.1-pcm.zip",
@@ -1613,10 +1643,10 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "00c37d6f62c2feca1a01022c578c16dafe661a3e2ffd48cdc23d2321b65a5327",
-                    "download_size": 214727,
-                    "download_url": "https://kicad-plugin-build-download-link.s3.amazonaws.com/sierra.kicad.order.v4.3.zip",
-                    "install_size": 2063332,
+                    "download_sha256": "8be8d8e18c7166d1c21d7de3117fe4a711904bc62b683dfa5327612f56ccb393",
+                    "download_size": 214776,
+                    "download_url": "https://kicad-plugin-build-download-link.s3.amazonaws.com/sierra.kicad.order.v4.4.zip",
+                    "install_size": 2063163,
                     "kicad_version": "6.0.0",
                     "platforms": [
                         "macos",
@@ -1624,49 +1654,7 @@
                         "linux"
                     ],
                     "status": "stable",
-                    "version": "4.3"
-                },
-                {
-                    "download_sha256": "0c009335dfa42b412ff6f610b31e90bdf648818bcb34086e08b1550b317a5cf6",
-                    "download_size": 213895,
-                    "download_url": "https://kicad-plugin-build-download-link.s3.amazonaws.com/sierra.kicad.order.v4.2.zip",
-                    "install_size": 2055998,
-                    "kicad_version": "6.0.0",
-                    "platforms": [
-                        "macos",
-                        "windows",
-                        "linux"
-                    ],
-                    "status": "stable",
-                    "version": "4.2"
-                },
-                {
-                    "download_sha256": "9f28ea1a1a4f1414e51ac92445e9fd657f23781187f1aa69c68eff167a59aea6",
-                    "download_size": 212872,
-                    "download_url": "https://kicad-plugin-build-download-link.s3.amazonaws.com/sierra.kicad.order.v4.1.zip",
-                    "install_size": 2050175,
-                    "kicad_version": "6.0.0",
-                    "platforms": [
-                        "macos",
-                        "windows",
-                        "linux"
-                    ],
-                    "status": "stable",
-                    "version": "4.1"
-                },
-                {
-                    "download_sha256": "8a9e6e4e3b8a9915380d41b266f8a759319ecdb0c77ae93736306872c1ab12eb",
-                    "download_size": 212742,
-                    "download_url": "https://kicad-plugin-build-download-link.s3.amazonaws.com/sierra.kicad.order.v4.0.zip",
-                    "install_size": 2048570,
-                    "kicad_version": "6.0.0",
-                    "platforms": [
-                        "macos",
-                        "windows",
-                        "linux"
-                    ],
-                    "status": "stable",
-                    "version": "4.0"
+                    "version": "4.4"
                 }
             ]
         },
