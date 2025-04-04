@@ -3717,7 +3717,7 @@
                 "name": "Tormy Van Cool"
             },
             "description": "Symbols collection similar to the one used by Nuova Elettronica",
-            "description_full": "Nuova Elettronica was a glorious italian magazine that promote electornics not only in italy but in all EU Countries. Indeed it was translated in several languages and distribute along the whole EU Territories.",
+            "description_full": "Nuova Elettronica was a glorious italian magazine that have promoted electronics not only in italy but in all EU Countries. Indeed it was translated in several languages and distribute along the whole EU Territories.",
             "identifier": "com.github.tormyvancool.NuovaElettronica",
             "license": "CC0-1.0",
             "name": "Nuova Elettronica Symbols Library",
@@ -3727,13 +3727,13 @@
             "type": "library",
             "versions": [
                 {
-                    "download_sha256": "063e42f4c82545668049c9777cfc916375b9e9d0f1b69c4d75941c49ea8bf15b",
-                    "download_size": 2346943,
-                    "download_url": "https://github.com/tormyvancool/NuovaElettronica/raw/846b3562ebbab663f296c03eee6d23950c6b2745/NE-Nuova-Elettronica-library.zip",
-                    "install_size": 10099578,
-                    "kicad_version": "8.0",
+                    "download_sha256": "777e5fdd87d620a00fc9885f5feea7c4eddbd8e472fca35f0972b689ebea8955",
+                    "download_size": 2325799,
+                    "download_url": "https://github.com/tormyvancool/NuovaElettronica/raw/224c523e9b32bbc811004947bd9302be4ff4c58b/NE-Nuova-Elettronica-library.zip",
+                    "install_size": 10111786,
+                    "kicad_version": "9.0",
                     "status": "stable",
-                    "version": "1.0"
+                    "version": "2.1"
                 }
             ]
         },
