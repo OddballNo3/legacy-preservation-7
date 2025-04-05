@@ -1104,10 +1104,10 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "f6686a3465854984676d7b60553e4861cd0a6e348343529643a474cec3a25954",
+                    "download_sha256": "fcb2269394ba67da98ecda37b5050da0057065cdd0c86d1238a9fe7d34575b50",
                     "download_size": 25080,
-                    "download_url": "https://github.com/MitjaNemec/PlaceFootprints/releases/download/4.0.0/PlaceFootprints-4.0.0-pcm.zip",
-                    "install_size": 97713,
+                    "download_url": "https://github.com/MitjaNemec/PlaceFootprints/releases/download/4.0.1/PlaceFootprints-4.0.1-pcm.zip",
+                    "install_size": 97709,
                     "kicad_version": "9.0",
                     "kicad_version_max": "9.1",
                     "platforms": [
@@ -1116,7 +1116,7 @@
                         "windows"
                     ],
                     "status": "stable",
-                    "version": "4.0.0"
+                    "version": "4.0.1"
                 },
                 {
                     "download_sha256": "fc9a6c98ed8ab0a64607567c4888cafc3cd71db12aad66a52aba35b8ef17ab8c",
