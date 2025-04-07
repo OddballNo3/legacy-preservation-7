@@ -3887,7 +3887,7 @@
                 "name": "Huaqiu"
             },
             "category": "fab",
-            "description": "Start prototype and assembly by sending files to HQ PCB with just one click\nAutomatic extract key parameters from pcbnew and get real-time quotation within KiCad",
+            "description": "Automatic extract key parameters from pcbnew and get real-time quotation within KiCad",
             "description_full": "Click this plugin for high quality prototyping and assembly services, HQ PCB will commit to meeting your needs to the greatest extent.\n\nWhen you click HQ PCB Plug-in button, we will export these files in your project:\n\n1. Gerber files in correct format for production\n2. IPC-Netlist file\n3. Bom-file that includes all information of components (please note designator, quantity, MPN/part number, package/footprint are necessary)\n4. Pick and Place-file used in assembly\n\nYou can click \"Save to Cart\" to place an order immediately after uploading the files ( usually only takes a few seconds), our engineers will double check the files before the production.\n\nAbout HQ PCB:\n\nHQ PCB is a Chinese company specializing in PCB prototyping and assembly, devotes to offer one-stop service. The build-time for standard PCBs is 24hrs. Our upgraded material with TG150-160 costs as low as $5/10pcs while our remarkable after-sale services are standing by for any questions you may encounter. As a sponsor of KiCad, we will always support its development.",
             "identifier": "com.github.Huaqiu-Electronics.kicad-hqpcb-plugin",
             "license": "MIT",
@@ -3904,13 +3904,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "fa28b30524de4413a26e19bc76aaa6fac32d9e04b42a8e58f5d074e4b2b49182",
-                    "download_size": 2052546,
-                    "download_url": "https://raw.githubusercontent.com/Huaqiu-Electronics/kicad-hqpcb-zip/refs/heads/master/KiCAD-HQPCB-2.0.7.zip",
-                    "install_size": 5790477,
+                    "download_sha256": "790abfafed304cbda711592f20bd62cb73e7e7b4e4c3342729fc688faf0c27cc",
+                    "download_size": 2044975,
+                    "download_url": "https://raw.githubusercontent.com/Huaqiu-Electronics/kicad-hqpcb-zip/refs/heads/master/KiCAD-HQPCB-2.0.9.zip",
+                    "install_size": 5844137,
                     "kicad_version": "7.0",
                     "status": "stable",
-                    "version": "2.0.7"
+                    "version": "2.0.9"
                 }
             ]
         },
@@ -3939,13 +3939,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "346b310006ec4328b3b735f5962c857571b27a7456e4eb28539957820a746b5a",
-                    "download_size": 2847415,
-                    "download_url": "https://raw.githubusercontent.com/Huaqiu-Electronics/kicad-hqdfm-zip/refs/heads/master/KICAD-HQDFM-2.0.3.zip",
-                    "install_size": 5273595,
+                    "download_sha256": "e30298ba460b90414eba23d1269ce5e5d6b04326bd26ce30bfe47b916168f992",
+                    "download_size": 2844826,
+                    "download_url": "https://raw.githubusercontent.com/Huaqiu-Electronics/kicad-hqdfm-zip/refs/heads/master/KICAD-HQDFM-2.0.5.zip",
+                    "install_size": 5238408,
                     "kicad_version": "9.0",
                     "status": "stable",
-                    "version": "2.0.3"
+                    "version": "2.0.5"
                 },
                 {
                     "download_sha256": "d571e203edab5b5aaf44ebf72e5d10dc64b2d1097443ec82c5ced1158117f268",
@@ -3985,13 +3985,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "507ba1663f5c4bb9cee9a44a3361e8c73ff7af32080f2a522969746262320fc7",
-                    "download_size": 906001,
-                    "download_url": "https://raw.githubusercontent.com/Huaqiu-Electronics/kicad-hqpcb-zip/refs/heads/master/KiCAD-NextPCB-2.0.7.zip",
-                    "install_size": 3123350,
+                    "download_sha256": "fa1a48e0c930feb8bd5f90644a3afd9558909cf94d97b8075e56af40324cbce2",
+                    "download_size": 906600,
+                    "download_url": "https://raw.githubusercontent.com/Huaqiu-Electronics/kicad-hqpcb-zip/refs/heads/master/KiCAD-NextPCB-2.0.9.zip",
+                    "install_size": 3124291,
                     "kicad_version": "7.0",
                     "status": "stable",
-                    "version": "2.0.7"
+                    "version": "2.0.9"
                 }
             ]
         },
@@ -4333,6 +4333,41 @@
                     "kicad_version": "8.0",
                     "status": "stable",
                     "version": "1.0"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "email": "zhanghaf60@gmail.com"
+                },
+                "name": "Huaqiu"
+            },
+            "description": "One-click search for electronic components",
+            "description_full": "This advanced search engine empowers engineers, purchasers, and designers to efficiently locate electronic components by integrating \u200bmulti-dimensional search capabilities and real-time supply chain insights. Designed to streamline workflows from prototyping to mass production, it supports searches via \u200bManufacturer Part Number (MPN), \u200bvague descriptions, \u200belectrical parameters, and even cross-referencing equivalents.",
+            "identifier": "com.github.Huaqiu-Electronics.kicad-hqsearch-plugin",
+            "license": "MIT",
+            "maintainer": {
+                "contact": {
+                    "email": "zhanghaf60@gmail.com"
+                },
+                "name": "Huaqiu"
+            },
+            "name": "Component Search",
+            "resources": {
+                "Github": "https://github.com/Huaqiu-Electronics/kicad-hqsearch-plugin.git"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "2b660bf97fafdf25f32a89c3c3d664cc615559fb994a03fbfa146966b5799e45",
+                    "download_size": 1464267,
+                    "download_url": "https://raw.githubusercontent.com/Huaqiu-Electronics/kicad-hqdfm-zip/refs/heads/master/KiCAD-HQSearch-1.0.2.zip",
+                    "install_size": 3442268,
+                    "kicad_version": "8.0",
+                    "status": "stable",
+                    "version": "1.0.2"
                 }
             ]
         }
