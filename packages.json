@@ -138,10 +138,10 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "f9ae167076321d01d77e91c05aeba8e50522dd22433fb042ef3bb2f0bb726f11",
-                    "download_size": 149857,
-                    "download_url": "https://github.com/openscopeproject/InteractiveHtmlBom/releases/download/v2.9.0/InteractiveHtmlBom_v2.9.0_pcm.zip",
-                    "install_size": 728477,
+                    "download_sha256": "f40d509ba74bc2c879d1c39e3535f1551bb63dd4014ca28242632fb12a107c55",
+                    "download_size": 150310,
+                    "download_url": "https://github.com/openscopeproject/InteractiveHtmlBom/releases/download/v2.10.0/InteractiveHtmlBom_v2.10.0_pcm.zip",
+                    "install_size": 733010,
                     "kicad_version": "6.0",
                     "platforms": [
                         "linux",
@@ -149,7 +149,7 @@
                         "windows"
                     ],
                     "status": "stable",
-                    "version": "2.9.0"
+                    "version": "2.10.0"
                 }
             ]
         },
