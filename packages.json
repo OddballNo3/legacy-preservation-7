@@ -1694,7 +1694,7 @@
                 "name": "Andras Fuchs"
             },
             "description": "Freerouting KiCad integration",
-            "description_full": "This is the official KiCad integration for Freerouting, an advanced autorouter.\nIt needs Java JRE 17, download it from https://adoptium.net/temurin/releases .\n",
+            "description_full": "This is the official KiCad integration for Freerouting, an advanced autorouter.\nIt needs Java JRE 21, download it from https://adoptium.net/temurin/releases .\n",
             "identifier": "app.freerouting.kicad-plugin",
             "license": "GPL-3.0",
             "maintainer": {
@@ -1709,6 +1709,15 @@
             },
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "48c7af04fcda711a72f75e5e2f80eb796ed7966a192cdde50d77957fa55e82b0",
+                    "download_size": 61403478,
+                    "download_url": "https://github.com/freerouting/freerouting/raw/master/integrations/KiCad/kicad-freerouting-2.1.0.zip",
+                    "install_size": 67021614,
+                    "kicad_version": "6.0",
+                    "status": "stable",
+                    "version": "2.1.0"
+                },
                 {
                     "download_sha256": "39ce85e2f7221bd7a1d82f54860f00184c4ad55bac955d106231add5e1c2e1b3",
                     "download_size": 60891211,
@@ -3437,6 +3446,16 @@
             },
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "cc4a8e1735f99c50eee67307153921d8cf683622f0e1f3e46abf2fa49821e257",
+                    "download_size": 19637,
+                    "download_url": "https://github.com/30350n/pcb2blender/releases/download/v2.17-k9.0-b4.2lts/pcb2blender_exporter_v2-17_k9-0.zip",
+                    "install_size": 40072,
+                    "kicad_version": "9.0",
+                    "kicad_version_max": "9.0",
+                    "status": "stable",
+                    "version": "2.17"
+                },
                 {
                     "download_sha256": "3fe3f6395bf2bd485b6eb7627190548c03c6dac53e16eb17811ba27fa8d1982e",
                     "download_size": 16430,
