@@ -3974,13 +3974,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "e30298ba460b90414eba23d1269ce5e5d6b04326bd26ce30bfe47b916168f992",
-                    "download_size": 2844826,
-                    "download_url": "https://raw.githubusercontent.com/Huaqiu-Electronics/kicad-hqdfm-zip/refs/heads/master/KICAD-HQDFM-2.0.5.zip",
-                    "install_size": 5238408,
+                    "download_sha256": "625868137090665cba613afea884f792d218033d6ab51057de7d4db6382b7fd5",
+                    "download_size": 2849633,
+                    "download_url": "https://raw.githubusercontent.com/Huaqiu-Electronics/kicad-hqdfm-zip/refs/heads/master/KICAD-HQDFM-2.0.7.zip",
+                    "install_size": 5277479,
                     "kicad_version": "9.0",
                     "status": "stable",
-                    "version": "2.0.5"
+                    "version": "2.0.7"
                 },
                 {
                     "download_sha256": "d571e203edab5b5aaf44ebf72e5d10dc64b2d1097443ec82c5ced1158117f268",
