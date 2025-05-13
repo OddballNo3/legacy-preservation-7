@@ -3145,8 +3145,8 @@
                 },
                 "name": "Tim Goll & Jonas Wenner, DIaLOGIKa GmbH"
             },
-            "description": "Generates multilayer PCB coils for direct placement or as a footprint",
-            "description_full": "The PCB Coil Creator is an addon that allows you to generate multilayer PCB coils directly within KiCad. It features a UI for configuring parameters like layer count, trace width, and coil dimensions.\n\nThe generated coils can be used as footprints or embedded directly into board designs, making it a versatile tool for various PCB projects.",
+            "description": "Creates single- and multilayer PCB coils for direct placement or as a footprint",
+            "description_full": "The PCB Coil Creator is an addon that allows you to generate multilayer PCB coils directly within KiCad. It features a UI for configuring parameters like layer count, trace width, and coil dimensions.\n\nThe created coils can be used as footprints or embedded directly into board designs, making it a versatile tool for various PCB projects.",
             "identifier": "com.github.DIaLOGIKa-GmbH.kicad-coil-creator",
             "license": "GPL-3.0",
             "maintainer": {
@@ -3155,7 +3155,7 @@
                 },
                 "name": "Tim Goll & Jonas Wenner, DIaLOGIKa GmbH"
             },
-            "name": "PCB Coil Generator",
+            "name": "PCB Coil Creator",
             "resources": {
                 "homepage": "https://github.com/DIaLOGIKa-GmbH/kicad-coil-creator"
             },
@@ -3166,6 +3166,20 @@
             ],
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "824ed7f50e244f3b56a4a748e41e88b8413bd583b88c6c84c57802646deb7761",
+                    "download_size": 24351,
+                    "download_url": "https://github.com/DIaLOGIKa-GmbH/kicad-coil-creator/releases/download/v2.1.2/coil_creator_v2.1.2.zip",
+                    "install_size": 53945,
+                    "kicad_version": "8.00",
+                    "platforms": [
+                        "linux",
+                        "macos",
+                        "windows"
+                    ],
+                    "status": "stable",
+                    "version": "2.1.2"
+                },
                 {
                     "download_sha256": "edfe9aa1334cd64587ee09563f47357e787a07c044a6d6209cf8a7fb0807c9d5",
                     "download_size": 22804,
@@ -3736,19 +3750,19 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "fff9ceea7eaae2cac4f86369b54dfda8facfbf66f7509ae3c5d9c7b4b4d03bec",
-                    "download_size": 19460,
-                    "download_url": "https://github.com/MitjaNemec/SwapStubs/releases/download/1.0.7/SwapStubs-1.0.7-pcm.zip",
-                    "install_size": 47492,
+                    "download_sha256": "c505f5f3eb6b41a87c9716988db508f7a46ffe12a2a6fd220b8876bf5bba89eb",
+                    "download_size": 20490,
+                    "download_url": "https://github.com/MitjaNemec/SwapStubs/releases/download/1.0.8/SwapStubs-1.0.8-pcm.zip",
+                    "install_size": 50703,
                     "kicad_version": "8.0",
-                    "kicad_version_max": "8.1",
+                    "kicad_version_max": "9.1",
                     "platforms": [
                         "linux",
                         "macos",
                         "windows"
                     ],
                     "status": "stable",
-                    "version": "1.0.7"
+                    "version": "1.0.8"
                 }
             ]
         },
