@@ -1070,13 +1070,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "0f3b56e459d145f44f1de9a73c4245449a1e0477eb7918db860a107fec76cac7",
-                    "download_size": 12581,
-                    "download_url": "https://github.com/aislerhq/PushForKiCad/releases/download/0.2.2/PushForKiCad-0.2.2-pcm.zip",
-                    "install_size": 19540,
+                    "download_sha256": "51f9ecc855a387298b6a507987f255d2b2b3df2fa0cab1d045af9468e5e3b711",
+                    "download_size": 12631,
+                    "download_url": "https://github.com/aislerhq/PushForKiCad/releases/download/0.2.3/PushForKiCad-0.2.3-pcm.zip",
+                    "install_size": 19845,
                     "kicad_version": "8.00",
                     "status": "stable",
-                    "version": "0.2.2"
+                    "version": "0.2.3"
                 }
             ]
         },
