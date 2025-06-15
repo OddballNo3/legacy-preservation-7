@@ -3704,6 +3704,15 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "6a270a16c9f97bb848f92ca2bdad8a22f1be3632817459ae632e9b0c760e5c29",
+                    "download_size": 47060,
+                    "download_url": "https://pcm.kivar.markh.de/kivar-0.5.1-pcm.zip",
+                    "install_size": 120614,
+                    "kicad_version": "8.0",
+                    "status": "stable",
+                    "version": "0.5.1"
+                },
+                {
                     "download_sha256": "0741e0ee0d8f7a58f1b2837f9a28861dce21006e05bf3beca6f6b02a9cd5c421",
                     "download_size": 46904,
                     "download_url": "https://pcm.kivar.markh.de/kivar-0.5.0-pcm.zip",
