@@ -1,5 +1,5 @@
 default:
-  image: python:3.9-buster
+  image: python:3.9-bookworm
 
 stages:
   - build
