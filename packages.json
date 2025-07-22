@@ -4103,6 +4103,15 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "a42e7e17f16f7a89bbc77d08e414f89a806e46dab84d58cc64c045a298ec3c11",
+                    "download_size": 13656,
+                    "download_url": "https://github.com/TheJigsApp/kicad-parts-placer-pcm/releases/download/v0.1.13/kicad-parts-placer-0.1.13-pcm.zip",
+                    "install_size": 31010,
+                    "kicad_version": "8.0",
+                    "status": "stable",
+                    "version": "0.1.13"
+                },
+                {
                     "download_sha256": "5218581233047f5b5a766f1196cea764aeff5a3d65a886b240897f0ba45a4c6d",
                     "download_size": 14983,
                     "download_url": "https://github.com/TheJigsApp/kicad-parts-placer-pcm/releases/download/v0.1.11/kicad-parts-placer-0.1.11-pcm.zip",
@@ -4345,6 +4354,15 @@
             },
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "21d1a3f93488c26bdb20ef736b34189cfa5899cd38d2096331ee9dd99064ac24",
+                    "download_size": 26604,
+                    "download_url": "https://github.com/OfficialDyray/ProjectInstances/releases/download/1.3.2/package.zip",
+                    "install_size": 66364,
+                    "kicad_version": "9.0",
+                    "status": "stable",
+                    "version": "1.3.2"
+                },
                 {
                     "download_sha256": "5ad4c39b106a21086674d2d6ddad910d2afa6ee594a4ce83924c189cfc264ba6",
                     "download_size": 26557,
