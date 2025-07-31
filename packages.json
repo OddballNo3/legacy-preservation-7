@@ -3985,13 +3985,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "790abfafed304cbda711592f20bd62cb73e7e7b4e4c3342729fc688faf0c27cc",
-                    "download_size": 2044975,
-                    "download_url": "https://raw.githubusercontent.com/Huaqiu-Electronics/kicad-hqpcb-zip/refs/heads/master/KiCAD-HQPCB-2.0.9.zip",
-                    "install_size": 5844137,
+                    "download_sha256": "3b90567a2b7ee2c66f0e87c220f08a2f076b27286afaa8d5437179b7b70fca9c",
+                    "download_size": 2051335,
+                    "download_url": "https://raw.githubusercontent.com/Huaqiu-Electronics/kicad-hqpcb-zip/refs/heads/master/KiCAD-HQPCB-2.0.10.zip",
+                    "install_size": 5873483,
                     "kicad_version": "7.0",
                     "status": "stable",
-                    "version": "2.0.9"
+                    "version": "2.0.10"
                 }
             ]
         },
@@ -4066,13 +4066,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "fa1a48e0c930feb8bd5f90644a3afd9558909cf94d97b8075e56af40324cbce2",
-                    "download_size": 906600,
-                    "download_url": "https://raw.githubusercontent.com/Huaqiu-Electronics/kicad-hqpcb-zip/refs/heads/master/KiCAD-NextPCB-2.0.9.zip",
-                    "install_size": 3124291,
+                    "download_sha256": "17e495a2f81e0eb68e5f1e8ce7899dcc16fbaa5f71636cca0a572798ebb95740",
+                    "download_size": 906477,
+                    "download_url": "https://raw.githubusercontent.com/Huaqiu-Electronics/kicad-hqpcb-zip/refs/heads/master/KiCAD-NextPCB-2.0.10.zip",
+                    "install_size": 3153867,
                     "kicad_version": "7.0",
                     "status": "stable",
-                    "version": "2.0.9"
+                    "version": "2.0.10"
                 }
             ]
         },
