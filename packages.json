@@ -4496,6 +4496,41 @@
                     "version": "1.0.3"
                 }
             ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "web": "https://github.com/OpenSiFli/kicad-libraries"
+                },
+                "name": "HalfSweet"
+            },
+            "description": "This addon contains the Symbols, Footprint, and 3D Models for the SiFli SoC and Modules family.",
+            "description_full": "This addon contains the Symbols, Footprint, and 3D Models for the SiFli SoC and Modules family. All footprints were designed according to the Recommended PCB Land Pattern section present on each module datasheet.\n\n\n # Hardware Design Guidelines\n\n Before designing your hardware, be sure to check all recommendations at:\n\n- SiFli Hardware Design Guidelines:https://wiki.sifli.com/hardware/index.html",
+            "identifier": "com.github.OpenSiFli.kicad-libraries",
+            "license": "CC-BY-SA-4.0",
+            "maintainer": {
+                "contact": {
+                    "web": "https://github.com/OpenSiFli/kicad-libraries"
+                },
+                "name": "HalfSweet"
+            },
+            "name": "SiFli Library",
+            "resources": {
+                "homepage": "https://github.com/OpenSiFli/kicad-libraries"
+            },
+            "type": "library",
+            "versions": [
+                {
+                    "download_sha256": "ec334b6f545000a4728fafed8668d557a72ba6e158480928955c542597d0548c",
+                    "download_size": 11982,
+                    "download_url": "https://github.com/OpenSiFli/kicad-libraries/releases/download/1.0.0/sifli-kicad-libraries-1.0.0.zip",
+                    "install_size": 98600,
+                    "kicad_version": "9.0",
+                    "status": "stable",
+                    "version": "1.0.0"
+                }
+            ]
         }
     ]
 }
