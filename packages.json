@@ -2485,13 +2485,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "db9e130eb0b2d0fdb878a6fe37fe82b99b049046b361a3b2a2827da239c33502",
-                    "download_size": 43776,
-                    "download_url": "https://github.com/Steffen-W/Import-LIB-KiCad-Plugin/releases/download/2025.08.01/Import-LIB-KiCad-Plugin.zip",
-                    "install_size": 165364,
-                    "kicad_version": "9.00",
+                    "download_sha256": "f8113ff67d74ffb92b736a3bf48752e5d62ba14bae558e3579ea61131054901e",
+                    "download_size": 169367,
+                    "download_url": "https://github.com/Steffen-W/Import-LIB-KiCad-Plugin/releases/download/2025.08.25/Import-LIB-KiCad-Plugin.zip",
+                    "install_size": 787353,
+                    "kicad_version": "8.0.4",
                     "status": "stable",
-                    "version": "2025.08.01"
+                    "version": "2025.08.25"
                 },
                 {
                     "download_sha256": "6173e1070ceee6bda9fb649f3655934520f6bdd87f8d63b48094093ce34680be",
