@@ -2032,6 +2032,15 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "6ca65fc4d7f9c1a7df1cd413c9fa2ab9b059e3b71e5cd1156fe334b5c002608b",
+                    "download_size": 230556,
+                    "download_url": "https://github.com/adamws/kicad-kbplacer/releases/download/v0.14/kbplacer-0.14.zip",
+                    "install_size": 225808,
+                    "kicad_version": "6.0",
+                    "status": "stable",
+                    "version": "0.14"
+                },
+                {
                     "download_sha256": "50b939474a7e8dc8325be4d3002771a7b146b239983c5585004219641a25ecef",
                     "download_size": 215523,
                     "download_url": "https://github.com/adamws/kicad-kbplacer/releases/download/v0.13/kbplacer-0.13.zip",
@@ -4197,6 +4206,15 @@
             },
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "2481bf1af471876d89388f62ed79362ce4f1c9d16cdb686a61872477193587c7",
+                    "download_size": 30841,
+                    "download_url": "https://github.com/adamws/kicad-via-patterns/releases/download/v0.3/kicad_via_patterns-0.3.zip",
+                    "install_size": 29799,
+                    "kicad_version": "7.0",
+                    "status": "stable",
+                    "version": "0.3"
+                },
                 {
                     "download_sha256": "926407d5d1b9a7188f749cd06d37bc95725ca639ca20eee0767170bb8d075697",
                     "download_size": 28249,
