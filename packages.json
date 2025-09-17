@@ -4273,7 +4273,7 @@
                 "name": "jacmie"
             },
             "description": "Positioning & Orientation of footprints in the PCB Editor",
-            "description_full": "Positioning & Orientation of footprints in the PCB Editor\n- get footprints position and orientation\n- work interactively, drag footprints and update data table\n- go on the list to the footprint selected in the PCB editor\n- set new position and orientation and update PCB editor\n- sort data in the table by the columns\n- save/open position and orientation configuration files\n- check log for changes\n- GUI highlighting and tooltips",
+            "description_full": "Positioning & Orientation of footprints in the PCB Editor\n- get footprints position and orientation\n- work interactively, drag footprints and update data table\n- go on the list to the footprint selected in the PCB editor\n- work with footprints groups\n- set new position and orientation and update PCB editor\n- sort data in the table by the columns\n- save/open position and orientation configuration files\n- check log for changes\n- GUI highlighting and tooltips",
             "identifier": "com.github.jacmie.PosOrient",
             "license": "GPL-3.0",
             "maintainer": {
@@ -4294,6 +4294,15 @@
             ],
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "5ce834fe72f557bd57357add48823d5b88012511370904c102d22afbf0e2312b",
+                    "download_size": 14300,
+                    "download_url": "https://github.com/jacmie/PosOrient/releases/download/v2.0.0/PosOrient_v2.0.0.zip",
+                    "install_size": 43547,
+                    "kicad_version": "8.0",
+                    "status": "stable",
+                    "version": "2.0.0"
+                },
                 {
                     "download_sha256": "ab9c2f5b5f262701301af5b47a7fd7d450eaccaa52d40c185273d86e4d5a60ce",
                     "download_size": 9300,
@@ -4574,6 +4583,46 @@
                     "download_url": "https://github.com/OpenSiFli/kicad-libraries/releases/download/1.0.0/sifli-kicad-libraries-1.0.0.zip",
                     "install_size": 98600,
                     "kicad_version": "9.0",
+                    "status": "stable",
+                    "version": "1.0.0"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "github": "https://github.com/sagarHackeD"
+                },
+                "name": "Sagar Naik"
+            },
+            "description": "Snap all selected footprints to the nearest grid point",
+            "description_full": "Snap all selected footprints to the nearest grid point. This is useful for quickly aligning multiple footprints to a grid.",
+            "identifier": "com.github.sagarHackeD.SnapToGridKiCAD",
+            "license": "GPL-3.0",
+            "maintainer": {
+                "contact": {
+                    "github": "https://github.com/sagarHackeD"
+                },
+                "name": "Sagar Naik"
+            },
+            "name": "Snap To Grid",
+            "resources": {
+                "homepage": "https://github.com/sagarHackeD/Snap_To_Grid_KiCAD"
+            },
+            "tags": [
+                "snap",
+                "footprint",
+                "grid"
+            ],
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "fdb60cdda0c448c43811bc34354a7e7b0d0fe36c3f92af974e4ebe2dd353f783",
+                    "download_size": 8897,
+                    "download_url": "https://github.com/sagarHackeD/Snap_To_Grid_KiCAD/releases/download/v1.0.0/kicad-package.zip",
+                    "install_size": 10130,
+                    "kicad_version": "6.0",
                     "status": "stable",
                     "version": "1.0.0"
                 }
