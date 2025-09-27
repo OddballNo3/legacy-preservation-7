@@ -4636,6 +4636,41 @@
                     "version": "1.0.0"
                 }
             ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "github": "https://github.com/dragonmux"
+                },
+                "name": "Rachel Mant"
+            },
+            "description": "dragonmux' dark theme",
+            "description_full": "A dark theme designed by dragonmux",
+            "identifier": "network.dragonmux.dragonmux",
+            "license": "CC0-1.0",
+            "maintainer": {
+                "contact": {
+                    "github": "https://github.com/dragonmux"
+                },
+                "name": "Rachel Mant"
+            },
+            "name": "dragonmux (Dark)",
+            "resources": {
+                "GitHub": "https://github.com/dragonmux/kicad-dragonmux-theme"
+            },
+            "type": "colortheme",
+            "versions": [
+                {
+                    "download_sha256": "a30dbbc9a169371995e262c44bdd787ce6f66f26790f717d53f754782be578f8",
+                    "download_size": 7332,
+                    "download_url": "https://github.com/dragonmux/kicad-dragonmux-theme/releases/download/2025.09.26/kicad-dragonmux-theme.zip",
+                    "install_size": 13185,
+                    "kicad_version": "9.0",
+                    "status": "stable",
+                    "version": "2025.09.26"
+                }
+            ]
         }
     ]
 }
