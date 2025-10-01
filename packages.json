@@ -2955,13 +2955,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "ca4a8fa9ce43bdf498a57cc956dd0d861b86e6bf477664fcfadf82144108cf12",
-                    "download_size": 26647,
-                    "download_url": "https://github.com/sparkfun/SparkFun_KiCad_Panelizer/releases/download/v1.4.0/SparkFunKiCadPanelizer-1.4.0-pcm.zip",
-                    "install_size": 107242,
+                    "download_sha256": "cd4aa8641fc75ab1d73a68f4ba442f3314478cd0b47ac6597120a3f7eb452a03",
+                    "download_size": 26709,
+                    "download_url": "https://github.com/sparkfun/SparkFun_KiCad_Panelizer/releases/download/v1.4.1/SparkFunKiCadPanelizer-1.4.1-pcm.zip",
+                    "install_size": 107409,
                     "kicad_version": "7.0",
                     "status": "stable",
-                    "version": "1.4.0"
+                    "version": "1.4.1"
                 }
             ]
         },
@@ -3328,13 +3328,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "73d18769319eb9e40a18f4740162837279f1deae0b9f4911525a71f48781bb63",
-                    "download_size": 15665,
-                    "download_url": "https://github.com/sparkfun/SparkFun_KiCad_CAMmer/releases/download/v1.2.0/SparkFunKiCadCAMmer-1.2.0-pcm.zip",
+                    "download_sha256": "7ba7599f5bc4076b87adcbb206085a2e969870d53e2153a0f9f1d1d1472f1c31",
+                    "download_size": 15670,
+                    "download_url": "https://github.com/sparkfun/SparkFun_KiCad_CAMmer/releases/download/v1.2.1/SparkFunKiCadCAMmer-1.2.1-pcm.zip",
                     "install_size": 42259,
                     "kicad_version": "7.0",
                     "status": "stable",
-                    "version": "1.2.0"
+                    "version": "1.2.1"
                 }
             ]
         },
