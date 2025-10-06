@@ -4671,6 +4671,41 @@
                     "version": "2025.09.26"
                 }
             ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "github": "https://github.com/BatNoize"
+                },
+                "name": "BatNoize"
+            },
+            "description": "Customized dial scale frontpanel footprints.",
+            "description_full": "Customized dial scale frontpanel footprints. Users can input various parameters in the dialog to define the characteristics of the dial scale, such as hole configuration, tick marks, arc fill, center handle, and help circle for orientation.",
+            "identifier": "com.github.BatNoize.Dial-Scale-FrontPanel-Footprint-Wizard",
+            "license": "GPL-3.0",
+            "maintainer": {
+                "contact": {
+                    "github": "https://github.com/BatNoize"
+                },
+                "name": "BatNoize"
+            },
+            "name": "Dial Scale FrontPanel Footprint Wizard",
+            "resources": {
+                "homepage": "https://github.com/BatNoize/Dial-Scale-FrontPanel-Footprint-Wizard"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "4049789f407a68d715d14c8fd81a249a5038816715d9d597501592c939c402bf",
+                    "download_size": 15831,
+                    "download_url": "https://github.com/BatNoize/Dial-Scale-FrontPanel-Footprint-Wizard/releases/download/0.1.0/Dial_Scale_FrontPanel_FootprintWizard_0.1.0.zip",
+                    "install_size": 52575,
+                    "kicad_version": "8.00",
+                    "status": "stable",
+                    "version": "0.1.0"
+                }
+            ]
         }
     ]
 }
