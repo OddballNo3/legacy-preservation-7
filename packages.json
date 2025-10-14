@@ -4697,6 +4697,15 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "888d53577450e7908d5f31b294047c8d0b9e18702fa31f2bae9e5daf2b9abece",
+                    "download_size": 22701,
+                    "download_url": "https://github.com/BatNoize/Dial-Scale-FrontPanel-Footprint-Wizard/releases/download/0.2.0/Dial_Scale_FrontPanel_FootprintWizard_0.2.0.zip",
+                    "install_size": 95955,
+                    "kicad_version": "8.00",
+                    "status": "stable",
+                    "version": "0.2.0"
+                },
+                {
                     "download_sha256": "4049789f407a68d715d14c8fd81a249a5038816715d9d597501592c939c402bf",
                     "download_size": 15831,
                     "download_url": "https://github.com/BatNoize/Dial-Scale-FrontPanel-Footprint-Wizard/releases/download/0.1.0/Dial_Scale_FrontPanel_FootprintWizard_0.1.0.zip",
