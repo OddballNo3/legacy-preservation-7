@@ -4715,6 +4715,46 @@
                     "version": "0.1.0"
                 }
             ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "github": "https://github.com/sparkfun",
+                    "twitter": "https://twitter.com/sparkfun",
+                    "web": "https://sparkfun.com"
+                },
+                "name": "SparkFun"
+            },
+            "description": "SparkFun's Libraries for KiCad 7 / 8 / 9",
+            "description_full": "This library contains SparkFun's commonly used parts.\nIt is a cultivated combination of KiCad stock parts, SparkFun-unique footprints, and open-source 3D models.\n\nCheck your settings in Preferences -> Packages and Updates.\nIf you have the default Library nickname prefix 'PCM_', you can proceed to install the libraries through the PCM.\nIf you don't want that prefix, leave that field blank and install the libraries from zip file instead.\nThe installation link below has more details.",
+            "identifier": "com.github.sparkfun.SparkFun-KiCad-Libraries",
+            "license": "CC-BY-4.0",
+            "maintainer": {
+                "contact": {
+                    "github": "https://github.com/sparkfun",
+                    "twitter": "https://twitter.com/sparkfun",
+                    "web": "https://sparkfun.com"
+                },
+                "name": "SparkFun"
+            },
+            "name": "SparkFun KiCad Libraries",
+            "resources": {
+                "homepage": "https://github.com/sparkfun/SparkFun-KiCad-Libraries",
+                "installation": "https://github.com/sparkfun/SparkFun-KiCad-Libraries#installing-and-using-these-libraries"
+            },
+            "type": "library",
+            "versions": [
+                {
+                    "download_sha256": "87119b9f2152413ebf943fe6261338483143636c3c075bee856c2d0a999d58bb",
+                    "download_size": 34532916,
+                    "download_url": "https://github.com/sparkfun/SparkFun-KiCad-Libraries/releases/download/v9.0.0/SparkFun-KiCad-Libraries-9.0.0-with-pcm.zip",
+                    "install_size": 205743035,
+                    "kicad_version": "7.0",
+                    "status": "stable",
+                    "version": "9.0.0"
+                }
+            ]
         }
     ]
 }
