@@ -4159,6 +4159,15 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "3f5dfc51322968cc0415d469bf38c382f72fe874abe59c7f800caa99eb52dc95",
+                    "download_size": 13670,
+                    "download_url": "https://github.com/TheJigsApp/kicad-parts-placer-pcm/releases/download/v0.1.14/kicad-parts-placer-0.1.14-pcm.zip",
+                    "install_size": 31010,
+                    "kicad_version": "8.0",
+                    "status": "stable",
+                    "version": "0.1.14"
+                },
+                {
                     "download_sha256": "a42e7e17f16f7a89bbc77d08e414f89a806e46dab84d58cc64c045a298ec3c11",
                     "download_size": 13656,
                     "download_url": "https://github.com/TheJigsApp/kicad-parts-placer-pcm/releases/download/v0.1.13/kicad-parts-placer-0.1.13-pcm.zip",
