@@ -4645,6 +4645,15 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "236bbeaaab77988f716dd7d467bffe30ea00eb3c5f3ad7374795fa2191e19087",
+                    "download_size": 9592,
+                    "download_url": "https://github.com/sagarHackeD/Snap_To_Grid_KiCAD/releases/download/v1.0.1/kicad-package.zip",
+                    "install_size": 11223,
+                    "kicad_version": "6.0",
+                    "status": "stable",
+                    "version": "1.0.1"
+                },
+                {
                     "download_sha256": "fdb60cdda0c448c43811bc34354a7e7b0d0fe36c3f92af974e4ebe2dd353f783",
                     "download_size": 8897,
                     "download_url": "https://github.com/sagarHackeD/Snap_To_Grid_KiCAD/releases/download/v1.0.0/kicad-package.zip",
@@ -4771,6 +4780,42 @@
                     "kicad_version": "7.0",
                     "status": "stable",
                     "version": "9.0.0"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "web": "https://github.com/ymich9963"
+                },
+                "name": "Yiannis Michael"
+            },
+            "description": "Net Class Clearance Matrix.",
+            "description_full": "A matrix table GUI to add custom rule clearances between different net classes.",
+            "identifier": "com.github.Mage-Control-Systems-Ltd.NCCM",
+            "license": "GPL-3.0",
+            "maintainer": {
+                "contact": {
+                    "web": "https://github.com/ymich9963"
+                },
+                "name": "Yiannis Michael"
+            },
+            "name": "Net Class Clearance Matrix (NCCM)",
+            "resources": {
+                "homepage": "https://github.com/Mage-Control-Systems-Ltd/NCCM"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "6096e4975c18cf8ebc7d0693d1e369f0fb93b1bb5384cb30028f52e8964145bd",
+                    "download_size": 11906,
+                    "download_url": "https://github.com/Mage-Control-Systems-Ltd/NCCM/releases/download/v0.1.1/nccm-archive0.1.1.zip",
+                    "install_size": 28920,
+                    "kicad_version": "9.0",
+                    "runtime": "ipc",
+                    "status": "stable",
+                    "version": "0.1.1"
                 }
             ]
         }
