@@ -4818,6 +4818,50 @@
                     "version": "0.1.1"
                 }
             ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "github": "https://github.com/sagarHackeD"
+                },
+                "name": "Sagar Naik"
+            },
+            "description": "Plugin to place footprints in PCB from schematic positions.",
+            "description_full": "Place By Sch is a KiCad plugin that allows users to place footprints in the PCB layout based on their positions in the schematic. This tool helps streamline the PCB design process by ensuring that components are positioned logically and efficiently according to the schematic layout. It is particularly useful for complex designs where manual placement can be time-consuming and error-prone.",
+            "identifier": "com.github.sagarHackeD.PlaceBySchKiCad",
+            "license": "GPL-3.0",
+            "maintainer": {
+                "contact": {
+                    "github": "https://github.com/sagarHackeD"
+                },
+                "name": "Sagar Naik"
+            },
+            "name": "Place By Sch",
+            "resources": {
+                "homepage": "https://github.com/sagarHackeD/Place_By_Sch_KiCad"
+            },
+            "tags": [
+                "shematics",
+                "placement",
+                "grid",
+                "footprint",
+                "snap",
+                "pcb",
+                "layout"
+            ],
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "52935962cbfe6557ce3852253af3d5d41f8634a5e4e02658e674d5c536ee3804",
+                    "download_size": 13119,
+                    "download_url": "https://github.com/sagarHackeD/Place_By_Sch_KiCad/releases/download/v1.0.0/kicad-package.zip",
+                    "install_size": 22092,
+                    "kicad_version": "6.0",
+                    "status": "stable",
+                    "version": "1.0.0"
+                }
+            ]
         }
     ]
 }
