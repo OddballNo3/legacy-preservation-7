@@ -4808,14 +4808,14 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "6096e4975c18cf8ebc7d0693d1e369f0fb93b1bb5384cb30028f52e8964145bd",
-                    "download_size": 11906,
-                    "download_url": "https://github.com/Mage-Control-Systems-Ltd/NCCM/releases/download/v0.1.1/nccm-archive0.1.1.zip",
-                    "install_size": 28920,
+                    "download_sha256": "a1f5802dab8610601ae42018e3505024a226bf4558be5bc184a0e60270ca9887",
+                    "download_size": 11922,
+                    "download_url": "https://github.com/Mage-Control-Systems-Ltd/NCCM/releases/download/v0.1.2/nccm-archive0.1.2.zip",
+                    "install_size": 29132,
                     "kicad_version": "9.0",
                     "runtime": "ipc",
                     "status": "stable",
-                    "version": "0.1.1"
+                    "version": "0.1.2"
                 }
             ]
         },
