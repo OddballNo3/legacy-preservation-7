@@ -4919,6 +4919,41 @@
                     "version": "0.9.0"
                 }
             ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "web": "https://fabacademy.org"
+                },
+                "name": "Krisjanis Rijnieks and Fab Academy Community"
+            },
+            "description": "KiCad component library compatible with the Fab Inventory",
+            "description_full": "FabLib makes it easy to produce PCBs at a standard Fab Lab. There are more than 2k Fab Labs in the world and many of them will have electronics components from the official Fab Inventory. The goal of FabLib is to have 1:1 mapping with the parts from the Fab Inventory which reduces friction when learning electronics and boosts confidence when prototyping rapidly at a Fab Lab.",
+            "identifier": "org.fabcloud.gitlab.electronics.kicad",
+            "license": "CC-BY-4.0",
+            "maintainer": {
+                "contact": {
+                    "web": "https://rijnieks.com"
+                },
+                "name": "Krisjanis Rijnieks"
+            },
+            "name": "KiCad FabLib",
+            "resources": {
+                "GitLab": "https://gitlab.fabcloud.org/pub/libraries/electronics/kicad"
+            },
+            "type": "library",
+            "versions": [
+                {
+                    "download_sha256": "3a68e0ee3f5cad12d875e2635eec59f088c1f8cb8de3a6ec9d3e83584593d126",
+                    "download_size": 1983615,
+                    "download_url": "https://gitlab.fabcloud.org/pub/libraries/electronics/kicad/-/jobs/artifacts/v0.0.1/raw/release-assets/kicad-fablib_0.0.1.zip?job=release",
+                    "install_size": 10080293,
+                    "kicad_version": "9.0",
+                    "status": "stable",
+                    "version": "0.0.1"
+                }
+            ]
         }
     ]
 }
