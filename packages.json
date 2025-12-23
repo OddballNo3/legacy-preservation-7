@@ -4954,6 +4954,35 @@
                     "version": "0.0.1"
                 }
             ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "web": "https://pcbtools.xyz"
+                },
+                "name": "PCBtools.xyz"
+            },
+            "description": "Smart Engineering Notes for KiCad 9+ with Smart-Link, time tracking, and PDF export",
+            "description_full": "KiNotes brings engineering notes directly inside KiCad pcbnew \u2014 with zero friction.\n\nFeatures:\n\u2022 Smart-Link: Click R1, U3, C5 \u2192 highlights component on PCB\n\u2022 Click net names (VCC, GND, SDA) \u2192 highlights traces\n\u2022 Hover tooltips show Value, MPN, Layer\n\u2022 Visual WYSIWYG editor (Notion-like)\n\u2022 Dark/Light themes with custom colors\n\u2022 Auto-save (never lose work)\n\u2022 Task list with time tracking\n\u2022 Export to PDF\n\u2022 Git-friendly .kinotes/ folder storage\n\nBuilt for KiCad 9.0+ by PCBtools.xyz",
+            "identifier": "com.pcbtools.kinotes",
+            "license": "Apache-2.0",
+            "name": "KiNotes",
+            "resources": {
+                "homepage": "https://github.com/way2pramil/KiNotes"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "e158b954ab252803ab4b8fa9f913a22b57581c2e781fc87cff528f344c9c4887",
+                    "download_size": 165478,
+                    "download_url": "https://github.com/way2pramil/KiNotes/releases/download/v1.5.0/KiNotes-1.5.0-pcm.zip",
+                    "install_size": 668325,
+                    "kicad_version": "9.0",
+                    "status": "stable",
+                    "version": "1.5.0"
+                }
+            ]
         }
     ]
 }
