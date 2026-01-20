@@ -4945,6 +4945,24 @@
             "type": "library",
             "versions": [
                 {
+                    "download_sha256": "207bd03c1841a56232b7d997a21b06365b92ce67b53c32e9ba53c885415f64c0",
+                    "download_size": 2026187,
+                    "download_url": "https://gitlab.fabcloud.org/pub/libraries/electronics/kicad/-/jobs/artifacts/v0.0.3/raw/release-assets/kicad-fablib_0.0.3.zip?job=release",
+                    "install_size": 10285079,
+                    "kicad_version": "8.0",
+                    "status": "stable",
+                    "version": "0.0.3"
+                },
+                {
+                    "download_sha256": "67e1c5a2b582743706165ace8a33c86cd3be19d540330f293e03b59a197dd120",
+                    "download_size": 1983797,
+                    "download_url": "https://gitlab.fabcloud.org/pub/libraries/electronics/kicad/-/jobs/artifacts/v0.0.2/raw/release-assets/kicad-fablib_0.0.2.zip?job=release",
+                    "install_size": 10080539,
+                    "kicad_version": "9.0",
+                    "status": "stable",
+                    "version": "0.0.2"
+                },
+                {
                     "download_sha256": "3a68e0ee3f5cad12d875e2635eec59f088c1f8cb8de3a6ec9d3e83584593d126",
                     "download_size": 1983615,
                     "download_url": "https://gitlab.fabcloud.org/pub/libraries/electronics/kicad/-/jobs/artifacts/v0.0.1/raw/release-assets/kicad-fablib_0.0.1.zip?job=release",
