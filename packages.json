@@ -1070,13 +1070,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "5880633bb5bdd56cb2464cf34c8175e1f032d212266da32a1cc412ebb7cf93b3",
-                    "download_size": 12817,
-                    "download_url": "https://github.com/aislerhq/PushForKiCad/releases/download/0.2.4/PushForKiCad-0.2.4-pcm.zip",
-                    "install_size": 20789,
-                    "kicad_version": "8.00",
+                    "download_sha256": "1120d278f1eec0e94bddc10420af2cecf17aeec32bee0fc12d6932b22b45b057",
+                    "download_size": 13700,
+                    "download_url": "https://github.com/aislerhq/PushForKiCad/releases/download/0.2.5/PushForKiCad-0.2.5-pcm.zip",
+                    "install_size": 24278,
+                    "kicad_version": "9.00",
                     "status": "stable",
-                    "version": "0.2.4"
+                    "version": "0.2.5"
                 }
             ]
         },
@@ -2047,7 +2047,7 @@
                 "name": "adamws"
             },
             "description": "Plugin for mechanical keyboard design",
-            "description_full": "Plugin for mechanical keyboard design.\nIt features automatic key placement and routing based on various layout descriptions like <a href='www.keyboard-layout-editor.com'>kle</a>, <a href='www.github.com/ergogen/ergogen'>ergogen</a> and <a href='www.caniusevia.com'>via</a>.\nTo learn more visit project's homepage.",
+            "description_full": "Plugin for mechanical keyboard design.\nIt features automatic key placement and routing based on various layout descriptions like <a href='editor.keyboard-tools.xyz'>kle-ng</a>, <a href='www.github.com/ergogen/ergogen'>ergogen</a> and <a href='www.caniusevia.com'>via</a>.\nTo learn more visit project's homepage.",
             "identifier": "com.github.adamws.kicad-kbplacer",
             "license": "GPL-3.0",
             "name": "Keyboard footprints placer",
@@ -2061,6 +2061,15 @@
             ],
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "6f77bbe7c1ca111de3297e4adbb5b62db4e592a4154e028d31103aa2ed8aa6df",
+                    "download_size": 285261,
+                    "download_url": "https://github.com/adamws/kicad-kbplacer/releases/download/v0.15/kbplacer-0.15.zip",
+                    "install_size": 280251,
+                    "kicad_version": "6.0",
+                    "status": "stable",
+                    "version": "0.15"
+                },
                 {
                     "download_sha256": "6ca65fc4d7f9c1a7df1cd413c9fa2ab9b059e3b71e5cd1156fe334b5c002608b",
                     "download_size": 230556,
@@ -3072,6 +3081,15 @@
             ],
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "85ec5eab9681f24125b932d21df26a8569e1eb6e79e8af2e40e8581e19e2c2db",
+                    "download_size": 68740,
+                    "download_url": "https://github.com/Steffen-W/KiCad-Parasitics/releases/download/2026.02.09/KiCad-Parasitics.zip",
+                    "install_size": 239341,
+                    "kicad_version": "8.00",
+                    "status": "stable",
+                    "version": "2026.02.09"
+                },
                 {
                     "download_sha256": "75254068734dda5ebf5f83d001872356d5952f9492880df739d50ecd07403c3c",
                     "download_size": 31436,
@@ -4490,6 +4508,15 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "488c66fb53570ab1ec8f623afba3aaac8011c1e1292d760dab6fc53754c9c522",
+                    "download_size": 26593,
+                    "download_url": "https://github.com/OfficialDyray/ProjectInstances/releases/download/1.3.3/package.zip",
+                    "install_size": 66288,
+                    "kicad_version": "9.0",
+                    "status": "stable",
+                    "version": "1.3.3"
+                },
+                {
                     "download_sha256": "21d1a3f93488c26bdb20ef736b34189cfa5899cd38d2096331ee9dd99064ac24",
                     "download_size": 26604,
                     "download_url": "https://github.com/OfficialDyray/ProjectInstances/releases/download/1.3.2/package.zip",
@@ -5026,24 +5053,31 @@
                 },
                 "name": "PCBtools.xyz"
             },
-            "description": "Smart Engineering Notes for KiCad 9+ with Smart-Link, time tracking, and PDF export",
-            "description_full": "KiNotes brings engineering notes directly inside KiCad pcbnew \u2014 with zero friction.\n\nFeatures:\n\u2022 Smart-Link: Click R1, U3, C5 \u2192 highlights component on PCB\n\u2022 Click net names (VCC, GND, SDA) \u2192 highlights traces\n\u2022 Hover tooltips show Value, MPN, Layer\n\u2022 Visual WYSIWYG editor (Notion-like)\n\u2022 Dark/Light themes with custom colors\n\u2022 Auto-save (never lose work)\n\u2022 Task list with time tracking\n\u2022 Export to PDF\n\u2022 Git-friendly .kinotes/ folder storage\n\nBuilt for KiCad 9.0+ by PCBtools.xyz",
+            "description": "Engineering notes that live inside KiCad \u2014 auto-save, Smart-Link, time tracking",
+            "description_full": "Your design decisions shouldn't live in a separate notepad. KiNotes keeps engineering notes right inside KiCad\u2014where they belong.\n\nA note written today saves hours tomorrow. A design decision documented now prevents the same argument six months from now.\n\nFeatures:\n\u2022 Smart-Link: Click R1, U3, C5 \u2192 highlights component on PCB\n\u2022 Net highlighting: Click VCC, GND, SDA \u2192 highlights traces\n\u2022 Visual WYSIWYG editor (Notion-like experience)\n\u2022 Auto-save: Your notes survive your forgetting\n\u2022 Dark/Light themes with custom colors\n\u2022 Task list with time tracking\n\u2022 Export to PDF\n\u2022 Git-friendly .kinotes/ folder storage\n\u2022 100% offline, no cloud accounts\n\nBuilt for engineers who've learned that memory is unreliable, but good notes aren't.\n\nOpen source (Apache 2.0) by PCBtools.xyz",
             "identifier": "com.pcbtools.kinotes",
             "license": "Apache-2.0",
+            "maintainer": {
+                "contact": {
+                    "web": "https://pcbtools.xyz"
+                },
+                "name": "PCBtools.xyz"
+            },
             "name": "KiNotes",
             "resources": {
-                "homepage": "https://github.com/way2pramil/KiNotes"
+                "homepage": "https://pcbtools.xyz/tools/kinotes",
+                "repository": "https://github.com/way2pramil/KiNotes"
             },
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "e158b954ab252803ab4b8fa9f913a22b57581c2e781fc87cff528f344c9c4887",
-                    "download_size": 165478,
-                    "download_url": "https://github.com/way2pramil/KiNotes/releases/download/v1.5.0/KiNotes-1.5.0-pcm.zip",
-                    "install_size": 668325,
+                    "download_sha256": "2de96f32bd1e62f4a3089093d446bfb2a0712210cd4f61c3fabe5fb1d1ba00ad",
+                    "download_size": 188448,
+                    "download_url": "https://github.com/way2pramil/KiNotes/releases/download/v1.5.2/KiNotes-1.5.2-pcm.zip",
+                    "install_size": 767205,
                     "kicad_version": "9.0",
                     "status": "stable",
-                    "version": "1.5.0"
+                    "version": "1.5.2"
                 }
             ]
         }
