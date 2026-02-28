@@ -5126,42 +5126,6 @@
                     "version": "1.0.2"
                 }
             ]
-        },
-        {
-            "$schema": "https://go.kicad.org/pcm/schemas/v1",
-            "author": {
-                "contact": {
-                    "url": "https://github.com/Huaqiu-Electronics"
-                },
-                "name": "Ethan Chien"
-            },
-            "category": "fab",
-            "description": "Huaqiu datasource for the KiCad schematic remote symbol panel.",
-            "description_full": "Huaqiu datasource for the KiCad schematic remote symbol panel.\nSee https://www.eda.cn/ for more details.",
-            "identifier": "com.github.Huaqiu-Electronics.kicad-library",
-            "license": "MIT",
-            "maintainer": {
-                "contact": {
-                    "email": "liangtie.qian@gmail.com"
-                },
-                "name": "Huaqiu"
-            },
-            "name": "Huaqiu KiCad Library",
-            "resources": {
-                "Github": "https://github.com/Huaqiu-Electronics/kicad-library.git"
-            },
-            "type": "datasource",
-            "versions": [
-                {
-                    "download_sha256": "b33158603a99e31a4fa684507c9a7653e8e27203a7b217c61cc105e930e8b511",
-                    "download_size": 1892,
-                    "download_url": "https://raw.githubusercontent.com/Huaqiu-Electronics/kicad-hqpcb-zip/refs/heads/master/kicad-library-1.0.1.zip",
-                    "install_size": 1758,
-                    "kicad_version": "10.0.0",
-                    "status": "stable",
-                    "version": "1.0.1"
-                }
-            ]
         }
     ]
 }
