@@ -1,5 +1,6 @@
 {
-    "$schema": "https://gitlab.com/kicad/code/kicad/-/raw/master/kicad/pcm/schemas/pcm.v1.schema.json#/definitions/Repository",
+    "$schema": "https://go.kicad.org/pcm/schemas/v2#/definitions/Repository",
+    "schema_version": 2,
     "maintainer": {
         "contact": {
             "web": "https://www.kicad.org/about/contact-us/"
