@@ -1,6 +1,5 @@
 {
     "$schema": "https://go.kicad.org/pcm/schemas/v2#/definitions/Repository",
-    "schema_version": 2,
     "maintainer": {
         "contact": {
             "web": "https://www.kicad.org/about/contact-us/"
@@ -15,9 +14,10 @@
         "url": "https://gitlab.com/kicad/addons/repository/-/raw/main/packages.json"
     },
     "resources": {
-        "sha256": "c53b0913978263b4af3797c8e95414873457e25ff91f1921f70c5317294e7d85",
-        "update_time_utc": "2026-03-06 11:02:28",
-        "update_timestamp": 1772794948,
+        "sha256": "7b65d39eddeab539f1a58a5627feb59c7cb6f80a518cfb777c58af4879c51d19",
+        "update_time_utc": "2026-03-11 11:02:28",
+        "update_timestamp": 1773226948,
         "url": "https://gitlab.com/kicad/addons/repository/-/jobs/artifacts/main/raw/artifacts/resources.zip?job=update"
-    }
+    },
+    "schema_version": 2
 }
