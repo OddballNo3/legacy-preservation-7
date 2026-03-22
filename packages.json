@@ -3816,8 +3816,8 @@
                 },
                 "name": "Mark H\u00e4mmerling"
             },
-            "description": "PCB Assembly Variants for KiCad",
-            "description_full": "This plugin provides multi-aspect PCB assembly variant selection.\nIt assigns component values, field content, footprint attributes (such as 'Do not populate') and features (e.g. solder paste application or individual 3D model visibility) according to variation rules specified in component fields.\n\u2014 Key Concepts \u2014\n\u2022 Designs may contain multiple independent variation aspects (i.e. scopes/dimensions/degrees of freedom).\n\u2022 Variation rules are fully contained in the native design files (no external files) and portable (copying parts to another design keeps variation specification intact).\n\u2022 Component data is modified in place, enabling compatibility with any exporter.\n\u2022 No external state information is stored; currently matching variation choices are detected automatically.\n\u2022 Optional external variant definition table in independent file format (CSV) enables switching of aspect groups based on a single variant name.\n\u2014 Documentation and Demo Project \u2014\nThe variation expression syntax and variant table format specification including examples can be found under the 'Documentation' resource link.\nA demo KiCad project is contained in the source code repository, which can be downloaded as an archive from the 'Source and Demo' resource link.\n\u2014 Support \u2014\nIf you find bugs or want to discuss ideas or questions, please follow the 'Issue Tracker' resource link.",
+            "description": "Multi-Scope PCB Assembly Variants",
+            "description_full": "KiVar provides multi-aspect PCB assembly variant and micro-variant selection.\nIt assigns component values, field content, footprint attributes (such as 'Do not populate') and features (e.g. solder paste application or individual 3D model visibility) according to variation rules specified in component fields.\n\u2014 Key Concepts \u2014\n\u2022 Designs may contain multiple independent variation aspects (micro-variants).\n\u2022 Variation rules are fully contained in the native design files (no external files required) and portable (copying parts to another design keeps variation specification intact).\n\u2022 Component data is modified in place, enabling compatibility with any exporter.\n\u2022 No external state information is stored; currently matching variation choices are detected automatically.\n\u2022 Optional external variant definition table in independent file format (CSV) enables switching of aspect groups based on a single variant name.\n\u2014 Documentation and Demo Project \u2014\nThe variation expression syntax and variant table format specification including examples can be found under the 'Documentation' resource link.\nA demo KiCad project is contained in the source code repository, which can be downloaded as an archive from the 'Source and Demo' resource link.\n\u2014 Support \u2014\nIf you find bugs or want to discuss ideas or questions, please follow the 'Issue Tracker' resource link.",
             "identifier": "de.markh.kivar",
             "license": "MIT",
             "name": "KiVar",
@@ -3829,6 +3829,15 @@
             },
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "4813d4f9d167ca8e866b14000b0bb68d7c02e97a4239fb27d5dbd151aeb2eb50",
+                    "download_size": 47902,
+                    "download_url": "https://pcm.kivar.markh.de/kivar-0.5.4-pcm.zip",
+                    "install_size": 126609,
+                    "kicad_version": "8.0",
+                    "status": "stable",
+                    "version": "0.5.4"
+                },
                 {
                     "download_sha256": "963a6e32f24f9a921979136e07fa2fa66a825fa7fdb752fe798378381a09b39e",
                     "download_size": 47059,
@@ -4687,6 +4696,11 @@
         },
         {
             "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "Repository": {
+                "name": "Snap_To_Grid_KiCAD",
+                "owner": "sagarHackeD",
+                "url": "https://github.com/sagarHackeD/Snap_To_Grid_KiCAD"
+            },
             "author": {
                 "contact": {
                     "github": "https://github.com/sagarHackeD"
@@ -4714,6 +4728,24 @@
             ],
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "9a4d8e66c24bc390a22310e23652f7dbc4e0968fc6674ded3ca722f44a68b7f3",
+                    "download_size": 10188,
+                    "download_url": "https://github.com/sagarHackeD/Snap_To_Grid_KiCAD/releases/download/v3.0.0/kicad-package.zip",
+                    "install_size": 12576,
+                    "kicad_version": "6.0",
+                    "status": "stable",
+                    "version": "3.0.0"
+                },
+                {
+                    "download_sha256": "ec9fd4af6a906d0d5c0aafd98d6440715eefbd907a7965811a27a991b0128206",
+                    "download_size": 9212,
+                    "download_url": "https://github.com/sagarHackeD/Snap_To_Grid_KiCAD/releases/download/v2.0.0/kicad-package.zip",
+                    "install_size": 10028,
+                    "kicad_version": "6.0",
+                    "status": "stable",
+                    "version": "2.0.0"
+                },
                 {
                     "download_sha256": "236bbeaaab77988f716dd7d467bffe30ea00eb3c5f3ad7374795fa2191e19087",
                     "download_size": 9592,
@@ -5124,6 +5156,77 @@
                     "kicad_version_max": "9.99",
                     "status": "stable",
                     "version": "1.0.2"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "web": "https://gerber2png.fablabkerala.in/"
+                },
+                "name": "gerber2png"
+            },
+            "category": "fab",
+            "description": "Export Gerber, IPC netlist, BOM, and pick-and-place files, then open Gerber2Png in one click.",
+            "description_full": "This plugin exports manufacturing files from the active KiCad PCB project and opens Gerber2Png web app for upload and preview.\n\nGenerated files:\n1. Gerber production files\n2. IPC-356 netlist\n3. BOM (including designator, quantity, MPN/part number, and package/footprint fields when available)\n4. Pick-and-place (component position) file\n\nUse this plugin to quickly prepare fabrication and assembly data with a consistent output format.",
+            "identifier": "com.github.fablabkerala.gerber2png-plugin-for-kicad",
+            "license": "MIT",
+            "maintainer": {
+                "contact": {
+                    "web": "https://saheenpalayi.com/"
+                },
+                "name": "Saheen Palayi"
+            },
+            "name": "gerber2png Plug-in for KiCad",
+            "resources": {
+                "homepage": "https://github.com/fabalabkerala/Gerber2Png-Plug-in-for-Kicad"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "72c91093392590e1296401607070c88e52e82e240ccf3440a72199795484a390",
+                    "download_size": 15141,
+                    "download_url": "https://github.com/fabalabkerala/Gerber2Png-Plug-in-for-Kicad/releases/download/v1.0.0/KiCadToGerber2Png_v1.0.0.zip",
+                    "install_size": 31192,
+                    "kicad_version": "6.00",
+                    "status": "stable",
+                    "version": "1.0.0"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "web": "https://github.com/maximekahn"
+                },
+                "name": "Maxime Kahn"
+            },
+            "description": "Dark theme for Schematic, PCB and Footprint Editor.",
+            "description_full": "KiCadMaxColors theme for KiCad. Unified dark palette (background #1e1e1e) for schematic/symbol editor (eeschema), PCB editor (pcbnew) and footprint editor (fpedit) with consistent colors across all editors.",
+            "identifier": "com.maximekahn.kicadmaxcolors",
+            "license": "CC0-1.0",
+            "maintainer": {
+                "contact": {
+                    "web": "https://github.com/maximekahn"
+                },
+                "name": "Maxime Kahn"
+            },
+            "name": "KiCadMaxColors",
+            "resources": {
+                "homepage": "https://github.com/maximekahn/KiCadMaxColors"
+            },
+            "type": "colortheme",
+            "versions": [
+                {
+                    "download_sha256": "1c688f977f3f2935fe55926631798dec72fef5b2bfd4df38081fe9e7c74724d7",
+                    "download_size": 1550,
+                    "download_url": "https://github.com/maximekahn/KiCadMaxColors/releases/download/1.0.0/kicadmaxcolors_1.0.0.zip",
+                    "install_size": 6643,
+                    "kicad_version": "6.0",
+                    "status": "stable",
+                    "version": "1.0.0"
                 }
             ]
         }
