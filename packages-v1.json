@@ -2255,6 +2255,16 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "ca907132c2c450839eae5a4930048bac7c6b2da02b7ddf3ba81cb278da3f285b",
+                    "download_size": 9375,
+                    "download_url": "https://github.com/CGrassin/kicad-pinout-generator/releases/download/release_1.2/kicad-pinout-generator_1.2.zip",
+                    "install_size": 21182,
+                    "kicad_version": "8.0",
+                    "runtime": "swig",
+                    "status": "stable",
+                    "version": "1.2"
+                },
+                {
                     "download_sha256": "deedb39c24cb123131b0f229efe891a48613123050929f2567af81632716ff0b",
                     "download_size": 9400,
                     "download_url": "https://github.com/CGrassin/kicad-pinout-generator/releases/download/release_1.1/kicad-pinout-generator_1.1.zip",
