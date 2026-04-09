@@ -2093,11 +2093,21 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "e164ba67a22fbc8cb8e2994a9d9a03f5a9c7e03f839cac2c2c42f318ff6c32ad",
+                    "download_size": 306347,
+                    "download_url": "https://github.com/adamws/kicad-kbplacer/releases/download/v0.16/kbplacer-0.16.zip",
+                    "install_size": 301207,
+                    "kicad_version": "6.0",
+                    "status": "stable",
+                    "version": "0.16"
+                },
+                {
                     "download_sha256": "6f77bbe7c1ca111de3297e4adbb5b62db4e592a4154e028d31103aa2ed8aa6df",
                     "download_size": 285261,
                     "download_url": "https://github.com/adamws/kicad-kbplacer/releases/download/v0.15/kbplacer-0.15.zip",
                     "install_size": 280251,
                     "kicad_version": "6.0",
+                    "kicad_version_max": "9.0.8",
                     "status": "stable",
                     "version": "0.15"
                 },
@@ -2107,6 +2117,7 @@
                     "download_url": "https://github.com/adamws/kicad-kbplacer/releases/download/v0.14/kbplacer-0.14.zip",
                     "install_size": 225808,
                     "kicad_version": "6.0",
+                    "kicad_version_max": "9.0.8",
                     "status": "stable",
                     "version": "0.14"
                 },
@@ -2116,6 +2127,7 @@
                     "download_url": "https://github.com/adamws/kicad-kbplacer/releases/download/v0.13/kbplacer-0.13.zip",
                     "install_size": 211025,
                     "kicad_version": "6.0",
+                    "kicad_version_max": "9.0.8",
                     "status": "stable",
                     "version": "0.13"
                 },
@@ -4374,11 +4386,21 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "d076bda876e75134dea5a23e4cd770d831d1d4bea78cdbd0d83337bb3a02b69e",
+                    "download_size": 30807,
+                    "download_url": "https://github.com/adamws/kicad-via-patterns/releases/download/v0.4/kicad_via_patterns-0.4.zip",
+                    "install_size": 29765,
+                    "kicad_version": "7.0",
+                    "status": "stable",
+                    "version": "0.4"
+                },
+                {
                     "download_sha256": "2481bf1af471876d89388f62ed79362ce4f1c9d16cdb686a61872477193587c7",
                     "download_size": 30841,
                     "download_url": "https://github.com/adamws/kicad-via-patterns/releases/download/v0.3/kicad_via_patterns-0.3.zip",
                     "install_size": 29799,
                     "kicad_version": "7.0",
+                    "kicad_version_max": "9.0.8",
                     "status": "stable",
                     "version": "0.3"
                 },
@@ -4388,6 +4410,7 @@
                     "download_url": "https://github.com/adamws/kicad-via-patterns/releases/download/v0.2/kicad_via_patterns-0.2.zip",
                     "install_size": 27207,
                     "kicad_version": "7.0",
+                    "kicad_version_max": "9.0.8",
                     "status": "stable",
                     "version": "0.2"
                 },
@@ -4397,6 +4420,7 @@
                     "download_url": "https://github.com/adamws/kicad-via-patterns/releases/download/v0.1/kicad_via_patterns-0.1.zip",
                     "install_size": 21831,
                     "kicad_version": "7.0",
+                    "kicad_version_max": "9.0.8",
                     "status": "development",
                     "version": "0.1"
                 }
@@ -4963,13 +4987,14 @@
             ]
         },
         {
-            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "$schema": "https://go.kicad.org/pcm/schemas/v2",
             "author": {
                 "contact": {
                     "github": "https://github.com/sagarHackeD"
                 },
                 "name": "Sagar Naik"
             },
+            "category": "general",
             "description": "Plugin to place footprints in PCB from schematic positions.",
             "description_full": "Place By Sch is a KiCad plugin that allows users to place footprints in the PCB layout based on their positions in the schematic. This tool helps streamline the PCB design process by ensuring that components are positioned logically and efficiently according to the schematic layout. It is particularly useful for complex designs where manual placement can be time-consuming and error-prone.",
             "identifier": "com.github.sagarHackeD.PlaceBySchKiCad",
@@ -4995,6 +5020,16 @@
             ],
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "5a08e830b2b4b9a1d0d5d4a0be25a6585b60f9c43d67e23b215ab1f13e9c1eed",
+                    "download_size": 17150,
+                    "download_url": "https://github.com/sagarHackeD/Place_By_Sch_KiCad/releases/download/v2.2.0/kicad-package.zip",
+                    "install_size": 38334,
+                    "kicad_version": "6.0",
+                    "runtime": "swig",
+                    "status": "stable",
+                    "version": "2.2.0"
+                },
                 {
                     "download_sha256": "916ce9c424bff13ad78418baddb35c179e717ce24c58ae43ec9cae3acf3e5acb",
                     "download_size": 15083,
