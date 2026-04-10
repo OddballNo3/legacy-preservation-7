@@ -998,6 +998,15 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "74fa7a68851a5e79ead8d810fbafc08dbf8a33bae10cff63b17e8d317dbee244",
+                    "download_size": 7640182,
+                    "download_url": "https://github.com/gregdavill/KiBuzzard/releases/download/1.7.0/KiBuzzard-1.7.0-pcm.zip",
+                    "install_size": 23683816,
+                    "kicad_version": "6.0",
+                    "status": "stable",
+                    "version": "1.7.0"
+                },
+                {
                     "download_sha256": "581ebde287ca88efbb6ca898f298d1974fb667900e6eb9708c1de53119c1dcd0",
                     "download_size": 7640444,
                     "download_url": "https://github.com/gregdavill/KiBuzzard/releases/download/1.6.1/KiBuzzard-1.6.1-pcm.zip",
@@ -2586,6 +2595,24 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "30207f3940c4a97abbb523f40a01d023717d4944faa2609c0f8e0e69632f5efa",
+                    "download_size": 199066,
+                    "download_url": "https://github.com/Steffen-W/Import-LIB-KiCad-Plugin/releases/download/2026.04.07/Import-LIB-KiCad-Plugin.zip",
+                    "install_size": 898339,
+                    "kicad_version": "8.0.4",
+                    "status": "stable",
+                    "version": "2026.04.07"
+                },
+                {
+                    "download_sha256": "208f3eb714d2a4427711c7410eb1d47a5dfe55efe64fdc485a906953c45a3f66",
+                    "download_size": 180412,
+                    "download_url": "https://github.com/Steffen-W/Import-LIB-KiCad-Plugin/releases/download/2026.03.08/Import-LIB-KiCad-Plugin.zip",
+                    "install_size": 835805,
+                    "kicad_version": "8.0.4",
+                    "status": "stable",
+                    "version": "2026.03.08"
+                },
+                {
                     "download_sha256": "1eec9b847213d05ca15f959c9e0bf86a22e69154859f2be8b47fa63cc66ea492",
                     "download_size": 177077,
                     "download_url": "https://github.com/Steffen-W/Import-LIB-KiCad-Plugin/releases/download/2026.01.07/Import-LIB-KiCad-Plugin.zip",
@@ -3134,6 +3161,15 @@
             ],
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "0007f06d69a82fe094bfc1ad2babbbf60b28b1249fa255cb9f8c468ecb366b79",
+                    "download_size": 80820,
+                    "download_url": "https://github.com/Steffen-W/KiCad-Parasitics/releases/download/2026.03.04/KiCad-Parasitics.zip",
+                    "install_size": 281510,
+                    "kicad_version": "8.00",
+                    "status": "stable",
+                    "version": "2026.03.04"
+                },
                 {
                     "download_sha256": "85ec5eab9681f24125b932d21df26a8569e1eb6e79e8af2e40e8581e19e2c2db",
                     "download_size": 68740,
