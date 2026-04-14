@@ -5341,6 +5341,42 @@
                     "version": "1.0.0"
                 }
             ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v2",
+            "author": {
+                "contact": {
+                    "github": "https://github.com/tobiglaser",
+                    "web": "https://tobiglaser.de"
+                },
+                "name": "Tobias Glaser"
+            },
+            "description": "PNG export right from pcbnew with variable DPI.",
+            "description_full": "This Plugin is a byproduct of research into different parasitic extraction methods. It requires no external dependencies to python. Uses the built in SVG export, cairosvg and the PIL. Select a Rectangle to specify the exported area. If you select the PCB edge, the bounding box will be used instead. Rotation of the Viewport is currently not supported.",
+            "identifier": "com.github.tobiglaser.KiPNG",
+            "license": "GPL-3.0",
+            "name": "PNG Export",
+            "resources": {
+                "homepage": "https://github.com/tobiglaser/KiPNG"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "2b1566f58ffdbd39cb438d0d5131fb0fcc59211ef3aa42d91911287f400e5593",
+                    "download_size": 17568,
+                    "download_url": "https://github.com/tobiglaser/KiPNG/releases/download/1.0.0/KiPNG.zip",
+                    "install_size": 28702,
+                    "kicad_version": "9.0.0",
+                    "platforms": [
+                        "windows",
+                        "linux",
+                        "macos"
+                    ],
+                    "runtime": "ipc",
+                    "status": "testing",
+                    "version": "1.0.0"
+                }
+            ]
         }
     ]
 }
