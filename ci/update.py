@@ -25,8 +25,8 @@ PUSH_BRANCH="main"
 CI_PROJECT_ID = os.environ["CI_PROJECT_ID"]
 CI_PROJECT_URL = os.environ["CI_PROJECT_URL"]
 RESOURCES_URL = f"{CI_PROJECT_URL}/-/jobs/artifacts/{PUSH_BRANCH}/raw/artifacts/resources.zip?job=update"
-PACKAGES_URL = f"{CI_PROJECT_URL}/-/raw/{PUSH_BRANCH}/packages.json"
-PACKAGES_V1_URL = f"{CI_PROJECT_URL}/-/raw/{PUSH_BRANCH}/packages-v1.json"
+PACKAGES_URL = f"https://repository.kicad.org/packages.json"
+PACKAGES_V1_URL = f"https://repository.kicad.org/packages-v1.json"
 GITLAB_API_URL = os.environ["CI_API_V4_URL"]
 COMMITS_API_URL = f"{GITLAB_API_URL}/projects/{CI_PROJECT_ID}/repository/commits"
 PRIVATE_API_TOKEN = os.environ["PRIVATE_API_TOKEN"]
