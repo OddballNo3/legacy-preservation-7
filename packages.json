@@ -138,10 +138,10 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "d91f558a71e09c756078748878917c01ec5f681658d30d335111e025d48c1867",
-                    "download_size": 148845,
-                    "download_url": "https://github.com/openscopeproject/InteractiveHtmlBom/releases/download/v2.11.1/InteractiveHtmlBom_v2.11.1_pcm.zip",
-                    "install_size": 724678,
+                    "download_sha256": "bc82207b0753258da4779c4d650ca715a444d0d8d45a3a5d8d02b11c86295a7f",
+                    "download_size": 148871,
+                    "download_url": "https://github.com/openscopeproject/InteractiveHtmlBom/releases/download/v2.11.2/InteractiveHtmlBom_v2.11.2_pcm.zip",
+                    "install_size": 724730,
                     "kicad_version": "6.0",
                     "kicad_version_max": "10",
                     "platforms": [
@@ -150,7 +150,7 @@
                         "windows"
                     ],
                     "status": "stable",
-                    "version": "2.11.1"
+                    "version": "2.11.2"
                 }
             ]
         },
@@ -1739,7 +1739,7 @@
                 "name": "Andras Fuchs"
             },
             "description": "Freerouting KiCad integration",
-            "description_full": "This is the official KiCad integration for Freerouting, an advanced autorouter.\nIt needs Java JRE 21, download it from https://adoptium.net/temurin/releases .\n",
+            "description_full": "This is the official KiCad integration for Freerouting, an advanced autorouter.\nIt needs Java JRE 25, download it from https://adoptium.net/temurin/releases .\n",
             "identifier": "app.freerouting.kicad-plugin",
             "license": "GPL-3.0",
             "maintainer": {
@@ -1754,6 +1754,15 @@
             },
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "7478de46722ddc8b9b324ea41b4bb9e9bf4083deb33baa54fa62ae8bd35375ef",
+                    "download_size": 53422860,
+                    "download_url": "https://github.com/freerouting/freerouting/raw/master/integrations/KiCad/kicad-freerouting-2.2.4.zip",
+                    "install_size": 57816968,
+                    "kicad_version": "6.0",
+                    "status": "stable",
+                    "version": "2.2.4"
+                },
                 {
                     "download_sha256": "b8d5717656474231575c3d5c53c9a8377503b7515202ec4ac4467fdc96f95d5d",
                     "download_size": 53223841,
@@ -4218,13 +4227,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "84608c3e093fbe3efe0365a3075259e328aa44d57e758bf0baeaf600415257f3",
-                    "download_size": 2046125,
-                    "download_url": "https://raw.githubusercontent.com/Huaqiu-Electronics/kicad-hqpcb-zip/refs/heads/master/KiCAD-HQPCB-2.0.13.zip",
-                    "install_size": 5853200,
+                    "download_sha256": "4af870cafdbadf4be98ec152b367b3823192b97f0ef480a988315c66b6cede55",
+                    "download_size": 2046338,
+                    "download_url": "https://raw.githubusercontent.com/Huaqiu-Electronics/kicad-hqpcb-zip/refs/heads/master/KiCAD-HQPCB-2.0.14.zip",
+                    "install_size": 5854334,
                     "kicad_version": "7.0",
                     "status": "stable",
-                    "version": "2.0.13"
+                    "version": "2.0.14"
                 }
             ]
         },
@@ -4299,13 +4308,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "fd88b4c4635ab0f641f7f5ce96fd8221f32c1d3c2ee78e852774b564a98e8965",
-                    "download_size": 341970,
-                    "download_url": "https://raw.githubusercontent.com/Huaqiu-Electronics/kicad-hqpcb-zip/refs/heads/master/KiCAD-NextPCB-2.0.16.zip",
-                    "install_size": 1948559,
+                    "download_sha256": "d75b5fbb70d5ccd683772631e9db2517f1d8e5a263f1769972793c78c8b71c68",
+                    "download_size": 342185,
+                    "download_url": "https://raw.githubusercontent.com/Huaqiu-Electronics/kicad-hqpcb-zip/refs/heads/master/KiCAD-NextPCB-2.0.17.zip",
+                    "install_size": 1949826,
                     "kicad_version": "7.0",
                     "status": "stable",
-                    "version": "2.0.16"
+                    "version": "2.0.17"
                 }
             ]
         },
@@ -5361,7 +5370,7 @@
                 "name": "Tobias Glaser"
             },
             "description": "PNG export right from pcbnew with variable DPI.",
-            "description_full": "This Plugin is a byproduct of research into different parasitic extraction methods. It requires no external dependencies to python. Uses the built in SVG export, cairosvg and the PIL. Select a Rectangle to specify the exported area. If you select the PCB edge, the bounding box will be used instead. Rotation of the Viewport is currently not supported.",
+            "description_full": "This Plugin is a byproduct of research into different parasitic extraction methods. It requires no external dependencies to python. Uses the built in SVG export, cairosvg and the PIL. Select a Rectangle to specify the exported area. If you select the PCB edge, the bounding box will be used instead. Rotation of the Viewport is currently not supported.\nTested on Linux and Windows.\nIf you are able to provide feedback on macOS, please do so.",
             "identifier": "com.github.tobiglaser.KiPNG",
             "license": "GPL-3.0",
             "name": "PNG Export",
@@ -5371,10 +5380,10 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "2b1566f58ffdbd39cb438d0d5131fb0fcc59211ef3aa42d91911287f400e5593",
-                    "download_size": 17568,
-                    "download_url": "https://github.com/tobiglaser/KiPNG/releases/download/1.0.0/KiPNG.zip",
-                    "install_size": 28702,
+                    "download_sha256": "756b5a06a4abd812c65d4a08564fbf83c2b9ae5e67ea64cca46ac52cc2c1730f",
+                    "download_size": 17647,
+                    "download_url": "https://github.com/tobiglaser/KiPNG/releases/download/1.0.1/KiPNG.zip",
+                    "install_size": 28831,
                     "kicad_version": "9.0.0",
                     "platforms": [
                         "windows",
@@ -5383,7 +5392,233 @@
                     ],
                     "runtime": "ipc",
                     "status": "testing",
+                    "version": "1.0.1"
+                }
+            ]
+        },
+        {
+            "author": {
+                "contact": {
+                    "github": "https://github.com/ozzysv"
+                },
+                "name": "Sergiy Ozymok"
+            },
+            "description": "Place via fence along selected tracks for EMI shielding",
+            "description_full": "ViaFence is a KiCad 9 and KiCad 10 Action Plugin that places via fences along selected tracks and arcs for EMI shielding, RF grounding, and improved return-current control. The plugin can follow complex selected copper geometry, including continuous tracks, arcs, T-junctions, multiple branches, and closed loops",
+            "identifier": "com.github.ozzysv.viafence",
+            "license": "GPL-3.0",
+            "name": "ViaFence",
+            "resources": {
+                "homepage": "https://github.com/ozzysv/ViaFence",
+                "repository": "https://github.com/ozzysv/ViaFence"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "8d7f4931ae09a5ea0c9e630892df9e1329dbb9a0ecc4a3714b2afc942fcb540d",
+                    "download_size": 36140,
+                    "download_url": "https://github.com/ozzysv/ViaFence/releases/download/1.0.1/via_fence_1.0.1.zip",
+                    "install_size": 93085,
+                    "kicad_version": "9.0",
+                    "kicad_version_max": "10.0",
+                    "status": "stable",
+                    "version": "1.0.1"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v2",
+            "author": {
+                "contact": {
+                    "web": "https://github.com/sijah/kicad-silk-ref-center"
+                },
+                "name": "Sijah AK"
+            },
+            "description": "Moves every F/B.Silkscreen reference to its courtyard centroid with rotation, pad nudging and text scaling.",
+            "description_full": "KiCad 9.0 action plugin that moves every footprint's silkscreen reference designator to the centroid of its courtyard bounding box.\n\nFeatures: settings dialog, scope control (all or selected), side filter (front/back/both), rotation control (match footprint, always 0\u00b0, or keep existing), auto text scale-down to fit courtyard, pad collision nudging, back-side support (B.Courtyard / B.Silkscreen), single undo transaction, optional CSV export of skipped footprints.",
+            "identifier": "com.github.sijah.center-silk-ref",
+            "license": "MIT",
+            "name": "Center Silk Reference in Courtyard",
+            "resources": {
+                "homepage": "https://github.com/sijah/kicad-silk-ref-center"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "49b355b99c0f03d5de13288fb07ba3c2441e5970a181ac210daed4cc100b3719",
+                    "download_size": 7600,
+                    "download_url": "https://github.com/sijah/kicad-silk-ref-center/releases/download/v1.0.0/com.github.sijah.center-silk-ref-1.0.0.zip",
+                    "install_size": 22905,
+                    "kicad_version": "9.0",
+                    "runtime": "swig",
+                    "status": "stable",
                     "version": "1.0.0"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v2",
+            "author": {
+                "contact": {
+                    "email": "stenchill.adc@gmail.com",
+                    "web": "https://www.stenchill.com"
+                },
+                "name": "Thomas COTTARD"
+            },
+            "description": "Generate 3D-printable solder paste stencils from your PCB. Exports paste layers, sends them to stenchill.com, and saves ready-to-print STL files.",
+            "description_full": "Stenchill generates 3D-printable solder paste stencils directly from your PCB design.\n\nFeatures:\n- One-click export of paste layers and board outline\n- Configurable stencil thickness, pad shrink, and nozzle compensation\n- Optional registration shoulders for precise PCB alignment\n- Downloads STL files ready for your 3D printer slicer\n\nHow it works:\n1. Click the Stenchill button in the KiCad toolbar\n2. Adjust parameters (thickness, shoulders, nozzle size...)\n3. Click Generate \u2014 the plugin exports Gerbers, sends them to the Stenchill API, and saves STL files next to your PCB\n\nRequires an internet connection. Files are processed on stenchill.com and not stored on the server.\n\nMore info: https://www.stenchill.com",
+            "identifier": "com.stenchill.kicad",
+            "license": "MIT",
+            "maintainer": {
+                "contact": {
+                    "email": "stenchill.adc@gmail.com",
+                    "web": "https://www.stenchill.com"
+                },
+                "name": "Thomas COTTARD"
+            },
+            "name": "Stenchill",
+            "resources": {
+                "homepage": "https://www.stenchill.com",
+                "issues": "https://github.com/Chewby/stenchill-kicad-plugin/issues",
+                "source": "https://github.com/Chewby/stenchill-kicad-plugin"
+            },
+            "tags": [
+                "stencil",
+                "solder-paste",
+                "printing-3d",
+                "fabrication",
+                "stl"
+            ],
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "b32b7a3f4c576d29194982d9ce43a6d05e106ad35c866695040e8db0b6313d39",
+                    "download_size": 16516,
+                    "download_url": "https://github.com/Chewby/stenchill-kicad-plugin/releases/download/v26.3.1/stenchill-kicad-plugin-26.3.1.zip",
+                    "install_size": 36585,
+                    "kicad_version": "8.0",
+                    "status": "stable",
+                    "version": "26.3.1"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v2",
+            "author": {
+                "contact": {
+                    "web": "https://github.com/SteveMayze/KiCad2Fritzing"
+                },
+                "name": "Steve Mayze"
+            },
+            "description": "Export KiCad PCB layouts to Fritzing part assets.",
+            "description_full": "PCB to Fritzing Part is an action plugin for the KiCad PCB editor that extracts board layout information \u2014 footprints, pads, outline \u2014 and generates Fritzing-compatible part files (.fzp) and SVG views ready for use in Fritzing.",
+            "identifier": "com.github.SteveMayze.pcb2fritzing",
+            "license": "MIT",
+            "name": "PCB to Fritzing Part",
+            "resources": {
+                "homepage": "https://github.com/SteveMayze/KiCad2Fritzing"
+            },
+            "tags": [
+                "pcbnew",
+                "documentation"
+            ],
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "3ae0f78b6cf7534faa519f9b63f5ccaed02acb48092938d11f37d8903a0c57d5",
+                    "download_size": 83278,
+                    "download_url": "https://github.com/SteveMayze/KiCad2Fritzing/releases/download/v0.4.1/PCB2FritzingPart-pcm.zip",
+                    "install_size": 193310,
+                    "kicad_version": "10.0",
+                    "platforms": [
+                        "linux",
+                        "macos",
+                        "windows"
+                    ],
+                    "runtime": "ipc",
+                    "status": "testing",
+                    "version": "0.4.1"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "github": "https://github.com/thanhduongvs"
+                },
+                "name": "Thanh Duong"
+            },
+            "description": "Generates a Component Position CSV file",
+            "description_full": "Generates a Component Position CSV file with DNP support and Natural Sorting",
+            "identifier": "vn.thanhduongvs.component-position",
+            "license": "MIT",
+            "name": "Component Position Exporter",
+            "resources": {
+                "homepage": "https://github.com/thanhduongvs/kicad-component-position"
+            },
+            "runtime": {
+                "min_version": "3.10",
+                "type": "python"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "575ba5c43a371b54a1450adb5f5983dfa6c2fd542190a4cae9e3662f669cc010",
+                    "download_size": 13649,
+                    "download_url": "https://raw.githubusercontent.com/thanhduongvs/kicad-component-position/main/pcm/component-position-1.0.0.zip",
+                    "install_size": 35090,
+                    "kicad_version": "10.0",
+                    "platforms": [
+                        "linux",
+                        "windows"
+                    ],
+                    "runtime": "ipc",
+                    "status": "stable",
+                    "version": "1.0.0"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "github": "https://github.com/drandyhaas"
+                },
+                "name": "Andy Haas"
+            },
+            "description": "Fast Rust-accelerated A* autorouter for KiCad PCBs.",
+            "description_full": "KiCad Routing Tools is a fast, grid-based A* autorouter for KiCad PCB files, accelerated with a native Rust core (~10x faster than pure Python).\n\nFeatures:\n- Octilinear routing on multiple copper layers with automatic via insertion\n- Differential pair routing with pose-based A* and orientation-aware setbacks\n- Rip-up and reroute with blocking analysis when routes fail\n- BGA / QFN fanout, GND-via placement for return paths, polarity swap detection\n- Net ordering strategies (MPS, inside-out, original) with crossing-conflict layer swaps\n- Board-edge and BGA exclusion-zone clearance, plus stub / BGA / track proximity penalties\n- Plane routing and disconnected-plane stitching\n- Schematic synchronization when target pads are swapped\n\nIntegrates with the KiCad PCB Editor as an Action Plugin (Tools > External Plugins). Also usable from the command line for scripting and CI.\n\nThe package bundles prebuilt Rust binaries for Linux x86_64, macOS arm64 (Apple Silicon) + x86_64 (Intel), and Windows x86_64; a small startup resolver picks the right binary for the running platform.\n\nFirst launch will offer to install scipy and shapely into KiCad's Python (KiCad bundles numpy + wxPython but not these two).",
+            "identifier": "com.github.drandyhaas.kicadroutingtools",
+            "license": "MIT",
+            "name": "KiCad Routing Tools",
+            "resources": {
+                "bugtracker": "https://github.com/drandyhaas/KiCadRoutingTools/issues",
+                "homepage": "https://github.com/drandyhaas/KiCadRoutingTools",
+                "repository": "https://github.com/drandyhaas/KiCadRoutingTools"
+            },
+            "tags": [
+                "routing",
+                "autorouter",
+                "differential-pair",
+                "fanout"
+            ],
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "05afb037e070af4aaa203ee9419ec7d81c32174219eb4359b45fdcb092bb394d",
+                    "download_size": 4012905,
+                    "download_url": "https://github.com/drandyhaas/KiCadRoutingTools/releases/download/v0.15.6/KiCadRoutingTools-0.15.6.zip",
+                    "install_size": 7933393,
+                    "kicad_version": "9.0",
+                    "platforms": [
+                        "linux",
+                        "macos",
+                        "windows"
+                    ],
+                    "runtime": "swig",
+                    "status": "testing",
+                    "version": "0.15.6"
                 }
             ]
         }
