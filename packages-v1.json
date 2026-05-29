@@ -5621,6 +5621,36 @@
                     "version": "0.15.6"
                 }
             ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "web": "https://kicadlab.org"
+                },
+                "name": "kicadlab"
+            },
+            "description": "Fill empty spaces with copper pattern on active layer",
+            "description_full": "This plugin automatically fills empty areas of a printed circuit board with non-conductive copper elements to reduce etchant consumption in serial production and maintain uniform board thickness on inner layers.\nThe plugin sets technological constraints according to the board class, but electrical insulation requirements and conductor parameters must be configured separately through Net Classes in accordance with design rules.\n\nNote: All versions tested on Windows 10/11, Debian 13, and Kubuntu 24.\nVisit project homepage to learn more.",
+            "identifier": "com.github.kicadlab.CopperFiller",
+            "license": "MIT",
+            "name": "Copper Filler",
+            "resources": {
+                "Bug Tracker": "https://github.com/kicadlab/CopperFiller/issues",
+                "Homepage": "https://github.com/kicadlab/CopperFiller"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "29e260f61b79fadeff88a2f6db234527325eacf9c57bca4e0725aef960000480",
+                    "download_size": 141943,
+                    "download_url": "https://github.com/kicadlab/CopperFiller/releases/download/v1.2.0RC/CopperFiller-1.2.0RC.zip",
+                    "install_size": 138707,
+                    "kicad_version": "9.0",
+                    "status": "stable",
+                    "version": "1.2.0"
+                }
+            ]
         }
     ]
 }
