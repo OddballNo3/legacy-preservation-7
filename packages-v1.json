@@ -5525,10 +5525,10 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "3ae0f78b6cf7534faa519f9b63f5ccaed02acb48092938d11f37d8903a0c57d5",
-                    "download_size": 83278,
-                    "download_url": "https://github.com/SteveMayze/KiCad2Fritzing/releases/download/v0.4.1/PCB2FritzingPart-pcm.zip",
-                    "install_size": 193310,
+                    "download_sha256": "b798dd37059f2dcf8503270b8a3073a58202b6dcf7836245c87c29d5472c21d7",
+                    "download_size": 67916,
+                    "download_url": "https://github.com/SteveMayze/KiCad2Fritzing/releases/download/v0.4.2/PCB2FritzingPart-pcm.zip",
+                    "install_size": 180814,
                     "kicad_version": "10.0",
                     "platforms": [
                         "linux",
@@ -5537,7 +5537,7 @@
                     ],
                     "runtime": "ipc",
                     "status": "testing",
-                    "version": "0.4.1"
+                    "version": "0.4.2"
                 }
             ]
         },
