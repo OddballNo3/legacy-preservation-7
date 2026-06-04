@@ -5606,6 +5606,21 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "f10399194f8b9826ae01a2e149a90c7823165d268ba0e0abc014654e024dcd75",
+                    "download_size": 3990202,
+                    "download_url": "https://github.com/drandyhaas/KiCadRoutingTools/releases/download/v0.15.7/KiCadRoutingTools-0.15.7.zip",
+                    "install_size": 7865765,
+                    "kicad_version": "9.0",
+                    "platforms": [
+                        "linux",
+                        "macos",
+                        "windows"
+                    ],
+                    "runtime": "swig",
+                    "status": "testing",
+                    "version": "0.15.7"
+                },
+                {
                     "download_sha256": "05afb037e070af4aaa203ee9419ec7d81c32174219eb4359b45fdcb092bb394d",
                     "download_size": 4012905,
                     "download_url": "https://github.com/drandyhaas/KiCadRoutingTools/releases/download/v0.15.6/KiCadRoutingTools-0.15.6.zip",
