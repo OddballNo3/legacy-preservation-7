@@ -5666,6 +5666,36 @@
                     "version": "1.2.0"
                 }
             ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "web": "https://alsoknownasfoo.com"
+                },
+                "name": "Foo Hoang"
+            },
+            "category": "render",
+            "description": "KiCad plugin for generating animated PCB renders",
+            "description_full": "SpinRender is a KiCad plugin that makes it easy to generate beautiful animated PCB renders directly from your KiCad projects. Create professional showcase videos, GIFs, and image sequences with just a few clicks.",
+            "identifier": "com.alsoknownasfoo.spinrender",
+            "license": "GPL-3.0",
+            "name": "SpinRender",
+            "resources": {
+                "homepage": "https://github.com/alsoknownasfoo/SpinRender"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "eca852c30ccae19b1daaf04f06f34fef845291dee10711687f70361f16ecf621",
+                    "download_size": 1021289,
+                    "download_url": "https://github.com/alsoknownasfoo/SpinRender/releases/download/v0.6.0-beta/sr-pcm-060b.zip",
+                    "install_size": 2509311,
+                    "kicad_version": "9.0",
+                    "status": "stable",
+                    "version": "0.6.0"
+                }
+            ]
         }
     ]
 }
