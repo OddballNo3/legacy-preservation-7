@@ -5702,22 +5702,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "2e68c33841d49701d27583559574c29aeb784f98f770c734397c6ffe4e70e833",
-                    "download_size": 994052,
-                    "download_url": "https://github.com/alsoknownasfoo/SpinRender/releases/download/v0.6.1-beta/sr-pcm-061b.zip",
-                    "install_size": 2459317,
+                    "download_sha256": "dfcac26da99f35161b1035a4c945175ece14ea4d2ef224b3789cc07fe22ee507",
+                    "download_size": 1030132,
+                    "download_url": "https://github.com/alsoknownasfoo/SpinRender/releases/download/v0.7.0-beta/sr-pcm-070b.zip",
+                    "install_size": 2570853,
                     "kicad_version": "9.0",
                     "status": "stable",
-                    "version": "0.6.1"
-                },
-                {
-                    "download_sha256": "eca852c30ccae19b1daaf04f06f34fef845291dee10711687f70361f16ecf621",
-                    "download_size": 1021289,
-                    "download_url": "https://github.com/alsoknownasfoo/SpinRender/releases/download/v0.6.0-beta/sr-pcm-060b.zip",
-                    "install_size": 2509311,
-                    "kicad_version": "9.0",
-                    "status": "stable",
-                    "version": "0.6.0"
+                    "version": "0.7.0"
                 }
             ]
         }
