@@ -3085,7 +3085,7 @@
                 },
                 "name": "SparkFun"
             },
-            "description": "SparkFun's simple PCB panelizer for KiCad 7 / 8 / 9",
+            "description": "SparkFun's simple PCB panelizer for KiCad",
             "description_full": "Converts a single PCB into a panel of multiple PCBs with v-scores in between",
             "identifier": "com.github.sparkfun.SparkFunKiCadPanelizer",
             "license": "MIT",
@@ -3104,13 +3104,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "cd4aa8641fc75ab1d73a68f4ba442f3314478cd0b47ac6597120a3f7eb452a03",
-                    "download_size": 26709,
-                    "download_url": "https://github.com/sparkfun/SparkFun_KiCad_Panelizer/releases/download/v1.4.1/SparkFunKiCadPanelizer-1.4.1-pcm.zip",
-                    "install_size": 107409,
+                    "download_sha256": "135d8a437b9056266fc8fe246ee86d7b96e9774bd60dd1e82690b4169a2433dc",
+                    "download_size": 26745,
+                    "download_url": "https://github.com/sparkfun/SparkFun_KiCad_Panelizer/releases/download/v1.4.2/SparkFunKiCadPanelizer-1.4.2-pcm.zip",
+                    "install_size": 107556,
                     "kicad_version": "7.0",
                     "status": "stable",
-                    "version": "1.4.1"
+                    "version": "1.4.2"
                 }
             ]
         },
@@ -3476,7 +3476,7 @@
                 },
                 "name": "SparkFun"
             },
-            "description": "SparkFun's simple PCB CAMmer (Gerber generator) for KiCad 7 / 8 / 9",
+            "description": "SparkFun's simple PCB CAMmer (Gerber generator) for KiCad",
             "description_full": "Generates the Gerber and drill files for a KiCad PCB and zips them",
             "identifier": "com.github.sparkfun.SparkFunKiCadCAMmer",
             "license": "MIT",
@@ -3495,13 +3495,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "7ba7599f5bc4076b87adcbb206085a2e969870d53e2153a0f9f1d1d1472f1c31",
-                    "download_size": 15670,
-                    "download_url": "https://github.com/sparkfun/SparkFun_KiCad_CAMmer/releases/download/v1.2.1/SparkFunKiCadCAMmer-1.2.1-pcm.zip",
-                    "install_size": 42259,
+                    "download_sha256": "445fa0b9bbdc8043c3a3f218f68ab1757f0f5ef852d16df951f9a32b9cca2fbe",
+                    "download_size": 15705,
+                    "download_url": "https://github.com/sparkfun/SparkFun_KiCad_CAMmer/releases/download/v1.2.2/SparkFunKiCadCAMmer-1.2.2-pcm.zip",
+                    "install_size": 42404,
                     "kicad_version": "7.0",
                     "status": "stable",
-                    "version": "1.2.1"
+                    "version": "1.2.2"
                 }
             ]
         },
