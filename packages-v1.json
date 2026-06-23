@@ -5726,6 +5726,51 @@
                     "version": "0.7.0"
                 }
             ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "github": "https://github.com/g200kg",
+                    "twitter": "@g200kg",
+                    "web": "https://www.g200kg.com"
+                },
+                "name": "g200kg"
+            },
+            "description": "Generate Gerbers/ZIP/BOM/POS for PCB Manufacturers",
+            "description_full": "Generate Gerbers/ZIP/BOM/POS for PCB Manufacturers.",
+            "identifier": "com.github.g200kg.kicad-gerberzipper2",
+            "license": "MIT",
+            "maintainer": {
+                "contact": {
+                    "github": "https://github.com/g200kg",
+                    "twitter": "@g200kg",
+                    "web": "https://www.g200kg.com"
+                },
+                "name": "g200kg"
+            },
+            "name": "Gerber Zipper 2",
+            "resources": {
+                "homepage": "https://github.com/g200kg/kicad-gerberzipper2"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "b35d67ed41717618a81ad1b32750aa0dcaf01fa5a618dd06121f6b799d41b419",
+                    "download_size": 38289,
+                    "download_url": "https://raw.githubusercontent.com/g200kg/kicad-gerberzipper2/2e8c7ceead53d11d138f81b4dcfe14765778860a/pcmpackage-gerberzipper2-v2.0.6.zip",
+                    "install_size": 110573,
+                    "kicad_version": "9.0",
+                    "platforms": [
+                        "linux",
+                        "macos",
+                        "windows"
+                    ],
+                    "runtime": "ipc",
+                    "status": "stable",
+                    "version": "2.0.6"
+                }
+            ]
         }
     ]
 }
