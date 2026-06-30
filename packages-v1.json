@@ -5771,6 +5771,51 @@
                     "version": "2.0.6"
                 }
             ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v2",
+            "author": {
+                "contact": {
+                    "website": "https://github.com/spice-projects/kicad-xyce-plugin"
+                },
+                "name": "SPICE Projects"
+            },
+            "description": "Xyce Simulation Plugin for KiCad",
+            "description_full": "Xyce Simulation Plugin for KiCad integrates the Sandia National Laboratories Xyce circuit simulator directly into the KiCad schematic editor. This plugin allows you to configure simulation parameters and run simulations seamlessly from your schematic.\n\nFeatures:\n- Native KiCad plugin action to launch the simulator interface\n- Simulation command dialog supporting Transient, AC, DC, Harmonic Balance, Noise, Operating Point, and Linear analyses\n- Interactive simulator process runner with streamed stdout and stderr logging\n- Persistent plugin configuration for the Xyce executable path\n- Custom Qt/PySide6 desktop UI integrated with KiCad\n\nRequirements:\n- Python 3.10 or newer\n- KiCad environment with plugin runtime support\n- Xyce circuit simulator executable installed on the system",
+            "identifier": "com.github.spice-projects.kicad-xyce-plugin",
+            "license": "Apache-2.0",
+            "name": "Xyce Simulation Plugin for KiCad",
+            "resources": {
+                "homepage": "https://github.com/spice-projects/kicad-xyce-plugin",
+                "issues": "https://github.com/spice-projects/kicad-xyce-plugin/issues",
+                "repository": "https://github.com/spice-projects/kicad-xyce-plugin"
+            },
+            "runtime": "ipc",
+            "tags": [
+                "simulation",
+                "spice",
+                "xyce",
+                "schematic",
+                "circuit",
+                "analysis",
+                "transient",
+                "ac",
+                "op",
+                "noise",
+                "fft"
+            ],
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "81d14a3b607683f0676c4ce2199aede5b3959e14b25b6165583ad6ac15d67a47",
+                    "download_size": 520876,
+                    "download_url": "https://github.com/spice-projects/kicad-xyce-plugin/releases/download/v1.0.1/kicad-xyce-plugin-1.0.1.zip",
+                    "install_size": 546749,
+                    "kicad_version": "10.0",
+                    "status": "stable",
+                    "version": "1.0.1"
+                }
+            ]
         }
     ]
 }
