@@ -5633,6 +5633,21 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "8dd2fbaf57c6475b02ed0f5f573e13b57b0c5d9732f5b86c2410c41b07de8f1f",
+                    "download_size": 4586367,
+                    "download_url": "https://github.com/drandyhaas/KiCadRoutingTools/releases/download/v0.17.3/KiCadRoutingTools-0.17.3.zip",
+                    "install_size": 9711752,
+                    "kicad_version": "9.0",
+                    "platforms": [
+                        "linux",
+                        "macos",
+                        "windows"
+                    ],
+                    "runtime": "swig",
+                    "status": "testing",
+                    "version": "0.17.3"
+                },
+                {
                     "download_sha256": "f38dbcf13e7483091e649a992c030eacfec32a110f3244dc3f24da6f2ad84de7",
                     "download_size": 4346788,
                     "download_url": "https://github.com/drandyhaas/KiCadRoutingTools/releases/download/v0.15.15/KiCadRoutingTools-0.15.15.zip",
@@ -5718,7 +5733,7 @@
                 "name": "Foo Hoang"
             },
             "description": "KiCad plugin for generating animated PCB renders",
-            "description_full": "SpinRender is a KiCad plugin that makes it easy to generate beautiful animated PCB renders directly from your KiCad projects. Create professional showcase videos, GIFs, and image sequences with just a few clicks.",
+            "description_full": "SpinRender is a KiCad plugin that makes it easy to generate beautiful animated PCB renders directly from your KiCad projects. Create professional showcase videos, GIFs, and image sequences with just a few clicks. Full Windows support is now available. Linux support is untested \u2014 try it and report any issues on GitHub.",
             "identifier": "com.alsoknownasfoo.spinrender",
             "license": "GPL-3.0",
             "maintainer": {
@@ -5739,10 +5754,24 @@
                 "video",
                 "gif",
                 "preview",
-                "pcb"
+                "pcb",
+                "presentation",
+                "showcase",
+                "export",
+                "portfolio",
+                "demo"
             ],
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "ac28b0cedf29bd753d32e623e766a4eadbea9ff8115de8f4c0f820de6d8999b6",
+                    "download_size": 1168940,
+                    "download_url": "https://github.com/alsoknownasfoo/SpinRender/releases/download/v0.8.0/sr-pcm-080.zip",
+                    "install_size": 2927617,
+                    "kicad_version": "9.0",
+                    "status": "stable",
+                    "version": "0.8.0"
+                },
                 {
                     "download_sha256": "dfcac26da99f35161b1035a4c945175ece14ea4d2ef224b3789cc07fe22ee507",
                     "download_size": 1030132,
