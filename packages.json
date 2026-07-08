@@ -2759,6 +2759,15 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "41648536fd39621001b4ec42e33409492e7d7c9a4308e9db32ba9e1e68635a72",
+                    "download_size": 20507,
+                    "download_url": "https://github.com/asukiaaa/gerber_to_order/releases/download/1.0.10/kicad-addon.zip",
+                    "install_size": 36176,
+                    "kicad_version": "7.0",
+                    "status": "stable",
+                    "version": "1.0.10"
+                },
+                {
                     "download_sha256": "381ea5cc68a1424c50917dbdfed21bee4dcb2258673800ca064cfd39e79f49db",
                     "download_size": 20176,
                     "download_url": "https://github.com/asukiaaa/gerber_to_order/releases/download/1.0.9/kicad-addon.zip",
@@ -5862,6 +5871,15 @@
             ],
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "dcd5c26cee6bafc4786b529a8d4ef3a19c473dbd346b1f7ef76ed3fa75f0aa6d",
+                    "download_size": 549098,
+                    "download_url": "https://github.com/spice-projects/kicad-xyce-plugin/releases/download/v1.0.2/kicad-xyce-plugin-1.0.2.zip",
+                    "install_size": 575994,
+                    "kicad_version": "10.0",
+                    "status": "stable",
+                    "version": "1.0.2"
+                },
                 {
                     "download_sha256": "81d14a3b607683f0676c4ce2199aede5b3959e14b25b6165583ad6ac15d67a47",
                     "download_size": 520876,
