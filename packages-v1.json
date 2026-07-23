@@ -5493,7 +5493,7 @@
                 "name": "Thomas COTTARD"
             },
             "description": "Generate 3D-printable solder paste stencils from your PCB. Exports paste layers, sends them to stenchill.com, and saves ready-to-print STL files.",
-            "description_full": "Stenchill generates 3D-printable solder paste stencils directly from your PCB design.\n\nFeatures:\n- One-click export of paste layers and board outline\n- Configurable stencil thickness, pad shrink, and nozzle compensation\n- Optional registration shoulders for precise PCB alignment\n- Downloads STL files ready for your 3D printer slicer\n\nHow it works:\n1. Click the Stenchill button in the KiCad toolbar\n2. Adjust parameters (thickness, shoulders, nozzle size...)\n3. Click Generate \u2014 the plugin exports Gerbers, sends them to the Stenchill API, and saves STL files next to your PCB\n\nRequires an internet connection. Files are processed on stenchill.com and not stored on the server.\n\nMore info: https://www.stenchill.com",
+            "description_full": "Stenchill generates 3D-printable solder paste stencils directly from your PCB design.\n\nFeatures:\n- One-click export of paste layers and board outline\n- Configurable stencil thickness, pad shrink, and nozzle compensation\n- Optional registration shoulders for precise PCB alignment\n- Downloads STL files ready for your 3D printer slicer\n\nHow it works:\n1. Click the Stenchill button in the KiCad toolbar\n2. Adjust parameters (thickness, shoulders, nozzle size...)\n3. Click Generate, the plugin exports Gerbers, sends them to the Stenchill API, and saves STL files next to your PCB\n\nRequires an internet connection. Files are processed on stenchill.com and not stored on the server.\n\nMore info: https://www.stenchill.com",
             "identifier": "com.stenchill.kicad",
             "license": "MIT",
             "maintainer": {
@@ -5518,6 +5518,15 @@
             ],
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "5bb0b73519e62287f022fd6bf8668938ea4dad5ffaa3c8a8fce1c77a5e892092",
+                    "download_size": 44517,
+                    "download_url": "https://github.com/Chewby/stenchill-kicad-plugin/releases/download/v26.7.2/stenchill-kicad-plugin-26.7.2.zip",
+                    "install_size": 87305,
+                    "kicad_version": "8.0",
+                    "status": "stable",
+                    "version": "26.7.2"
+                },
                 {
                     "download_sha256": "78395c03d91d286fb150000cd8912bd2c1b5cf1753d8f4b89ac9f35570e76d45",
                     "download_size": 39241,
@@ -5969,12 +5978,21 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "b43e899a0774728ce84644ea00c0d0825e9270562f13e3791fd30c410f5de931",
+                    "download_size": 167012,
+                    "download_url": "https://github.com/kerstensrobin/kicad-breadboard/releases/download/v1.1.1/kicad-breadboard-1.1.1.zip",
+                    "install_size": 954555,
+                    "kicad_version": "9.0",
+                    "status": "stable",
+                    "version": "1.1.1"
+                },
+                {
                     "download_sha256": "1e45dabbf5c19b441450854fe8877a2a7c579159bf9e3407980b3bafd7c0138e",
                     "download_size": 166692,
                     "download_url": "https://github.com/kerstensrobin/kicad-breadboard/releases/download/v1.1.0/kicad-breadboard-1.1.0.zip",
                     "install_size": 952770,
                     "kicad_version": "9.0",
-                    "status": "stable",
+                    "status": "deprecated",
                     "version": "1.1.0"
                 }
             ]
@@ -6050,6 +6068,35 @@
                     "install_size": 55177,
                     "kicad_version": "10.0",
                     "runtime": "ipc",
+                    "status": "stable",
+                    "version": "1.0.0"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "email": "diybrasil@gmail.com"
+                },
+                "name": "Andr\u00e9 Sarmento"
+            },
+            "description": "Generate GRBL 1.1 G-code for board cutting and drilling directly from the PCB editor.",
+            "description_full": "Two-button action plugin: one generates G-code to mill the board outline (Edge Cuts layer), the other generates G-code to drill through-hole pads. No Gerber or Excellon export needed. Features: multiple Z passes, retention tabs, internal cutouts, nearest-neighbour drill path optimisation. Uses KiCad's built-in polygon engine \u2014 no external dependencies.",
+            "identifier": "com.github.andresarmento.kicad2gcode",
+            "license": "MIT",
+            "name": "Kicad2Gcode",
+            "resources": {
+                "homepage": "https://github.com/andresarmento/kicad2gcode"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "6249078f848e934ce0bb717cd7d3b65d00e6a0afb63988f30ec5f0e3288025c4",
+                    "download_size": 23913,
+                    "download_url": "https://github.com/andresarmento/kicad2gcode/releases/download/v1.0.0/kicad2gcode.zip",
+                    "install_size": 39808,
+                    "kicad_version": "6.0",
                     "status": "stable",
                     "version": "1.0.0"
                 }
