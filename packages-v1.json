@@ -1674,6 +1674,20 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "92ba394e4488051985bbbbfeab86dba8a292f9d89d9f0baee522e2038e824abb",
+                    "download_size": 197877,
+                    "download_url": "https://kicad-plugin-build-download-link.s3.amazonaws.com/sierra.kicad.order.v4.6.zip",
+                    "install_size": 2064506,
+                    "kicad_version": "6.0.0",
+                    "platforms": [
+                        "macos",
+                        "windows",
+                        "linux"
+                    ],
+                    "status": "stable",
+                    "version": "4.6"
+                },
+                {
                     "download_sha256": "f5464e84eec0b9a242b669d6a2963053adfa068d928b90b6ae088732a0b94596",
                     "download_size": 214721,
                     "download_url": "https://kicad-plugin-build-download-link.s3.amazonaws.com/sierra.kicad.order.v4.5.zip",
@@ -5978,12 +5992,21 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "970bc21ac2f0a428e6688beb8251bbfdf4b52c6c052f080acde305a13a0f79b5",
+                    "download_size": 181847,
+                    "download_url": "https://github.com/kerstensrobin/kicad-breadboard/releases/download/v1.1.2/kicad-breadboard-1.1.2.zip",
+                    "install_size": 1004236,
+                    "kicad_version": "9.0",
+                    "status": "stable",
+                    "version": "1.1.2"
+                },
+                {
                     "download_sha256": "b43e899a0774728ce84644ea00c0d0825e9270562f13e3791fd30c410f5de931",
                     "download_size": 167012,
                     "download_url": "https://github.com/kerstensrobin/kicad-breadboard/releases/download/v1.1.1/kicad-breadboard-1.1.1.zip",
                     "install_size": 954555,
                     "kicad_version": "9.0",
-                    "status": "stable",
+                    "status": "deprecated",
                     "version": "1.1.1"
                 },
                 {
