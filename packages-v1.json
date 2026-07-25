@@ -5533,6 +5533,15 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "93e1da8c543f925ff86528b3b87cd8a1379ec56d06ac7de776aac31da891d2db",
+                    "download_size": 48702,
+                    "download_url": "https://github.com/Chewby/stenchill-kicad-plugin/releases/download/v26.7.3/stenchill-kicad-plugin-26.7.3.zip",
+                    "install_size": 97372,
+                    "kicad_version": "8.0",
+                    "status": "stable",
+                    "version": "26.7.3"
+                },
+                {
                     "download_sha256": "5bb0b73519e62287f022fd6bf8668938ea4dad5ffaa3c8a8fce1c77a5e892092",
                     "download_size": 44517,
                     "download_url": "https://github.com/Chewby/stenchill-kicad-plugin/releases/download/v26.7.2/stenchill-kicad-plugin-26.7.2.zip",
