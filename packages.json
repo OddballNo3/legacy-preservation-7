@@ -4481,6 +4481,16 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "30cbc2d22803cd466fa2d2a75cb082dfe07b0b0a9a07fd23845807bc99765748",
+                    "download_size": 34092,
+                    "download_url": "https://github.com/adamws/kicad-via-patterns/releases/download/v0.5/kicad_via_patterns-0.5.zip",
+                    "install_size": 32512,
+                    "kicad_version": "9.0",
+                    "runtime": "ipc",
+                    "status": "stable",
+                    "version": "0.5"
+                },
+                {
                     "download_sha256": "d076bda876e75134dea5a23e4cd770d831d1d4bea78cdbd0d83337bb3a02b69e",
                     "download_size": 30807,
                     "download_url": "https://github.com/adamws/kicad-via-patterns/releases/download/v0.4/kicad_via_patterns-0.4.zip",
