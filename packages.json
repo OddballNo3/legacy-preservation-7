@@ -5830,6 +5830,15 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "ae34fe0eda4f24b3f0cbf9ba6e16a3a58f0f3618b21a91f2e0de62a110705ef9",
+                    "download_size": 1174924,
+                    "download_url": "https://github.com/alsoknownasfoo/SpinRender/releases/download/v0.8.1/sr-pcm-081.zip",
+                    "install_size": 2945245,
+                    "kicad_version": "9.0",
+                    "status": "stable",
+                    "version": "0.8.1"
+                },
+                {
                     "download_sha256": "ac28b0cedf29bd753d32e623e766a4eadbea9ff8115de8f4c0f820de6d8999b6",
                     "download_size": 1168940,
                     "download_url": "https://github.com/alsoknownasfoo/SpinRender/releases/download/v0.8.0/sr-pcm-080.zip",
