@@ -6167,6 +6167,53 @@
                     "version": "1.0.0"
                 }
             ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v2",
+            "author": {
+                "contact": {
+                    "github": "https://github.com/bbenchoff/OrthoRoute"
+                },
+                "name": "OrthoRoute contributors"
+            },
+            "description": "GPU-accelerated PCB autorouter using PathFinder negotiated congestion on a Manhattan lattice.",
+            "description_full": "OrthoRoute is an open-source PCB autorouter for KiCad. It connects through KiCad's IPC API, provides an interactive board viewer, enforces keepout rule areas, and can use CUDA or Apple MLX acceleration when available.",
+            "identifier": "com.github.bbenchoff.orthoroute",
+            "license": "MIT",
+            "maintainer": {
+                "contact": {
+                    "github": "https://github.com/bbenchoff"
+                },
+                "name": "Brian Benchoff"
+            },
+            "name": "OrthoRoute",
+            "resources": {
+                "homepage": "https://github.com/bbenchoff/OrthoRoute",
+                "repository": "https://github.com/bbenchoff/OrthoRoute"
+            },
+            "tags": [
+                "autorouter",
+                "pcb",
+                "routing"
+            ],
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "0f6a5943bda8c5327b09a05c8c2a879ead26a20099319405bee268083a85cee5",
+                    "download_size": 461182,
+                    "download_url": "https://github.com/bbenchoff/OrthoRoute/releases/download/v1.0.0/OrthoRoute-1.0.0-KiCad-PCM.zip",
+                    "install_size": 1836682,
+                    "kicad_version": "10.0",
+                    "platforms": [
+                        "windows",
+                        "macos",
+                        "linux"
+                    ],
+                    "runtime": "ipc",
+                    "status": "stable",
+                    "version": "1.0.0"
+                }
+            ]
         }
     ]
 }
