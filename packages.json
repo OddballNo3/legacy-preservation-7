@@ -5814,7 +5814,7 @@
                 "name": "Foo Hoang"
             },
             "description": "KiCad plugin for generating animated PCB renders",
-            "description_full": "SpinRender is a KiCad plugin that makes it easy to generate beautiful animated PCB renders directly from your KiCad projects. Create professional showcase videos, GIFs, and image sequences with just a few clicks. Full Windows support is now available. Linux support is untested \u2014 try it and report any issues on GitHub.",
+            "description_full": "SpinRender is a KiCad plugin that makes it easy to generate beautiful animated PCB renders directly from your KiCad projects. Create professional showcase videos, GIFs, and image sequences with just a few clicks.",
             "identifier": "com.alsoknownasfoo.spinrender",
             "license": "GPL-3.0",
             "maintainer": {
@@ -5844,6 +5844,15 @@
             ],
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "bd890af6f3c6c662706f062c4101639297e3214f79f6f36b054bfb3b81d31e19",
+                    "download_size": 1180417,
+                    "download_url": "https://github.com/alsoknownasfoo/SpinRender/releases/download/v0.9.0/sr-pcm-090.zip",
+                    "install_size": 2960429,
+                    "kicad_version": "9.0",
+                    "status": "stable",
+                    "version": "0.9.0"
+                },
                 {
                     "download_sha256": "ae34fe0eda4f24b3f0cbf9ba6e16a3a58f0f3618b21a91f2e0de62a110705ef9",
                     "download_size": 1174924,
@@ -6090,6 +6099,16 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "4fcb6443eb8a392674d820698a40b9392ddf9762b2a2a8c4184ac9ceeab6b55c",
+                    "download_size": 23710,
+                    "download_url": "https://github.com/jOaSbA/via-stitching/releases/download/v1.0.1/via-stitching-1.0.1.zip",
+                    "install_size": 39158,
+                    "kicad_version": "10.0",
+                    "runtime": "ipc",
+                    "status": "stable",
+                    "version": "1.0.1"
+                },
+                {
                     "download_sha256": "b1d1ee51d93961c60c1999a8a3650bf74821d028ad28bfc02247997afe1cf2c9",
                     "download_size": 21870,
                     "download_url": "https://github.com/jOaSbA/via-stitching/releases/download/v1.0.0/via-stitching-1.0.0.zip",
@@ -6127,6 +6146,16 @@
             ],
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "343e29f612e3a882eb2c22f4b37f0340d9dcf4de1aac7f657a8172e031c8f4ea",
+                    "download_size": 21435,
+                    "download_url": "https://github.com/jOaSbA/localize-dependencies/releases/download/v1.0.1/localize-dependencies-1.0.1.zip",
+                    "install_size": 59309,
+                    "kicad_version": "10.0",
+                    "runtime": "ipc",
+                    "status": "stable",
+                    "version": "1.0.1"
+                },
                 {
                     "download_sha256": "44db2e365f31b2d0f1af671f995dace3143fdcd1e7dcb44b0b9948191bb5f115",
                     "download_size": 19887,
@@ -6212,6 +6241,59 @@
                     "runtime": "ipc",
                     "status": "stable",
                     "version": "1.0.0"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "web": "https://gitlab.com/Open-Hardware-Designs"
+                },
+                "name": "Open Hardware Designs"
+            },
+            "description": "Breakaway frame with Eurocircuits eC-registration holes and matching eC-stencil outline for the eC-stencil-mate / eC-stencil-fix",
+            "description_full": "Makes a finished board eC-registration-compatible: wraps it in a breakaway frame that follows the real outline (arcs and chamfers included), adds the 2x O3 mm registration holes per the official Eurocircuits spec, and draws the matching eC-stencil outline with its 2x O5 mm location holes 30 mm outboard on a user layer.\n\nTabs are placed intelligently along the actual outline (outermost edges always held, interior edges only where needed, straight-line and along-path spacing rules) or fully manually via marker circles. Mouse bites, fiducials, dashed silkscreen edge marking and per-field tooltips included.\n\nThe panel is generated as a separate file from the saved board (the open board is never modified), together with the stencil-maker Gerber set (paste apertures + stencil outline + vendor README) ready to zip and upload to any stencil service. Supports both the eC-stencil-mate (table size checks) and eC-stencil-fix (predrilled pin grid snapping).",
+            "identifier": "com.gitlab.open-hardware-designs.kicad-ec-registration",
+            "license": "MIT",
+            "maintainer": {
+                "contact": {
+                    "web": "https://gitlab.com/Open-Hardware-Designs"
+                },
+                "name": "Open Hardware Designs"
+            },
+            "name": "eC-registration panel & stencil",
+            "resources": {
+                "homepage": "https://gitlab.com/Open-Hardware-Designs/kicad-ec-registration"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "274bd71c2332bbe57f1ebfbbfde198e9a93ac233b0bb59c77538449d3a686f97",
+                    "download_size": 30195,
+                    "download_url": "https://gitlab.com/api/v4/projects/84851263/packages/generic/kicad-ec-registration/1.3.1/kicad-ec-registration-1.3.1.zip",
+                    "install_size": 86323,
+                    "kicad_version": "8.0",
+                    "status": "stable",
+                    "version": "1.3.1"
+                },
+                {
+                    "download_sha256": "7b0a51ed8f090b77060bf3653c8c5b0b8adaf8068a5b074d353430fbbe9c6b90",
+                    "download_size": 31899,
+                    "download_url": "https://gitlab.com/api/v4/projects/84851263/packages/generic/kicad-ec-registration/1.2.1/kicad-ec-registration-1.2.1.zip",
+                    "install_size": 89685,
+                    "kicad_version": "8.0",
+                    "status": "stable",
+                    "version": "1.2.1"
+                },
+                {
+                    "download_sha256": "cfea51e8cf20da8059aff83d2250f62de9337acb6b490f3756da85874519a576",
+                    "download_size": 27279,
+                    "download_url": "https://gitlab.com/api/v4/projects/84851263/packages/generic/kicad-ec-registration/1.0.1/kicad-ec-registration-1.0.1.zip",
+                    "install_size": 75649,
+                    "kicad_version": "8.0",
+                    "status": "stable",
+                    "version": "1.0.1"
                 }
             ]
         }
