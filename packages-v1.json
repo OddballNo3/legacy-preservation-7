@@ -1769,6 +1769,15 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "ab3205470ec8c9cee2dfa7018567effe4cf569ad62af5e8dd99d5fd23ec8819e",
+                    "download_size": 58426168,
+                    "download_url": "https://github.com/freerouting/freerouting/raw/master/integrations/KiCad/kicad-freerouting-2.3.0.zip",
+                    "install_size": 63247288,
+                    "kicad_version": "6.0",
+                    "status": "stable",
+                    "version": "2.3.0"
+                },
+                {
                     "download_sha256": "7478de46722ddc8b9b324ea41b4bb9e9bf4083deb33baa54fa62ae8bd35375ef",
                     "download_size": 53422860,
                     "download_url": "https://github.com/freerouting/freerouting/raw/master/integrations/KiCad/kicad-freerouting-2.2.4.zip",
@@ -6099,6 +6108,16 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "ed0fde709f8d20e7f307de0cab713ce30b9c7c3f0e9549a0c85dd7abeb24b0c7",
+                    "download_size": 24088,
+                    "download_url": "https://github.com/jOaSbA/via-stitching/releases/download/v1.0.2/via-stitching-1.0.2.zip",
+                    "install_size": 39803,
+                    "kicad_version": "10.0",
+                    "runtime": "ipc",
+                    "status": "stable",
+                    "version": "1.0.2"
+                },
+                {
                     "download_sha256": "4fcb6443eb8a392674d820698a40b9392ddf9762b2a2a8c4184ac9ceeab6b55c",
                     "download_size": 23710,
                     "download_url": "https://github.com/jOaSbA/via-stitching/releases/download/v1.0.1/via-stitching-1.0.1.zip",
@@ -6294,6 +6313,78 @@
                     "kicad_version": "8.0",
                     "status": "stable",
                     "version": "1.0.1"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "web": "https://www.aivon.com"
+                },
+                "name": "Aivon.com"
+            },
+            "category": "fab",
+            "description": "Generate complete PCB manufacturing files from KiCad with one click.",
+            "description_full": "The AIVON Production Toolkit simplifies the PCB production file preparation process by automatically exporting all required manufacturing documents from your KiCad project and saving them locally.\n\nExport the following production files with one click:\n\n- Gerber files in the correct format for PCB fabrication.\n- IPC-Netlist file for manufacturing verification.\n- BOM file containing component information for assembly.\n- Pick and Place file for SMT assembly.\n\nAll exported files are organized into a complete production package, ready to be shared with your PCB manufacturer or used for manufacturing review.\n\nAbout AIVON:\nAIVON provides PCB fabrication and PCB assembly services for engineers, startups, and hardware companies worldwide. Our manufacturing capabilities include multilayer PCBs, HDI, flexible PCBs, rigid-flex PCBs, aluminum PCBs, and turnkey PCB assembly.\nThe AIVON Production Toolkit helps engineers streamline the transition from PCB design to manufacturing by reducing repetitive export steps and ensuring production files are prepared consistently.",
+            "identifier": "com.github.aivon-pcba.Aivon-Fabrication-Toolkit-for-KiCad",
+            "license": "MIT",
+            "maintainer": {
+                "contact": {
+                    "web": "https://www.aivon.com"
+                },
+                "name": "Aivon.com"
+            },
+            "name": "AIVON Production Toolkit",
+            "resources": {
+                "homepage": "https://github.com/Aivon-PCBA/Aivon-Fabrication-Toolkit-for-KiCad"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "dd59474653654800cc01c5d5c051406f6c50d81863b0819101f9710b5654824b",
+                    "download_size": 12213,
+                    "download_url": "https://github.com/Aivon-PCBA/Aivon-Fabrication-Toolkit-for-KiCad/releases/download/v1.0.0/AivonFabricationToolkitForKiCad_v1.0.0.zip",
+                    "install_size": 26592,
+                    "kicad_version": "6.00",
+                    "status": "stable",
+                    "version": "1.0.0"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "web": "https://www.aivon.com"
+                },
+                "name": "AIVON.COM"
+            },
+            "category": "fab",
+            "description": "Export manufacturing files and send your PCB project to AIVON for fast online quotation.",
+            "description_full": "Send your KiCad project to AIVON with one click for PCB fabrication and PCB assembly quotation.\nThe plugin automatically exports the manufacturing data required for production, eliminating manual file preparation and reducing the risk of missing or incorrect files.\nWhen you click AIVON Plug-in button, the plugin generates:\n\n- Gerber files in the right format for PCB fabrication\n- IPC Netlist file\n- BOM-file, including all information of components\n- Pick and Place-file for PCBA\n\nAfter the export is complete, your project can be uploaded directly to AIVON for an instant online quotation. The uploaded data is organized as a manufacturing package, allowing our engineering team to perform a Design for Manufacturing (DFM) review before production.\nIf you update your PCB design, simply export again to create a new manufacturing package based on the latest project revision.\n\nAbout AIVON:\nAIVON is an online PCB manufacturing platform providing PCB fabrication and turnkey PCB assembly services for engineers and hardware teams worldwide. From prototype to volume production, AIVON supports rigid PCBs, HDI, flexible PCBs, rigid-flex PCBs, aluminum PCBs, and complete PCB assembly, helping streamline the journey from design to manufacturing.",
+            "identifier": "com.github.aivon-pcba.aivon-plug-in-for-kicad",
+            "license": "MIT",
+            "maintainer": {
+                "contact": {
+                    "web": "https://www.aivon.com"
+                },
+                "name": "AIVON.COM"
+            },
+            "name": "AIVON Plug-in for KiCad",
+            "resources": {
+                "homepage": "https://github.com/Aivon-PCBA/Aivon-Plug-in-for-Kicad"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "179aaa0c145328dd85e367daaed5f03d84434dabe237c3dbf669329161c7f535",
+                    "download_size": 13021,
+                    "download_url": "https://github.com/Aivon-PCBA/Aivon-Plug-in-for-Kicad/releases/download/v1.0.0/KiCadToAivon_v1.0.0.zip",
+                    "install_size": 28884,
+                    "kicad_version": "6.00",
+                    "status": "stable",
+                    "version": "1.0.0"
                 }
             ]
         }
