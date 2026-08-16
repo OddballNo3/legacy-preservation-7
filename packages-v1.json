@@ -5549,8 +5549,8 @@
                 },
                 "name": "Thomas COTTARD"
             },
-            "description": "Generate 3D-printable solder paste stencils from your PCB. Exports paste layers, sends them to stenchill.com, and saves ready-to-print STL files.",
-            "description_full": "Stenchill generates 3D-printable solder paste stencils directly from your PCB design.\n\nFeatures:\n- One-click export of paste layers and board outline\n- Configurable stencil thickness, pad shrink, and nozzle compensation\n- Optional registration shoulders for precise PCB alignment\n- Downloads STL files ready for your 3D printer slicer\n\nHow it works:\n1. Click the Stenchill button in the KiCad toolbar\n2. Adjust parameters (thickness, shoulders, nozzle size...)\n3. Click Generate, the plugin exports Gerbers, sends them to the Stenchill API, and saves STL files next to your PCB\n\nRequires an internet connection. Files are processed on stenchill.com and not stored on the server.\n\nMore info: https://www.stenchill.com",
+            "description": "Generate 3D-printable solder paste stencils from your PCB. Exports paste layers, sends them to stenchill.com, and saves ready-to-print STL and 3MF files.",
+            "description_full": "Stenchill generates 3D-printable solder paste stencils directly from your PCB design.\n\nFeatures:\n- One-click export of paste layers and board outline\n- Configurable stencil thickness, pad shrink, and nozzle compensation\n- Optional alignment shoulders to hold the PCB and register the stencil\n- Downloads STL and 3MF files ready for your 3D printer slicer\n\nHow it works:\n1. Click the Stenchill button in the KiCad toolbar\n2. Adjust parameters (thickness, shoulders, nozzle size...)\n3. Click Generate, the plugin exports Gerbers, sends them to the Stenchill API, and saves the meshes next to your PCB\n\nRequires an internet connection. Files are processed on stenchill.com and not stored on the server.\n\nMore info: https://www.stenchill.com",
             "identifier": "com.stenchill.kicad",
             "license": "MIT",
             "maintainer": {
@@ -5575,6 +5575,15 @@
             ],
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "06267aa21be103c208ce3109575395367464f43863e7ada0368f0cbcaf997b8c",
+                    "download_size": 53715,
+                    "download_url": "https://github.com/Chewby/stenchill-kicad-plugin/releases/download/v26.8.1/stenchill-kicad-plugin-26.8.1.zip",
+                    "install_size": 109956,
+                    "kicad_version": "8.0",
+                    "status": "stable",
+                    "version": "26.8.1"
+                },
                 {
                     "download_sha256": "93e1da8c543f925ff86528b3b87cd8a1379ec56d06ac7de776aac31da891d2db",
                     "download_size": 48702,
