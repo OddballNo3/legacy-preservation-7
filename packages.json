@@ -6138,7 +6138,7 @@
                 "name": "jOaSbA"
             },
             "description": "Stitch copper zones together with a grid of vias on a chosen net",
-            "description_full": "Fills the overlap of a net's copper zones (for example the top and bottom GND pours) with a grid of through vias, stitching the planes together.\n\nBuilt on KiCad's modern IPC API (kicad-python / kipy), so it keeps working on KiCad 11 and later, where the legacy SWIG pcbnew bindings are removed.\n\nFeatures:\n- Hexagonal, square, or staggered via patterns with configurable diameter, drill, and spacing.\n- Vias are placed only where the net is poured on every layer it occupies, inset enough to stay clear of other-net copper.\n- Existing via and pad drill holes are avoided with a hole-to-hole margin.\n- All placed vias are bundled into a single named group so they can be deleted as a set.",
+            "description_full": "Fills the overlap of a net's copper zones (for example the top and bottom GND pours) with a grid of through vias, stitching the planes together.\n\nBuilt on KiCad's modern IPC API (kicad-python / kipy), so it keeps working on KiCad 11 and later, where the legacy SWIG pcbnew bindings are removed.\n\nFeatures:\n- Hexagonal, square, or staggered via patterns with configurable diameter, drill, and spacing.\n- Vias are placed only where the net is poured on every layer it occupies, inset enough to stay clear of other-net copper on those layers.\n- Tracks of other nets are avoided on every copper layer, since a through via's drill crosses the layers the pour never touches.\n- Rule areas that forbid vias are respected on every copper layer.\n- Existing via and pad drill holes are avoided with a hole-to-hole margin.\n- Clearances come from the board's netclasses.\n- Optional keepouts for other nets' filled zones and for footprint bodies.\n- All placed vias are bundled into a single named group so they can be deleted as a set.",
             "identifier": "com.github.jOaSbA.via-stitching",
             "license": "GPL-3.0",
             "name": "Via Stitching",
@@ -6155,6 +6155,16 @@
             ],
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "0bd8916d1c75e8565c55615964313f290daa24f2a9c9b64306b9b4283ca4a67a",
+                    "download_size": 28773,
+                    "download_url": "https://github.com/jOaSbA/via-stitching/releases/download/v1.1.0/via-stitching-1.1.0.zip",
+                    "install_size": 55323,
+                    "kicad_version": "10.0",
+                    "runtime": "ipc",
+                    "status": "stable",
+                    "version": "1.1.0"
+                },
                 {
                     "download_sha256": "ed0fde709f8d20e7f307de0cab713ce30b9c7c3f0e9549a0c85dd7abeb24b0c7",
                     "download_size": 24088,
