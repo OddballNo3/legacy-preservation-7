@@ -5361,6 +5361,16 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "f2a7831a1abc516c010e255ec22f025cf33f966d484afdef77fa47f993656fde",
+                    "download_size": 58156,
+                    "download_url": "https://github.com/AdrianWest/Bakery/releases/download/V2.0.0/Bakery-2_0_0.zip",
+                    "install_size": 207085,
+                    "kicad_version": "10.0",
+                    "kicad_version_max": "10.99",
+                    "status": "stable",
+                    "version": "2.0.0"
+                },
+                {
                     "download_sha256": "0e6db5156b050b251d86b3118ebfdab76f9f127bddbc2b4f3ac2f66d0a4c3b77",
                     "download_size": 53370,
                     "download_url": "https://github.com/AdrianWest/Bakery/releases/download/v1.1.0/Bakery-1_1_0.zip",
