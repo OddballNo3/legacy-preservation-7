@@ -5703,6 +5703,20 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "6fee93b3735863b0cd53aaadd1a9455e24532c725cd1a8446db5c493221675a0",
+                    "download_size": 14850,
+                    "download_url": "https://raw.githubusercontent.com/thanhduongvs/kicad-component-position/main/releases/component-position-1.0.1.zip",
+                    "install_size": 43149,
+                    "kicad_version": "10.0",
+                    "platforms": [
+                        "linux",
+                        "windows"
+                    ],
+                    "runtime": "ipc",
+                    "status": "stable",
+                    "version": "1.0.1"
+                },
+                {
                     "download_sha256": "575ba5c43a371b54a1450adb5f5983dfa6c2fd542190a4cae9e3662f669cc010",
                     "download_size": 13649,
                     "download_url": "https://raw.githubusercontent.com/thanhduongvs/kicad-component-position/main/pcm/component-position-1.0.0.zip",
