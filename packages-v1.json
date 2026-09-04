@@ -1784,6 +1784,15 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "b97d8dde3d034124d34470e4d44853982e980dcbc400eb5a2851631bf0d96841",
+                    "download_size": 59255829,
+                    "download_url": "https://github.com/freerouting/freerouting/raw/master/integrations/KiCad/kicad-freerouting-2.4.1.zip",
+                    "install_size": 64222778,
+                    "kicad_version": "6.0",
+                    "status": "stable",
+                    "version": "2.4.1"
+                },
+                {
                     "download_sha256": "ab3205470ec8c9cee2dfa7018567effe4cf569ad62af5e8dd99d5fd23ec8819e",
                     "download_size": 58426168,
                     "download_url": "https://github.com/freerouting/freerouting/raw/master/integrations/KiCad/kicad-freerouting-2.3.0.zip",
