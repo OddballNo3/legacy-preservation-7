@@ -2815,6 +2815,15 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "96e5fc63c0053351214a750a7410c86eda4abdeb940aeea3a83f1da6f121d6f8",
+                    "download_size": 20614,
+                    "download_url": "https://github.com/asukiaaa/gerber_to_order/releases/download/1.0.11/kicad-addon.zip",
+                    "install_size": 36704,
+                    "kicad_version": "7.0",
+                    "status": "stable",
+                    "version": "1.0.11"
+                },
+                {
                     "download_sha256": "41648536fd39621001b4ec42e33409492e7d7c9a4308e9db32ba9e1e68635a72",
                     "download_size": 20507,
                     "download_url": "https://github.com/asukiaaa/gerber_to_order/releases/download/1.0.10/kicad-addon.zip",
@@ -6172,12 +6181,21 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "cc549725df41a8ba573ab165eb2acd285694736a4aac5b60eec809a8535d029e",
+                    "download_size": 206721,
+                    "download_url": "https://github.com/kerstensrobin/kicad-breadboard/releases/download/v1.2.21/kicad-breadboard-1.2.21.zip",
+                    "install_size": 1090834,
+                    "kicad_version": "9.0",
+                    "status": "stable",
+                    "version": "1.2.21"
+                },
+                {
                     "download_sha256": "970bc21ac2f0a428e6688beb8251bbfdf4b52c6c052f080acde305a13a0f79b5",
                     "download_size": 181847,
                     "download_url": "https://github.com/kerstensrobin/kicad-breadboard/releases/download/v1.1.2/kicad-breadboard-1.1.2.zip",
                     "install_size": 1004236,
                     "kicad_version": "9.0",
-                    "status": "stable",
+                    "status": "deprecated",
                     "version": "1.1.2"
                 },
                 {
