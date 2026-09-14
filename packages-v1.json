@@ -6681,6 +6681,48 @@
                     "version": "1.0.0"
                 }
             ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "web": "https://github.com/danielboston38"
+                },
+                "name": "Mark Dymek"
+            },
+            "description": "Checks your design and refuses to ship a fab package with errors it already knows about.",
+            "description_full": "prefab-gate runs kicad-cli DRC with zone refill and schematic parity checking, classifies every finding as blocking or cosmetic, and reports whether the board is fit to fabricate.\n\nThe toolbar button checks and reports. It never writes to your project: the check runs against a copy of the board, schematic, project and custom-rules files in a temporary directory, because DRC refills zones and would otherwise rewrite the board open in your editor.\n\nStale zone fills are reported rather than silently repaired, and the dialog always names the file it read and when it was last saved, because unsaved editor changes cannot be detected reliably from a plugin.\n\nExporting a verified fab package - gerbers, drill, CPL and BOM, with a manifest pinning them to the board that was checked - is available from the command line version.",
+            "identifier": "com.github.danielboston38.prefab-gate",
+            "license": "MIT",
+            "maintainer": {
+                "contact": {
+                    "email": "mark@dymek.me"
+                },
+                "name": "Mark Dymek"
+            },
+            "name": "prefab-gate",
+            "resources": {
+                "homepage": "https://github.com/danielboston38/prefab-gate"
+            },
+            "tags": [
+                "drc",
+                "fabrication",
+                "verification",
+                "gerber",
+                "design-review"
+            ],
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "715f8054bdccdb4fd920b17193db9760ab72b0a928a0b01d3bcdc728f7aba3bb",
+                    "download_size": 30469,
+                    "download_url": "https://github.com/danielboston38/prefab-gate/releases/download/v0.2.0/prefab-gate-0.2.0-pcm.zip",
+                    "install_size": 73184,
+                    "kicad_version": "8.0",
+                    "status": "stable",
+                    "version": "0.2.0"
+                }
+            ]
         }
     ]
 }
