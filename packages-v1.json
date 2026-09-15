@@ -6068,19 +6068,19 @@
             "$schema": "https://go.kicad.org/pcm/schemas/v2",
             "author": {
                 "contact": {
-                    "website": "https://github.com/spice-projects/kicad-xyce-plugin"
+                    "website": "https://github.com/spice-projects/xyce-studio"
                 },
                 "name": "SPICE Projects"
             },
             "description": "Xyce Simulation Plugin for KiCad",
-            "description_full": "Xyce Simulation Plugin for KiCad integrates the Sandia National Laboratories Xyce circuit simulator directly into the KiCad schematic editor. This plugin allows you to configure simulation parameters and run simulations seamlessly from your schematic.\n\nFeatures:\n- Native KiCad plugin action to launch the simulator interface\n- Simulation command dialog supporting Transient, AC, DC, Harmonic Balance, Noise, Operating Point, and Linear analyses\n- Interactive simulator process runner with streamed stdout and stderr logging\n- Persistent plugin configuration for the Xyce executable path\n- Custom Qt/PySide6 desktop UI integrated with KiCad\n\nRequirements:\n- Python 3.10 or newer\n- KiCad environment with plugin runtime support\n- Xyce circuit simulator executable installed on the system",
+            "description_full": "Xyce Simulation Plugin for KiCad integrates the Sandia National Laboratories Xyce circuit simulator directly into the KiCad schematic editor. This plugin allows you to configure simulation parameters and run simulations seamlessly from your schematic.\n\nFeatures:\n- Native KiCad plugin action to launch the simulator interface\n- Simulation command dialog supporting Transient, AC, DC, Harmonic Balance, Noise, Operating Point, and Linear analyses\n- Interactive simulator process runner with streamed stdout and stderr logging\n- Persistent plugin configuration for the Xyce executable path\n- Native desktop UI with charts and expression plotting\n\nRequirements:\n- KiCad 10.0 or newer with IPC plugin runtime support\n- Xyce circuit simulator executable installed on the system",
             "identifier": "com.github.spice-projects.kicad-xyce-plugin",
             "license": "Apache-2.0",
             "name": "Xyce Simulation Plugin for KiCad",
             "resources": {
-                "homepage": "https://github.com/spice-projects/kicad-xyce-plugin",
-                "issues": "https://github.com/spice-projects/kicad-xyce-plugin/issues",
-                "repository": "https://github.com/spice-projects/kicad-xyce-plugin"
+                "homepage": "https://github.com/spice-projects/xyce-studio",
+                "issues": "https://github.com/spice-projects/xyce-studio/issues",
+                "repository": "https://github.com/spice-projects/xyce-studio"
             },
             "runtime": "ipc",
             "tags": [
@@ -6099,9 +6099,33 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "6de0c873716de44bdb80f50e4eff9454f532f706bb61340bee6991dc7c1fc72f",
+                    "download_size": 18378740,
+                    "download_url": "https://github.com/spice-projects/xyce-studio/releases/download/v1.1/kicad-xyce-plugin-windows.zip",
+                    "install_size": 49199794,
+                    "kicad_version": "10.0",
+                    "platforms": [
+                        "windows"
+                    ],
+                    "status": "stable",
+                    "version": "1.1.2"
+                },
+                {
+                    "download_sha256": "cbc48a10842d30c913c2ee647e328bc59c63bd73ccff9e83c5db15c1f9ef0718",
+                    "download_size": 44042146,
+                    "download_url": "https://github.com/spice-projects/xyce-studio/releases/download/v1.1/kicad-xyce-plugin-macos.zip",
+                    "install_size": 123903874,
+                    "kicad_version": "10.0",
+                    "platforms": [
+                        "macos"
+                    ],
+                    "status": "stable",
+                    "version": "1.1.1"
+                },
+                {
                     "download_sha256": "dcd5c26cee6bafc4786b529a8d4ef3a19c473dbd346b1f7ef76ed3fa75f0aa6d",
                     "download_size": 549098,
-                    "download_url": "https://github.com/spice-projects/kicad-xyce-plugin/releases/download/v1.0.2/kicad-xyce-plugin-1.0.2.zip",
+                    "download_url": "https://github.com/spice-projects/xyce-studio/releases/download/v1.0.2/kicad-xyce-plugin-1.0.2.zip",
                     "install_size": 575994,
                     "kicad_version": "10.0",
                     "status": "stable",
@@ -6110,7 +6134,7 @@
                 {
                     "download_sha256": "81d14a3b607683f0676c4ce2199aede5b3959e14b25b6165583ad6ac15d67a47",
                     "download_size": 520876,
-                    "download_url": "https://github.com/spice-projects/kicad-xyce-plugin/releases/download/v1.0.1/kicad-xyce-plugin-1.0.1.zip",
+                    "download_url": "https://github.com/spice-projects/xyce-studio/releases/download/v1.0.1/kicad-xyce-plugin-1.0.1.zip",
                     "install_size": 546749,
                     "kicad_version": "10.0",
                     "status": "stable",
