@@ -5793,6 +5793,7 @@
             "license": "MIT",
             "name": "KiCad Routing Tools",
             "resources": {
+                "Donate": "https://ko-fi.com/drandyhaas",
                 "bugtracker": "https://github.com/drandyhaas/KiCadRoutingTools/issues",
                 "homepage": "https://github.com/drandyhaas/KiCadRoutingTools",
                 "repository": "https://github.com/drandyhaas/KiCadRoutingTools"
@@ -5805,6 +5806,21 @@
             ],
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "69f8c442fbe06468231d495a3f9db84d10123a7d6748e57919aa87d0811bfb81",
+                    "download_size": 7980582,
+                    "download_url": "https://github.com/drandyhaas/KiCadRoutingTools/releases/download/v0.22.1/KiCadRoutingTools-0.22.1.zip",
+                    "install_size": 19814862,
+                    "kicad_version": "9.0",
+                    "platforms": [
+                        "linux",
+                        "macos",
+                        "windows"
+                    ],
+                    "runtime": "swig",
+                    "status": "testing",
+                    "version": "0.22.1"
+                },
                 {
                     "download_sha256": "a989af2fa719c3b8d0763cae73dc0be5738a4c3e73c64741a7baaf0c4730c60c",
                     "download_size": 5924458,
