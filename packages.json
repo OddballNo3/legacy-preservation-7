@@ -6794,6 +6794,35 @@
                     "version": "0.2.0"
                 }
             ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v2",
+            "author": {
+                "contact": {
+                    "web": "https://github.com/buganini"
+                },
+                "name": "Buganini Chiu"
+            },
+            "description": "Footprints used by Kikakuka for couplers, variables, and string templates.",
+            "description_full": "A KiCad footprint library for Kikakuka workflows. It provides the CouplerFixed, CouplerMoving, and CouplerAt footprints used by FreekiCAD assembly alignment, plus Variable and StringTemplate footprints used by the Fabrication Planner.",
+            "identifier": "com.github.buganini.kikakuka-footprints",
+            "license": "MIT",
+            "name": "Kikakuka Footprints",
+            "resources": {
+                "homepage": "https://github.com/buganini/Kikakuka"
+            },
+            "type": "library",
+            "versions": [
+                {
+                    "download_sha256": "37242632e53fd332607c7250f70bfbada93712aa1c517dce1e40c926bdb5a7c8",
+                    "download_size": 9042,
+                    "download_url": "https://github.com/buganini/Kikakuka/releases/download/7.5/kikakuka-addon.zip",
+                    "install_size": 15575,
+                    "kicad_version": "10.0",
+                    "status": "stable",
+                    "version": "7.5"
+                }
+            ]
         }
     ]
 }
