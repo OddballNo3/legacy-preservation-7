@@ -6285,6 +6285,36 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "5101f09451a396e960b9f4b498e9ea220d4a0b138d2b307b861827e55a9b0192",
+                    "download_size": 62305,
+                    "download_url": "https://github.com/jOaSbA/via-stitching/releases/download/v3.0.3/via-stitching-3.0.3.zip",
+                    "install_size": 151153,
+                    "kicad_version": "10.0",
+                    "runtime": "ipc",
+                    "status": "stable",
+                    "version": "3.0.3"
+                },
+                {
+                    "download_sha256": "ebbb9e07efdae4337cd2916761cfd43e7ca7ded6291ef24f4f531eec78796d58",
+                    "download_size": 57099,
+                    "download_url": "https://github.com/jOaSbA/via-stitching/releases/download/v3.0.2/via-stitching-3.0.2.zip",
+                    "install_size": 139022,
+                    "kicad_version": "10.0",
+                    "runtime": "ipc",
+                    "status": "stable",
+                    "version": "3.0.2"
+                },
+                {
+                    "download_sha256": "02e8fa1604de469e5e08244cc1fadf1104befa1309b5aa907bde974493bafe7e",
+                    "download_size": 56603,
+                    "download_url": "https://github.com/jOaSbA/via-stitching/releases/download/v3.0.1/via-stitching-3.0.1.zip",
+                    "install_size": 137610,
+                    "kicad_version": "10.0",
+                    "runtime": "ipc",
+                    "status": "stable",
+                    "version": "3.0.1"
+                },
+                {
                     "download_sha256": "f15fa89d3b48157683d8420e9549cbf17e9002532142e02f19a544d21a96df2a",
                     "download_size": 56162,
                     "download_url": "https://github.com/jOaSbA/via-stitching/releases/download/v3.0.0/via-stitching-3.0.0.zip",
@@ -6315,9 +6345,31 @@
                     "version": "2.0.0"
                 },
                 {
+                    "download_sha256": "23dccb64372523386c1d033261059e2ebdaf2f29f74223decc3257f923291b35",
+                    "download_size": 50614,
+                    "download_url": "https://github.com/jOaSbA/via-stitching/releases/download/v3.0.3/via-stitching-swig-1.2.2.zip",
+                    "install_size": 125395,
+                    "kicad_version": "6.0",
+                    "kicad_version_max": "9.0",
+                    "runtime": "swig",
+                    "status": "stable",
+                    "version": "1.2.2"
+                },
+                {
+                    "download_sha256": "8143d34232b19d2dbda7db6bd645f84a2e7e1951577c08c40b83588678f236a7",
+                    "download_size": 45270,
+                    "download_url": "https://github.com/jOaSbA/via-stitching/releases/download/v3.0.2/via-stitching-swig-1.2.1.zip",
+                    "install_size": 112884,
+                    "kicad_version": "6.0",
+                    "kicad_version_max": "9.0",
+                    "runtime": "swig",
+                    "status": "stable",
+                    "version": "1.2.1"
+                },
+                {
                     "download_sha256": "57adc03cb129537892be405aac13bc39903152843439382783ffc504a131a0f0",
                     "download_size": 44608,
-                    "download_url": "https://github.com/jOaSbA/via-stitching/releases/download/v3.0.0/via-stitching-swig-1.2.0.zip",
+                    "download_url": "https://github.com/jOaSbA/via-stitching/releases/download/v3.0.1/via-stitching-swig-1.2.0.zip",
                     "install_size": 110924,
                     "kicad_version": "6.0",
                     "kicad_version_max": "9.0",
