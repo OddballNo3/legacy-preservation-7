@@ -2815,6 +2815,15 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "29d5fa5b9f554307dea4f49e485779bb6678427c844abe2695912f4ecfb6b920",
+                    "download_size": 20669,
+                    "download_url": "https://github.com/asukiaaa/gerber_to_order/releases/download/1.0.12/kicad-addon.zip",
+                    "install_size": 36860,
+                    "kicad_version": "7.0",
+                    "status": "stable",
+                    "version": "1.0.12"
+                },
+                {
                     "download_sha256": "96e5fc63c0053351214a750a7410c86eda4abdeb940aeea3a83f1da6f121d6f8",
                     "download_size": 20614,
                     "download_url": "https://github.com/asukiaaa/gerber_to_order/releases/download/1.0.11/kicad-addon.zip",
@@ -3196,13 +3205,13 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "135d8a437b9056266fc8fe246ee86d7b96e9774bd60dd1e82690b4169a2433dc",
-                    "download_size": 26745,
-                    "download_url": "https://github.com/sparkfun/SparkFun_KiCad_Panelizer/releases/download/v1.4.2/SparkFunKiCadPanelizer-1.4.2-pcm.zip",
-                    "install_size": 107556,
+                    "download_sha256": "550d582baa79242a7a8a7ba32b680fe43a633ffc0ebad60ffdcff0e5a04af427",
+                    "download_size": 26969,
+                    "download_url": "https://github.com/sparkfun/SparkFun_KiCad_Panelizer/releases/download/v1.4.3/SparkFunKiCadPanelizer-1.4.3-pcm.zip",
+                    "install_size": 108265,
                     "kicad_version": "7.0",
                     "status": "stable",
-                    "version": "1.4.2"
+                    "version": "1.4.3"
                 }
             ]
         },
@@ -6114,6 +6123,42 @@
             ],
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "af962e7725653deaf0dbe93c3dabcf2e52379dbfcb331ea9a6737b1cf06e107d",
+                    "download_size": 29593285,
+                    "download_url": "https://github.com/spice-projects/xyce-studio/releases/download/v1.2/kicad-xyce-plugin-linux.zip",
+                    "install_size": 83750369,
+                    "kicad_version": "10.0",
+                    "platforms": [
+                        "linux"
+                    ],
+                    "status": "stable",
+                    "version": "1.2.3"
+                },
+                {
+                    "download_sha256": "d01bac927e19b8a70f8088291fcd1cca5c2e350d828d7e9ff774388581312900",
+                    "download_size": 18795944,
+                    "download_url": "https://github.com/spice-projects/xyce-studio/releases/download/v1.2/kicad-xyce-plugin-windows.zip",
+                    "install_size": 50750556,
+                    "kicad_version": "10.0",
+                    "platforms": [
+                        "windows"
+                    ],
+                    "status": "stable",
+                    "version": "1.2.2"
+                },
+                {
+                    "download_sha256": "f42bbe6e7d012b6e5dcef1c57b8a0274c7a1e33148359ba460b52bd690d506b7",
+                    "download_size": 35980294,
+                    "download_url": "https://github.com/spice-projects/xyce-studio/releases/download/v1.2/kicad-xyce-plugin-macos.zip",
+                    "install_size": 104075683,
+                    "kicad_version": "10.0",
+                    "platforms": [
+                        "macos"
+                    ],
+                    "status": "stable",
+                    "version": "1.2.1"
+                },
                 {
                     "download_sha256": "6de0c873716de44bdb80f50e4eff9454f532f706bb61340bee6991dc7c1fc72f",
                     "download_size": 18378740,
