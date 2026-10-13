@@ -398,10 +398,20 @@
             },
             "tags": [
                 "footprints",
-                "symbols"
+                "symbols",
+                "models"
             ],
             "type": "library",
             "versions": [
+                {
+                    "download_sha256": "7bb4fdc35d4622ec089261e248d3a1d943239dfc9a6d9fda3bd1e351763ec036",
+                    "download_size": 41419441,
+                    "download_url": "https://github.com/4ms/4ms-kicad-lib/releases/download/1.1.0/4ms-kicad-lib-PCM-1.1.0.zip",
+                    "install_size": 221360447,
+                    "kicad_version": "10.0",
+                    "status": "stable",
+                    "version": "1.1.0"
+                },
                 {
                     "download_sha256": "09da3a06b3912daadc0530abc5722a9660b547ef24db3a802ddc2e262e4c2ef3",
                     "download_size": 356300,
@@ -2687,6 +2697,16 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "83ebcd86a0c98ef68293ed6646de5125821b83bcdc80ffa0ee3f5cacd03306db",
+                    "download_size": 201229,
+                    "download_url": "https://github.com/Steffen-W/Import-LIB-KiCad-Plugin/releases/download/2026.10.12/Import-LIB-KiCad-Plugin.zip",
+                    "install_size": 893465,
+                    "kicad_version": "9.0",
+                    "runtime": "ipc",
+                    "status": "stable",
+                    "version": "2026.10.12"
+                },
+                {
                     "download_sha256": "30207f3940c4a97abbb523f40a01d023717d4944faa2609c0f8e0e69632f5efa",
                     "download_size": 199066,
                     "download_url": "https://github.com/Steffen-W/Import-LIB-KiCad-Plugin/releases/download/2026.04.07/Import-LIB-KiCad-Plugin.zip",
@@ -3280,6 +3300,16 @@
             ],
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "781b936ac7c029191948b548963f8fcdb268fa344cfefff0fe03c41c651d1757",
+                    "download_size": 86780,
+                    "download_url": "https://github.com/Steffen-W/KiCad-Parasitics/releases/download/2026.10.12/KiCad-Parasitics.zip",
+                    "install_size": 272198,
+                    "kicad_version": "9.0",
+                    "runtime": "ipc",
+                    "status": "stable",
+                    "version": "2026.10.12"
+                },
                 {
                     "download_sha256": "0007f06d69a82fe094bfc1ad2babbbf60b28b1249fa255cb9f8c468ecb366b79",
                     "download_size": 80820,
@@ -4037,6 +4067,15 @@
             },
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "888056987c398136020205f2adbbe03126089ab20577a06e1c43eb5bde818cb9",
+                    "download_size": 47854,
+                    "download_url": "https://pcm.kivar.markh.de/kivar-0.5.6-pcm.zip",
+                    "install_size": 124489,
+                    "kicad_version": "8.0",
+                    "status": "stable",
+                    "version": "0.5.6"
+                },
                 {
                     "download_sha256": "0e76ffee9f2d65b0b1a4ae7e0a2e7acd5d69c79c111edde31ccee840563bbd6d",
                     "download_size": 47862,
@@ -4963,10 +5002,21 @@
             "tags": [
                 "snap",
                 "footprint",
-                "grid"
+                "grid",
+                "origin",
+                "align"
             ],
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "f817c2e5a795f04c44ef72abab163426fb67cb25a384341cdb8a19c52d7ee82b",
+                    "download_size": 10310,
+                    "download_url": "https://github.com/sagarHackeD/Snap_To_Grid_KiCAD/releases/download/v3.1.0/kicad-package.zip",
+                    "install_size": 13048,
+                    "kicad_version": "6.0",
+                    "status": "stable",
+                    "version": "3.1.0"
+                },
                 {
                     "download_sha256": "9a4d8e66c24bc390a22310e23652f7dbc4e0968fc6674ded3ca722f44a68b7f3",
                     "download_size": 10188,
@@ -6312,7 +6362,7 @@
                 "name": "jOaSbA"
             },
             "description": "Stitch copper zones together with a grid of vias on a chosen net",
-            "description_full": "Fills the overlap of a net's copper zones (for example the top and bottom GND pours) with a grid of stitching vias, on whichever two copper layers you pick.\n\nWorks on KiCad 6 and later. There are two builds, and the Plugin and Content Manager installs whichever one your KiCad runs.\n\nFeatures:\n- Through, Micro, Blind, Buried, and Blind/Buried via types, on any layer pair.\n- Hexagonal, square, or staggered patterns, with configurable diameter, drill, and spacing.\n- X/Y offset for stitching more than one pattern onto the same area without overlap.\n- Automatically avoids other nets' tracks, pads, zones, and existing holes, with proper clearances.\n- Select an existing via to clone its settings, or let the dialog remember your last run.\n- Placed vias are grouped together, and Reset last run deletes a whole run as a set.\n- Dialog follows KiCad's own configured UI language: English, Dutch, German, or French.",
+            "description_full": "Fills the overlap of a net's copper zones (for example the top and bottom GND pours) with a grid of stitching vias, on whichever two copper layers you pick.\n\nWorks on KiCad 6 and later. There are two builds, and the Plugin and Content Manager installs whichever one your KiCad runs.\n\nFeatures:\n- Through, Micro, Blind, Buried, and Blind/Buried via types, on any layer pair.\n- A live preview in the dialog: every via at its real size, on the copper it stitches, redrawn as you change the settings.\n- Hexagonal, square, or staggered patterns, with configurable diameter, drill, and spacing.\n- X/Y offset for stitching more than one pattern onto the same area without overlap.\n- Automatically avoids other nets' tracks, pads, zones, and existing holes, with proper clearances.\n- Select an existing via to clone its settings, or let the dialog remember your last run.\n- Placed vias are grouped together, and Reset last run deletes a whole run as a set.\n- Dialog follows KiCad's own configured UI language: English, Dutch, German, French, or Chinese (Simplified).",
             "identifier": "com.github.jOaSbA.via-stitching",
             "license": "GPL-3.0",
             "name": "Via Stitching",
@@ -6329,6 +6379,16 @@
             ],
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "d36440bdc77774225e7e29d8d22564aeb4bdd15319aefe2a27a48cf7de071c28",
+                    "download_size": 69129,
+                    "download_url": "https://github.com/jOaSbA/via-stitching/releases/download/v4.0.0/via-stitching-4.0.0.zip",
+                    "install_size": 169880,
+                    "kicad_version": "10.0",
+                    "runtime": "ipc",
+                    "status": "stable",
+                    "version": "4.0.0"
+                },
                 {
                     "download_sha256": "5101f09451a396e960b9f4b498e9ea220d4a0b138d2b307b861827e55a9b0192",
                     "download_size": 62305,
@@ -6388,6 +6448,17 @@
                     "runtime": "ipc",
                     "status": "stable",
                     "version": "2.0.0"
+                },
+                {
+                    "download_sha256": "62004c710e8ded76dd02bf98ea4bca78bb9244558ed5e68dcbbcd8683f1e76f4",
+                    "download_size": 57542,
+                    "download_url": "https://github.com/jOaSbA/via-stitching/releases/download/v4.0.0/via-stitching-swig-1.3.0.zip",
+                    "install_size": 144521,
+                    "kicad_version": "6.0",
+                    "kicad_version_max": "9.0",
+                    "runtime": "swig",
+                    "status": "stable",
+                    "version": "1.3.0"
                 },
                 {
                     "download_sha256": "23dccb64372523386c1d033261059e2ebdaf2f29f74223decc3257f923291b35",
@@ -6918,6 +6989,125 @@
                     "kicad_version": "10.0",
                     "status": "stable",
                     "version": "7.5"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v2",
+            "author": {
+                "contact": {
+                    "web": "https://github.com/MEY-26"
+                },
+                "name": "Mehmet Emin Yaman"
+            },
+            "description": "Copy repeated-circuit placement and project-local footprint edits with explicit PCB selection. English and Turkish UI.",
+            "description_full": "Layout Clone has separate Placement and Footprint Edits tabs. Copy anchor-relative placements or project-local pad geometry and footprint graphics to explicitly selected PCB targets. Preserve target identity, placement, schematic linkage and pad nets. Includes previews, opt-in similarity suggestions, English/Turkish UI and native undo. Pad edits require matching unique numbered pads and unambiguous paste apertures; graphics-only edits preserve pads without matching them; opposite-side targets receive a KiCad-compatible geometry reflection and layer conversion. No library or schematic changes; no auto-save. Windows / KiCad 10.0 testing release. Close other PCB and schematic editors before applying. See the bundled usage notes.",
+            "identifier": "com.github.mey-26.kicad-layout-clone",
+            "license": "MIT",
+            "name": "Layout Clone",
+            "resources": {
+                "homepage": "https://github.com/MEY-26/kicad-layout-clone",
+                "issues": "https://github.com/MEY-26/kicad-layout-clone/issues"
+            },
+            "tags": [
+                "placement",
+                "replication",
+                "layout",
+                "ipc"
+            ],
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "d6a79bf248ecc4886c616263df1e2334b14b664d733757b86271f813ce37a596",
+                    "download_size": 64569,
+                    "download_url": "https://github.com/MEY-26/kicad-layout-clone/releases/download/v0.3.2/Layout_Clone-0.3.2-pcm.zip",
+                    "install_size": 180553,
+                    "kicad_version": "10.0",
+                    "kicad_version_max": "10.0",
+                    "platforms": [
+                        "windows"
+                    ],
+                    "runtime": "ipc",
+                    "status": "testing",
+                    "version": "0.3.2"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v2",
+            "author": {
+                "contact": {
+                    "github": "https://github.com/ozzysv"
+                },
+                "name": "Sergiy Ozymok"
+            },
+            "description": "KiCad 10 IPC plugin for inspecting PCB holes by drill size or net and quickly locating pads and vias.",
+            "description_full": "HoleFinder groups all drilled objects by drill size or net, shows the corresponding pads and vias, and lets you quickly locate a selected object on the PCB. The view is centered on the object and the object briefly blinks to make it easy to spot.",
+            "identifier": "com.github.ozzysv.holefinder",
+            "license": "GPL-3.0",
+            "name": "HoleFinder",
+            "resources": {
+                "homepage": "https://github.com/ozzysv/HoleFinder",
+                "repository": "https://github.com/ozzysv/HoleFinder"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "b09d21240df5a58eb9724ecebcbdb81d6f49be901819604d1934d4260ab4d68a",
+                    "download_size": 56660,
+                    "download_url": "https://github.com/ozzysv/HoleFinder/releases/download/v.1.1/HoleFinder_v.1.1.zip",
+                    "install_size": 89779,
+                    "kicad_version": "10.0",
+                    "runtime": "ipc",
+                    "status": "stable",
+                    "version": "1.1"
+                },
+                {
+                    "download_sha256": "9d938cd32537da6ae93aeb698b6637c01642e4d379da131974df86bbe8691654",
+                    "download_size": 55625,
+                    "download_url": "https://github.com/ozzysv/HoleFinder/releases/download/v.1.0/HoleFinder_v.1.0.zip",
+                    "install_size": 86412,
+                    "kicad_version": "10.0",
+                    "runtime": "ipc",
+                    "status": "stable",
+                    "version": "1.0"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "github": "https://github.com/heronitec-solutions",
+                    "web": "https://www.heronitec-solutions.com"
+                },
+                "name": "Heronitec Solutions GmbH"
+            },
+            "description": "Manage part data using an http library",
+            "description_full": "This plugin utilizes the new KiCad http library and extends it with a web component to manage part data like part number, manufacturer, distributor order number. It requires an Instance of https://heronitec-solutions.github.io/KiComLibServer/ .",
+            "identifier": "com.github.heronitec-solutions.kicomlib",
+            "license": "GPL-3.0",
+            "maintainer": {
+                "contact": {
+                    "github": "https://github.com/heronitec-solutions",
+                    "web": "https://www.heronitec-solutions.com"
+                },
+                "name": "Heronitec Solutions GmbH"
+            },
+            "name": "KiComLib Client",
+            "resources": {
+                "homepage": "https://github.com/heronitec-solutions/kicomlib"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "f2c28e7e203f9dd8d6aa7a204e43e7b34aabec06901d64fb246863a74d20ba25",
+                    "download_size": 73618,
+                    "download_url": "https://github.com/heronitec-solutions/kicomlib/releases/download/v2.0.1/kicomlib.zip",
+                    "install_size": 292212,
+                    "kicad_version": "10.0",
+                    "status": "stable",
+                    "version": "2.0.1"
                 }
             ]
         }
