@@ -5643,24 +5643,35 @@
                 },
                 "name": "Sijah AK"
             },
-            "description": "Moves every F/B.Silkscreen reference to its courtyard centroid with rotation, pad nudging and text scaling.",
-            "description_full": "KiCad 9.0 action plugin that moves every footprint's silkscreen reference designator to the centroid of its courtyard bounding box.\n\nFeatures: settings dialog, scope control (all or selected), side filter (front/back/both), rotation control (match footprint, always 0\u00b0, or keep existing), auto text scale-down to fit courtyard, pad collision nudging, back-side support (B.Courtyard / B.Silkscreen), single undo transaction, optional CSV export of skipped footprints.",
+            "description": "Centers or places, hides/shows, and resizes footprint silkscreen reference designators \u2014 one dialog, one undo step. KiCad 9 & 10 (IPC API).",
+            "description_full": "KiCad 9.0 / 10.0 IPC API plugin with one action and one settings dialog. Every checked operation is applied in a single undo step.\n\n- Scope: all footprints, selected only, or footprints matching a reference designator, value or library ID (* and ? wildcards; prefilled from the selection).\n- Reference position: move the reference to its courtyard centroid or just outside it (auto, above, below, left or right). Side filter (front/back/both), rotation control (match footprint, 0\u00b0 or keep), auto scale-down to fit the courtyard, pad-collision nudging, optional CSV of skipped footprints.\n- Silkscreen: show or hide reference text in bulk; adjust its size in 0.05 mm steps or set an exact height (0.1\u20133.0 mm).\n- Theme: System / Light / Dark (KiCad 10).\n\nRequires Preferences \u2192 Plugins \u2192 Enable KiCad API. Version 1.0.0 is the legacy SWIG plugin for KiCad 9.0 without the API enabled; SWIG plugins stop working in KiCad 11.0.",
             "identifier": "com.github.sijah.center-silk-ref",
             "license": "MIT",
-            "name": "Center Silk Reference in Courtyard",
+            "name": "Silk Reference Tools",
             "resources": {
                 "homepage": "https://github.com/sijah/kicad-silk-ref-center"
             },
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "28651e6248881f0a7236e9b18852283881b0c2322e53c692cbab0d44e68e55fd",
+                    "download_size": 15411,
+                    "download_url": "https://github.com/sijah/kicad-silk-ref-center/releases/download/v2.1.0/com.github.sijah.center-silk-ref-2.1.0.zip",
+                    "install_size": 46751,
+                    "kicad_version": "9.0",
+                    "runtime": "ipc",
+                    "status": "stable",
+                    "version": "2.1.0"
+                },
+                {
                     "download_sha256": "49b355b99c0f03d5de13288fb07ba3c2441e5970a181ac210daed4cc100b3719",
                     "download_size": 7600,
                     "download_url": "https://github.com/sijah/kicad-silk-ref-center/releases/download/v1.0.0/com.github.sijah.center-silk-ref-1.0.0.zip",
                     "install_size": 22905,
                     "kicad_version": "9.0",
+                    "kicad_version_max": "9.0",
                     "runtime": "swig",
-                    "status": "stable",
+                    "status": "deprecated",
                     "version": "1.0.0"
                 }
             ]
@@ -7001,7 +7012,7 @@
                 "name": "Mehmet Emin Yaman"
             },
             "description": "Copy repeated-circuit placement and project-local footprint edits with explicit PCB selection. English and Turkish UI.",
-            "description_full": "Layout Clone has separate Placement and Footprint Edits tabs. Copy anchor-relative placements or project-local pad geometry and footprint graphics to explicitly selected PCB targets. Preserve target identity, placement, schematic linkage and pad nets. Includes previews, opt-in similarity suggestions, English/Turkish UI and native undo. Pad edits require matching unique numbered pads and unambiguous paste apertures; graphics-only edits preserve pads without matching them; opposite-side targets receive a KiCad-compatible geometry reflection and layer conversion. No library or schematic changes; no auto-save. Windows / KiCad 10.0 testing release. Close other PCB and schematic editors before applying. See the bundled usage notes.",
+            "description_full": "Layout Clone has separate Placement and Footprint Edits tabs. Copy anchor-relative placements or project-local pad geometry and footprint graphics to explicitly selected PCB targets. Placement matching supports mixed front/back groups and opposite-side anchors. Each placement target takes its matched source's board side, with a geometry reflection and layer conversion when needed. Preserve target identity, schematic linkage and pad nets. Includes previews, opt-in similarity suggestions, English/Turkish UI and native undo. Pad edits require matching unique numbered pads and unambiguous paste apertures; graphics-only edits preserve pads without matching them; Footprint Edits preserves target placement and board side. No library or schematic changes; no auto-save. Windows / KiCad 10.0 testing release. Close other PCB and schematic editors before applying. See the bundled usage notes.",
             "identifier": "com.github.mey-26.kicad-layout-clone",
             "license": "MIT",
             "name": "Layout Clone",
@@ -7017,6 +7028,20 @@
             ],
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "39159e202d45c4a59bc798fbf0207378d159acc806bb2a9a97fa649a4c414b12",
+                    "download_size": 66692,
+                    "download_url": "https://github.com/MEY-26/kicad-layout-clone/releases/download/v0.3.3/Layout_Clone-0.3.3-pcm.zip",
+                    "install_size": 187335,
+                    "kicad_version": "10.0",
+                    "kicad_version_max": "10.0",
+                    "platforms": [
+                        "windows"
+                    ],
+                    "runtime": "ipc",
+                    "status": "testing",
+                    "version": "0.3.3"
+                },
                 {
                     "download_sha256": "d6a79bf248ecc4886c616263df1e2334b14b664d733757b86271f813ce37a596",
                     "download_size": 64569,
