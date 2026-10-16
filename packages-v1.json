@@ -6289,6 +6289,16 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "e9292655220f21a43e37b9b2a80a0c56e6b15ef30f8e6647d1ba15dec4eafd4e",
+                    "download_size": 18168,
+                    "download_url": "https://github.com/ducky64/SubLayout/releases/download/0.2/SubLayout-pcm.zip",
+                    "install_size": 61083,
+                    "kicad_version": "8.0",
+                    "kicad_version_max": "10.0",
+                    "status": "development",
+                    "version": "0.2"
+                },
+                {
                     "download_sha256": "324f93bc13c56c37c12f1f5c5d019363325b93c3c65ce88116a8851b4a9c770d",
                     "download_size": 17607,
                     "download_url": "https://github.com/ducky64/SubLayout/releases/download/0.1/SubLayout-pcm.zip",
