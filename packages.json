@@ -7145,6 +7145,82 @@
                     "version": "2.0.1"
                 }
             ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v2",
+            "author": {
+                "contact": {
+                    "web": "https://gitlab.com/egloff-studio"
+                },
+                "name": "Egloff Studio"
+            },
+            "description": "Simulations for routed boards: net check, TDR wave animation, Monte Carlo yield, plane slot 2D. UI: English, Deutsch, \u4e2d\u6587.",
+            "description_full": "A KiCad 10 plugin (IPC API) that analyses the routed board. Net check: length, layer changes, 90 degree corners and differential pair length skew from the real tracks. Wave / TDR: 1D lossless transmission line animation (MP4) using Z0 from a 2D field solver. Monte Carlo: Z0 spread and yield over typical manufacturing tolerances. Plane slot: 2D plane-pair FDTD and DC current spreading around a slot in the reference plane. All local and free. Model limits are stated in the plugin: the simulations are simplified and qualitative, with no stub, via or crosstalk model yet, and they do not replace a 3D full-wave solver such as openEMS. UI languages: English (default), Deutsch, \u4e2d\u6587.",
+            "identifier": "com.gitlab.egloff-studio.z0-wavelab",
+            "license": "GPL-3.0",
+            "maintainer": {
+                "contact": {
+                    "web": "https://gitlab.com/egloff-studio"
+                },
+                "name": "Egloff Studio"
+            },
+            "name": "Z0 Wavelab",
+            "resources": {
+                "homepage": "https://gitlab.com/egloff-studio/z0-wavelab",
+                "issues": "https://gitlab.com/egloff-studio/z0-wavelab/-/issues",
+                "repository": "https://gitlab.com/egloff-studio/z0-wavelab.git"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "705da3ad7c0018b4bc51e62bdb66fb61b8d1669d252bfca1c96e906cddf2cf64",
+                    "download_size": 54184,
+                    "download_url": "https://gitlab.com/api/v4/projects/87773807/packages/generic/z0-wavelab/0.4.0/z0-wavelab-0.4.0.zip",
+                    "install_size": 134341,
+                    "kicad_version": "10.0",
+                    "runtime": "ipc",
+                    "status": "stable",
+                    "version": "0.4.0"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v2",
+            "author": {
+                "contact": {
+                    "web": "https://gitlab.com/egloff-studio"
+                },
+                "name": "Egloff Studio"
+            },
+            "description": "Local 2D field solver: read the stackup, solve track width and gap for a target impedance (single-ended and differential), write net classes and design rules, check routed tracks. UI: English, Deutsch, \u4e2d\u6587.",
+            "description_full": "A KiCad 10 plugin (IPC API) that takes the board stackup and a target impedance and computes the track geometry with a real 2D field solver (Laplace equation, Gauss integral). Everything runs locally and is free. Results: track width for Z0, and width and gap for Zdiff, per copper layer. They are written into net classes (these steer the router) and optionally as custom design rules (.kicad_dru) for DRC. It also copies a table for the KiCad Tuning Profile dialog and checks already routed tracks against the target. Stackups can be edited and saved; fab presets come from published stackups. UI languages: English (default), Deutsch, \u4e2d\u6587. Accuracy is typically within a few percent against reference cases and is not a substitute for the fab's own impedance report. The KiCad API cannot write the stackup or tuning profile geometry, so those steps stay manual.",
+            "identifier": "com.gitlab.egloff-studio.z0-field-solver",
+            "license": "GPL-3.0",
+            "maintainer": {
+                "contact": {
+                    "web": "https://gitlab.com/egloff-studio"
+                },
+                "name": "Egloff Studio"
+            },
+            "name": "Z0 Field Solver",
+            "resources": {
+                "homepage": "https://gitlab.com/egloff-studio/z0-field-solver",
+                "issues": "https://gitlab.com/egloff-studio/z0-field-solver/-/issues",
+                "repository": "https://gitlab.com/egloff-studio/z0-field-solver.git"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "c3a96b81593a42097dbe9e2a2e5a34f9119fa549ac9948977eaf6188341e12cb",
+                    "download_size": 59400,
+                    "download_url": "https://gitlab.com/api/v4/projects/87773790/packages/generic/z0-field-solver/0.3.0/z0-field-solver-0.3.0.zip",
+                    "install_size": 169797,
+                    "kicad_version": "10.0",
+                    "runtime": "ipc",
+                    "status": "stable",
+                    "version": "0.3.0"
+                }
+            ]
         }
     ]
 }
