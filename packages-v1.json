@@ -5623,6 +5623,16 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "7a95b96751f4dc2453b87ccd2abbaf36672f96ed7005cfdfe72ca40eaf460c36",
+                    "download_size": 52668,
+                    "download_url": "https://github.com/ozzysv/ViaFence/releases/download/1.1.0/via_fence_v.1.1.0.zip",
+                    "install_size": 108249,
+                    "kicad_version": "9.0",
+                    "kicad_version_max": "10.0",
+                    "status": "stable",
+                    "version": "1.1.0"
+                },
+                {
                     "download_sha256": "46a112949c2ae595ff343f4a4338a4672199831988f39e7f04c6aaa7cd6d5501",
                     "download_size": 55717,
                     "download_url": "https://github.com/ozzysv/ViaFence/releases/download/1.0.3/via_fence_1.0.3.zip",
