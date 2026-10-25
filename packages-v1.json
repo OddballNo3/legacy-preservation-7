@@ -5896,6 +5896,21 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "0a1bc62d0650deca9ab27d5fd04dfc0ac78931cce07976da7027db0c777d8eed",
+                    "download_size": 15620390,
+                    "download_url": "https://github.com/drandyhaas/KiCadRoutingTools/releases/download/v0.23.7/KiCadRoutingTools-0.23.7.zip",
+                    "install_size": 33384061,
+                    "kicad_version": "9.0",
+                    "platforms": [
+                        "linux",
+                        "macos",
+                        "windows"
+                    ],
+                    "runtime": "swig",
+                    "status": "testing",
+                    "version": "0.23.7"
+                },
+                {
                     "download_sha256": "69f8c442fbe06468231d495a3f9db84d10123a7d6748e57919aa87d0811bfb81",
                     "download_size": 7980582,
                     "download_url": "https://github.com/drandyhaas/KiCadRoutingTools/releases/download/v0.22.1/KiCadRoutingTools-0.22.1.zip",
@@ -6912,6 +6927,16 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "79b33ba3f13e9dd2c1717070662d25d27ad35a0cc6aa06869e6fe4b898ee6221",
+                    "download_size": 27952,
+                    "download_url": "https://github.com/lou270/pinout-image-generator/releases/download/v1.4.0/com.github.lou270.pinout-image-generator.zip",
+                    "install_size": 89425,
+                    "kicad_version": "10.0",
+                    "runtime": "swig",
+                    "status": "stable",
+                    "version": "1.4.0"
+                },
+                {
                     "download_sha256": "e08b6597d3c0904b73ed1fdac4552082eae866396e558883f96bbbaf646010d6",
                     "download_size": 26517,
                     "download_url": "https://github.com/lou270/pinout-image-generator/releases/download/v1.3.0/com.github.lou270.pinout-image-generator.zip",
@@ -7238,6 +7263,53 @@
                     "runtime": "ipc",
                     "status": "stable",
                     "version": "0.3.0"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "web": "https://www.tiggyengineering.com"
+                },
+                "name": "Mike Gaylor, Tiggy Engineering"
+            },
+            "description": "Autoroute the open board: exact-geometry (shape) or grid engine, any number of copper layers.",
+            "description_full": "Tracklayer routes the unrouted nets of the open board and adds the tracks and vias as one undoable change, then refills the zones. The shape engine works on exact geometry: every obstacle is grown by the clearance plus half the track width and tracks run corner to corner, so clearances are met exactly and tight escapes from fine-pitch pads just work. The grid engine gives classic 45-degree tracks. Net classes, locked and hand-routed copper, keep-outs and pours are respected. Any number of copper layers with through vias.\n\nTools > External Plugins > Tracklayer autoroute. Pure Python, needs nothing beyond KiCad.\n\nMade by Tiggy Engineering (www.tiggyengineering.com). Free and open source; if it saves you an evening, have a look at what we make, or buy us a beer.",
+            "identifier": "com.github.michaelgaylor.tracklayer",
+            "license": "MIT",
+            "maintainer": {
+                "contact": {
+                    "web": "https://www.tiggyengineering.com"
+                },
+                "name": "Mike Gaylor, Tiggy Engineering"
+            },
+            "name": "Tracklayer autorouter",
+            "resources": {
+                "Issues": "https://github.com/MichaelGaylor/Tracklayer/issues",
+                "Tiggy Engineering": "https://www.tiggyengineering.com",
+                "homepage": "https://github.com/MichaelGaylor/Tracklayer"
+            },
+            "tags": [
+                "routing",
+                "autorouter",
+                "pcb"
+            ],
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "088934e73c9260ebca0692ee63246ed9e73951714a491864601432536f8da970",
+                    "download_size": 43582,
+                    "download_url": "https://github.com/MichaelGaylor/Tracklayer/releases/download/v0.1.0/tracklayer-pcm-0.1.0.zip",
+                    "install_size": 134406,
+                    "kicad_version": "8.0",
+                    "platforms": [
+                        "windows",
+                        "macos",
+                        "linux"
+                    ],
+                    "status": "testing",
+                    "version": "0.1.0"
                 }
             ]
         }
