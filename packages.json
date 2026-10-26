@@ -5506,8 +5506,8 @@
                 "name": "gerber2png"
             },
             "category": "fab",
-            "description": "Export Gerber, IPC netlist, BOM, and pick-and-place files, then open Gerber2Png in one click.",
-            "description_full": "This plugin exports manufacturing files from the active KiCad PCB project and opens Gerber2Png web app for upload and preview.\n\nGenerated files:\n1. Gerber production files\n2. IPC-356 netlist\n3. BOM (including designator, quantity, MPN/part number, and package/footprint fields when available)\n4. Pick-and-place (component position) file\n\nUse this plugin to quickly prepare fabrication and assembly data with a consistent output format.",
+            "description": "Export Gerber and drill files (plus optional netlist, BOM and pick-and-place), then open Gerber2Png in one click.",
+            "description_full": "This plugin exports manufacturing files from the active KiCad PCB project and opens Gerber2Png web app for upload and preview.\n\nAlways generated:\n- Gerber production files and drill files\n\nOptional (choose in Tools > External Plugins > Gerber2Png Settings):\n- IPC-356 netlist\n- BOM (including designator, quantity, MPN/part number, and package/footprint fields when available)\n- Pick-and-place (component position) file\n\nUse this plugin to quickly prepare fabrication and assembly data with a consistent output format.\n\nThe plugin does not upload your files to any server: it hands the ZIP to the Gerber2Png page open in your browser through a temporary local server (127.0.0.1) that shuts down after a single download.",
             "identifier": "com.github.fablabkerala.gerber2png-plugin-for-kicad",
             "license": "MIT",
             "maintainer": {
@@ -5518,10 +5518,19 @@
             },
             "name": "gerber2png Plug-in for KiCad",
             "resources": {
-                "homepage": "https://github.com/fabalabkerala/Gerber2Png-Plug-in-for-Kicad"
+                "homepage": "https://github.com/fablabkerala/Gerber2Png-Plug-in-for-Kicad"
             },
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "c21f5a748b7e02df1765e7976ee9b1d642922839e301dca9ba84ffd1065f091d",
+                    "download_size": 18239,
+                    "download_url": "https://github.com/fablabkerala/Gerber2Png-Plug-in-for-Kicad/releases/download/v1.1.0/KiCadToGerber2Png_v1.1.0.zip",
+                    "install_size": 38288,
+                    "kicad_version": "6.00",
+                    "status": "stable",
+                    "version": "1.1.0"
+                },
                 {
                     "download_sha256": "72c91093392590e1296401607070c88e52e82e240ccf3440a72199795484a390",
                     "download_size": 15141,
@@ -7267,7 +7276,7 @@
             ]
         },
         {
-            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "$schema": "https://go.kicad.org/pcm/schemas/v2",
             "author": {
                 "contact": {
                     "web": "https://www.tiggyengineering.com"
@@ -7275,7 +7284,7 @@
                 "name": "Mike Gaylor, Tiggy Engineering"
             },
             "description": "Autoroute the open board: exact-geometry (shape) or grid engine, any number of copper layers.",
-            "description_full": "Tracklayer routes the unrouted nets of the open board and adds the tracks and vias as one undoable change, then refills the zones. The shape engine works on exact geometry: every obstacle is grown by the clearance plus half the track width and tracks run corner to corner, so clearances are met exactly and tight escapes from fine-pitch pads just work. The grid engine gives classic 45-degree tracks. Net classes, locked and hand-routed copper, keep-outs and pours are respected. Any number of copper layers with through vias.\n\nTools > External Plugins > Tracklayer autoroute. Pure Python, needs nothing beyond KiCad.\n\nMade by Tiggy Engineering (www.tiggyengineering.com). Free and open source; if it saves you an evening, have a look at what we make, or buy us a beer.",
+            "description_full": "Tracklayer routes the unrouted nets of the open board and adds the tracks and vias as one undoable change, then refills the zones. The shape engine works on exact geometry: every obstacle is grown by the clearance plus half the track width and tracks run corner to corner, so clearances are met exactly and tight escapes from fine-pitch pads just work. The grid engine gives classic 45-degree tracks. Net classes, locked and hand-routed copper, keep-outs and pours are respected. Any number of copper layers with through vias.\n\nTools > External Plugins > Tracklayer autoroute. Pure Python. Runs through the KiCad API: enable it once under Preferences > Plugins > Enable KiCad API.\n\nMade by Tiggy Engineering (www.tiggyengineering.com). Free and open source; if it saves you an evening, have a look at what we make, or buy us a beer.",
             "identifier": "com.github.michaelgaylor.tracklayer",
             "license": "MIT",
             "maintainer": {
@@ -7298,6 +7307,21 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "ca4f8d5ed6d87919b0c6dd7b107f50e714cf3cdd509e475bca8c65b4c82705a5",
+                    "download_size": 45864,
+                    "download_url": "https://github.com/MichaelGaylor/Tracklayer/releases/download/v0.2.1/tracklayer-pcm-0.2.1.zip",
+                    "install_size": 142918,
+                    "kicad_version": "9.0",
+                    "platforms": [
+                        "windows",
+                        "macos",
+                        "linux"
+                    ],
+                    "runtime": "ipc",
+                    "status": "testing",
+                    "version": "0.2.1"
+                },
+                {
                     "download_sha256": "088934e73c9260ebca0692ee63246ed9e73951714a491864601432536f8da970",
                     "download_size": 43582,
                     "download_url": "https://github.com/MichaelGaylor/Tracklayer/releases/download/v0.1.0/tracklayer-pcm-0.1.0.zip",
@@ -7308,8 +7332,52 @@
                         "macos",
                         "linux"
                     ],
+                    "runtime": "swig",
                     "status": "testing",
                     "version": "0.1.0"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v2",
+            "author": {
+                "contact": {
+                    "web": "https://github.com/SamuelCicuitStudio/traceforge-kicad"
+                },
+                "name": "Samuel Circuit Studio"
+            },
+            "description": "Signal paths, trace cleanup, via stitching, RF fencing and BGA fanout in KiCad PCB Editor",
+            "description_full": "TraceForge combines signal path timing and highlighting, trace cleanup, managed via stitching, RF via fencing, and BGA fanout in one PCB Editor panel. It reads the live board through KiCad 10's pcbnew Python bindings, including unsaved routing. The BGA escape tool previews routes before applying them. Supports Windows and KiCad 10 only. See the project homepage for documentation and known limits.",
+            "identifier": "com.github.samuelcicuitstudio.traceforge-kicad",
+            "license": "MIT",
+            "name": "TraceForge",
+            "resources": {
+                "bugtracker": "https://github.com/SamuelCicuitStudio/traceforge-kicad/issues",
+                "documentation": "https://github.com/SamuelCicuitStudio/traceforge-kicad#readme",
+                "homepage": "https://github.com/SamuelCicuitStudio/traceforge-kicad"
+            },
+            "tags": [
+                "pcb",
+                "routing",
+                "signal-integrity",
+                "via-stitching",
+                "bga-fanout"
+            ],
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "6719d17fa78d916f2148e34337fde26af84660162de5a73789356dc87bbab78a",
+                    "download_size": 141574,
+                    "download_url": "https://github.com/SamuelCicuitStudio/traceforge-kicad/releases/download/v0.11.0/TraceForge-0.11.0-KiCad10-PCM.zip",
+                    "install_size": 369644,
+                    "kicad_version": "10.0",
+                    "kicad_version_max": "10.0",
+                    "platforms": [
+                        "windows"
+                    ],
+                    "runtime": "swig",
+                    "status": "testing",
+                    "version": "0.11.0"
                 }
             ]
         }
