@@ -7103,7 +7103,7 @@
                 "name": "Mehmet Emin Yaman"
             },
             "description": "Copy repeated-circuit placement and project-local footprint edits with explicit PCB selection. English and Turkish UI.",
-            "description_full": "Layout Clone has separate Placement and Footprint Edits tabs. Copy anchor-relative placements or project-local pad geometry and footprint graphics to explicitly selected PCB targets. Placement matching supports mixed front/back groups and opposite-side anchors. Each placement target takes its matched source's board side, with a geometry reflection and layer conversion when needed. Preserve target identity, schematic linkage and pad nets. Includes previews, opt-in similarity suggestions, English/Turkish UI and native undo. Pad edits require matching unique numbered pads and unambiguous paste apertures; graphics-only edits preserve pads without matching them; Footprint Edits preserves target placement and board side, and automatically replaces target 3D models with the complete source model list, including paths, scale, rotation, offset, visibility and opacity. No library or schematic changes; no auto-save. Windows / KiCad 10.0 testing release. Close other PCB and schematic editors before applying. See the bundled usage notes.",
+            "description_full": "Layout Clone has separate Placement and Footprint Edits tabs. Copy anchor-relative placements to explicitly selected PCB targets using connectivity matching, or explicitly choose Placement only for groups with different wiring. Placement only matches type, value, footprint and pad numbers without claiming electrical equivalence; it preserves target pad nets and never infers terminal swaps from nets. Padless logos, text and graphics are excluded from the component model, while duplicate references on pad-bearing components remain blocked. Placement supports mixed front/back groups. Footprint Edits copies project-local pad geometry, graphics and complete 3D model settings while preserving target position, angle, side, identity, schematic linkage and pad nets. Includes explicit previews, ambiguous-part choices, English/Turkish UI and native undo. No library or schematic changes; no auto-save. Windows / KiCad 10.0 testing release. Close other PCB and schematic editors before applying. See the bundled usage notes.",
             "identifier": "com.github.mey-26.kicad-layout-clone",
             "license": "MIT",
             "name": "Layout Clone",
@@ -7119,6 +7119,20 @@
             ],
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "6b6c9c64235e0bc7f9f64aec8d743f9728a45f685219e25f5f0a257368091c34",
+                    "download_size": 71930,
+                    "download_url": "https://github.com/MEY-26/kicad-layout-clone/releases/download/v0.3.6/Layout_Clone-0.3.6-pcm.zip",
+                    "install_size": 206010,
+                    "kicad_version": "10.0",
+                    "kicad_version_max": "10.0",
+                    "platforms": [
+                        "windows"
+                    ],
+                    "runtime": "ipc",
+                    "status": "testing",
+                    "version": "0.3.6"
+                },
                 {
                     "download_sha256": "53918e901a16413650f06f85a3c8f92495dec617494093518843c19cce7de74f",
                     "download_size": 69780,
@@ -7340,7 +7354,7 @@
                 "name": "Mike Gaylor, Tiggy Engineering"
             },
             "description": "Autoroute the open board: exact-geometry (shape) or grid engine, any number of copper layers.",
-            "description_full": "Tracklayer routes the unrouted nets of the open board and adds the tracks and vias as one undoable change, then refills the zones. The shape engine works on exact geometry: every obstacle is grown by the clearance plus half the track width and tracks run corner to corner, so clearances are met exactly and tight escapes from fine-pitch pads just work. The grid engine gives classic 45-degree tracks. Net classes, locked and hand-routed copper, keep-outs and pours are respected. Any number of copper layers with through vias.\n\nTools > External Plugins > Tracklayer autoroute. Pure Python. Runs through the KiCad API: enable it once under Preferences > Plugins > Enable KiCad API.\n\nMade by Tiggy Engineering (www.tiggyengineering.com). Free and open source; if it saves you an evening, have a look at what we make, or buy us a beer.",
+            "description_full": "Tracklayer routes the unrouted nets of the open board and adds the tracks and vias as one undoable change, then refills the zones. The shape engine works on exact geometry: every obstacle is grown by the clearance plus half the track width and tracks run corner to corner, so clearances are met exactly and tight escapes from fine-pitch pads just work. The grid engine gives classic 45-degree tracks. Net classes, locked and hand-routed copper, keep-outs and pours are respected. Any number of copper layers with through vias.\n\nTools > External Plugins > Tracklayer autoroute. Pure Python. Runs through the KiCad API: enable it once under Preferences > Plugins > Enable KiCad API.\n\nMade by Tiggy Engineering (www.tiggyengineering.com). Free and open source; if it saves you an evening, have a look at what we make, or buy us a beer through GitHub Sponsors: github.com/sponsors/MichaelGaylor",
             "identifier": "com.github.michaelgaylor.tracklayer",
             "license": "MIT",
             "maintainer": {
@@ -7352,6 +7366,7 @@
             "name": "Tracklayer autorouter",
             "resources": {
                 "Issues": "https://github.com/MichaelGaylor/Tracklayer/issues",
+                "Sponsor": "https://github.com/sponsors/MichaelGaylor",
                 "Tiggy Engineering": "https://www.tiggyengineering.com",
                 "homepage": "https://github.com/MichaelGaylor/Tracklayer"
             },
@@ -7362,6 +7377,96 @@
             ],
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "a512a4652586d053cc3fdad9f95dd40a6719da5fc264573fa73c64860a4b6440",
+                    "download_size": 54915,
+                    "download_url": "https://github.com/MichaelGaylor/Tracklayer/releases/download/v0.2.7/tracklayer-pcm-0.2.7.zip",
+                    "install_size": 169970,
+                    "kicad_version": "9.0",
+                    "platforms": [
+                        "windows",
+                        "macos",
+                        "linux"
+                    ],
+                    "runtime": "ipc",
+                    "status": "testing",
+                    "version": "0.2.7"
+                },
+                {
+                    "download_sha256": "2866c82b207b9a0a5e63f43148716afa4e41dae95c2e3a2ac80f9fc328287368",
+                    "download_size": 54517,
+                    "download_url": "https://github.com/MichaelGaylor/Tracklayer/releases/download/v0.2.6/tracklayer-pcm-0.2.6.zip",
+                    "install_size": 168888,
+                    "kicad_version": "9.0",
+                    "platforms": [
+                        "windows",
+                        "macos",
+                        "linux"
+                    ],
+                    "runtime": "ipc",
+                    "status": "testing",
+                    "version": "0.2.6"
+                },
+                {
+                    "download_sha256": "656edc51fc2b15304ead4e8bb4ce3e8d7c7166cbf332c40cb8ec358b2f4af3e4",
+                    "download_size": 54102,
+                    "download_url": "https://github.com/MichaelGaylor/Tracklayer/releases/download/v0.2.5/tracklayer-pcm-0.2.5.zip",
+                    "install_size": 167211,
+                    "kicad_version": "9.0",
+                    "platforms": [
+                        "windows",
+                        "macos",
+                        "linux"
+                    ],
+                    "runtime": "ipc",
+                    "status": "testing",
+                    "version": "0.2.5"
+                },
+                {
+                    "download_sha256": "c00f4eda556452d77419987335cbcc760586d004b4fef92f4dec56a74cb46c85",
+                    "download_size": 52660,
+                    "download_url": "https://github.com/MichaelGaylor/Tracklayer/releases/download/v0.2.4/tracklayer-pcm-0.2.4.zip",
+                    "install_size": 161240,
+                    "kicad_version": "9.0",
+                    "platforms": [
+                        "windows",
+                        "macos",
+                        "linux"
+                    ],
+                    "runtime": "ipc",
+                    "status": "testing",
+                    "version": "0.2.4"
+                },
+                {
+                    "download_sha256": "cbb57c56f2d1f88a60b32d3ce952e5babee13bf2e314658f58ac8ffb71a5071c",
+                    "download_size": 52332,
+                    "download_url": "https://github.com/MichaelGaylor/Tracklayer/releases/download/v0.2.3/tracklayer-pcm-0.2.3.zip",
+                    "install_size": 159960,
+                    "kicad_version": "9.0",
+                    "platforms": [
+                        "windows",
+                        "macos",
+                        "linux"
+                    ],
+                    "runtime": "ipc",
+                    "status": "testing",
+                    "version": "0.2.3"
+                },
+                {
+                    "download_sha256": "fdf3be6d363fb25ed98a292c3b135275da6231815f61c4ac2236b1d2f1558cb2",
+                    "download_size": 47329,
+                    "download_url": "https://github.com/MichaelGaylor/Tracklayer/releases/download/v0.2.2/tracklayer-pcm-0.2.2.zip",
+                    "install_size": 145904,
+                    "kicad_version": "9.0",
+                    "platforms": [
+                        "windows",
+                        "macos",
+                        "linux"
+                    ],
+                    "runtime": "ipc",
+                    "status": "testing",
+                    "version": "0.2.2"
+                },
                 {
                     "download_sha256": "ca4f8d5ed6d87919b0c6dd7b107f50e714cf3cdd509e475bca8c65b4c82705a5",
                     "download_size": 45864,
@@ -7402,8 +7507,8 @@
                 },
                 "name": "Samuel Circuit Studio"
             },
-            "description": "Signal paths, trace cleanup, via stitching, RF fencing and BGA fanout in KiCad PCB Editor",
-            "description_full": "TraceForge combines signal path timing and highlighting, trace cleanup, managed via stitching, RF via fencing, and BGA fanout in one PCB Editor panel. It reads the live board through KiCad 10's pcbnew Python bindings, including unsaved routing. The BGA escape tool previews routes before applying them. Supports Windows and KiCad 10 only. See the project homepage for documentation and known limits.",
+            "description": "Signal paths, via stitching, BGA fanout and live PCB visualization in KiCad PCB Editor",
+            "description_full": "TraceForge combines signal path timing, trace cleanup, rounded track corners, via stitching, via array placement, RF via fencing, BGA fanout and live net visualization in one PCB Editor panel. Via Tools groups stitching, fencing and arrays. Trace Tools groups cleanup, teardrops and radius-based corner rounding with selective restore. Visualization sets per-group and per-net colors and filters the ratsnest by selected components. It reads the live board through KiCad 10's pcbnew Python bindings. Supports Windows and KiCad 10 only. See the project homepage for documentation and known limits.",
             "identifier": "com.github.samuelcicuitstudio.traceforge-kicad",
             "license": "MIT",
             "name": "TraceForge",
@@ -7421,6 +7526,20 @@
             ],
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "61bbd920b6ea4613e5cccf00c25619de07b1b523dd87f3c893059d66213d19dc",
+                    "download_size": 180570,
+                    "download_url": "https://github.com/SamuelCicuitStudio/traceforge-kicad/releases/download/v0.12.1/TraceForge-0.12.1-KiCad10-PCM.zip",
+                    "install_size": 501601,
+                    "kicad_version": "10.0",
+                    "kicad_version_max": "10.0",
+                    "platforms": [
+                        "windows"
+                    ],
+                    "runtime": "swig",
+                    "status": "stable",
+                    "version": "0.12.1"
+                },
                 {
                     "download_sha256": "f2d84a7b68f6b3c7f998dc229c1bac3eec79fa0edbe310199bf998a71c9474e7",
                     "download_size": 146125,
@@ -7522,6 +7641,483 @@
                     "runtime": "swig",
                     "status": "testing",
                     "version": "2.0.0"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v2",
+            "author": {
+                "contact": {
+                    "web": "https://github.com/Ahmed-mek/KiSidian"
+                },
+                "name": "Ahmed Mikatonik"
+            },
+            "description": "Obsidian-style notes inside KiCad",
+            "description_full": "KiSidian is a KiCad plugin for writing and organizing engineering notes directly inside PCB projects. It features a split-pane Markdown editor with live preview, dark mode, and project-relative storage.",
+            "identifier": "com.ahmedmikatonik.kisidian",
+            "license": "Apache-2.0",
+            "maintainer": {
+                "contact": {
+                    "web": "https://github.com/Ahmed-mek/KiSidian"
+                },
+                "name": "Ahmed Mikatonik"
+            },
+            "name": "KiSidian",
+            "resources": {
+                "homepage": "https://github.com/Ahmed-mek/KiSidian",
+                "repository": "https://github.com/Ahmed-mek/KiSidian"
+            },
+            "tags": [
+                "notes",
+                "documentation",
+                "markdown",
+                "obsidian",
+                "pcb"
+            ],
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "59380b2f5a618dc0ed1751ffaa77fd2519cfd841701959a45ad6ed3f0ed95b39",
+                    "download_size": 141340,
+                    "download_url": "https://github.com/Ahmed-mek/KiSidian/releases/download/v1.2.0/KiSidian-1.2.0-pcm.zip",
+                    "install_size": 389991,
+                    "kicad_version": "8.0",
+                    "status": "stable",
+                    "version": "1.2.0"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "web": "https://lwtech.org/"
+                },
+                "name": "Wattlet AS (lwtech)"
+            },
+            "description": "Compute the VSWR, efficiency and gain of a PCB antenna.",
+            "description_full": "LW Antenna Check computes the VSWR of the antenna on the open KiCad board and, with the Accurate speed, computes its efficiency and gain. It uses the LW RF Studio, which needs to be installed on the same PC. The VSWR, efficiency and gain computations are free. Full analysis (Smith chart, 3D pattern, currents, matching, import) is in LW RF Studio. Download LW RF Studio: https://lwtech.org/#download",
+            "identifier": "org.lwtech.lw-antenna-check",
+            "license": "GPL-3.0",
+            "maintainer": {
+                "contact": {
+                    "web": "https://lwtech.org/contact"
+                },
+                "name": "Wattlet AS (lw tech)"
+            },
+            "name": "LW Antenna Check",
+            "resources": {
+                "LW RF Studio download": "https://lwtech.org/#download",
+                "homepage": "https://lwtech.org/kicad-plugin"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "80913a08671b5ef71f339cc2ac61e8e6aeb78896ed83914261cba483f79530d4",
+                    "download_size": 29424,
+                    "download_url": "https://lwtech.org/downloads/lw_antenna_check-pcm.zip",
+                    "install_size": 81249,
+                    "kicad_version": "7.0",
+                    "status": "stable",
+                    "version": "1.0.0"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "web": "https://github.com/F-Blaze"
+                },
+                "name": "F-Blaze"
+            },
+            "description": "Check your board for small mistakes before you order it: mismatched part numbers, out-of-stock JLCPCB parts, LEDs with no resistor. Free, offline.",
+            "description_full": "Catch small PCB mistakes before you order.\n\nClick Check design and in about a second you get a short list of things to double-check, each with the reason and a suggested fix:\n- part numbers that don't match the part's value or size (with the optional JLCPCB parts list)\n- parts out of stock at JLCPCB (optional live lookup)\n- the same value written two ways\n- an LED with no resistor, I2C pull-up problems, labels that should connect but don't\n\nOn one open-source board it found 48 capacitors labelled \"10u\" that all had the part number of a 1 \u00b5F part.\n\nIt only reads your board. No account, no API key, no internet needed for the check.\n\nHow much to trust it: it's a first pass, not a full design review. On 12 boards it had never seen, 44% of its warnings were judged correct (by AI reviewers, not human engineers). Treat findings as things to double-check.\n\nAlso included: a router for small boards. The route is shown as a preview, KiCad's DRC checks it, and one Undo reverts it. One track width for all nets; no differential pairs or length matching.\n\nAlpha. KiCad 10, tested on Windows only. MIT licence.\n\nSetup: during the install KiCad asks to enable the KiCad API; click Yes. The first start installs about 300 MB of Python packages (about 4 minutes in our test), then the VelaTrace button appears.",
+            "identifier": "com.github.f-blaze.velatrace",
+            "license": "MIT",
+            "name": "VelaTrace",
+            "resources": {
+                "github": "https://github.com/F-Blaze/VelaTrace",
+                "homepage": "https://github.com/F-Blaze/VelaTrace"
+            },
+            "tags": [
+                "pre-order-check",
+                "bom",
+                "jlcpcb",
+                "drc",
+                "routing"
+            ],
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "7336bc11c8a656f357b24e7d1e3883b4dc641d391d5c59b5b658a20114a834ca",
+                    "download_size": 304102,
+                    "download_url": "https://github.com/F-Blaze/VelaTrace/releases/download/v0.1.0-alpha.2/VelaTrace-v0.1.0-alpha.2-pcm.zip",
+                    "install_size": 921852,
+                    "kicad_version": "10.0",
+                    "platforms": [
+                        "windows"
+                    ],
+                    "runtime": "ipc",
+                    "status": "testing",
+                    "version": "0.1.0"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "github": "https://github.com/z2labs/eagle-exhumer"
+                },
+                "name": "Z2Labs"
+            },
+            "description": "One-click Eagle (.sch/.brd) to KiCad 10 import with KiCad's own importer, automatic repair and strict QC against the Eagle source and Gerbers.",
+            "description_full": "Eagle Exhumer brings old Autodesk EAGLE designs (6.x-9.x XML .sch/.brd, and binary 4.x/5.x files through a built-in converter) into KiCad 10.\n\nOne click: pick the Eagle .sch or .brd, and KiCad's own EAGLE importer runs first. Eagle Exhumer then repairs automatically what the import leaves broken, from defects found on real boards: power nets, Eagle 'nc' pins, lost net names, package copper polygons and printed jumpers (net ties), NPTH rings, via restring, net classes and the Eagle clearance matrix, milling, board outlines drawn inside packages, copper layer count, and more.\n\nEvery conversion ends with a strong quality control against the Eagle source and the Eagle manufacturing Gerbers, with a strict PASS / FAIL verdict, a Markdown report and 3D renders.\n\nNothing is deleted without your approval: every proposed removal is shown with a before/after picture and applied only if you tick it.\n\nWindows: one-click import of a new design. All platforms: fix + check of an already imported project (Linux/macOS: experimental).\n\nNot affiliated with or endorsed by Autodesk. EAGLE is a trademark of Autodesk, Inc.",
+            "identifier": "com.github.z2labs.eagle-exhumer",
+            "license": "GPL-3.0",
+            "maintainer": {
+                "contact": {
+                    "github": "https://github.com/z2labs/eagle-exhumer"
+                },
+                "name": "Z2Labs"
+            },
+            "name": "Eagle Exhumer",
+            "resources": {
+                "demo video": "https://youtu.be/AspPm9ZAAWU",
+                "homepage": "https://github.com/z2labs/eagle-exhumer",
+                "issues": "https://github.com/z2labs/eagle-exhumer/issues"
+            },
+            "tags": [
+                "eagle",
+                "import",
+                "converter",
+                "quality-control",
+                "migration"
+            ],
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "49522f3434c147ae283343e4f9a2a36fe9cbfbf89634b1c7c80adcd6b7258dc5",
+                    "download_size": 239555,
+                    "download_url": "https://github.com/z2labs/eagle-exhumer/releases/download/v0.9.21/eagle-exhumer-0.9.21-pcm.zip",
+                    "install_size": 760234,
+                    "kicad_version": "10.0",
+                    "status": "testing",
+                    "version": "0.9.21"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v2",
+            "author": {
+                "contact": {
+                    "web": "https://github.com/MEY-26"
+                },
+                "name": "Mehmet Emin Yaman"
+            },
+            "description": "Interactive multilayer DC current, voltage-drop and estimated board-temperature maps. Local KiCad 10 analysis.",
+            "description_full": "A free local analysis plugin for KiCad 10. Click pads or copper in a saved PCB view to define voltage sources, current loads and component heat. Includes filled copper zones, tracks, pads, via spans, multilayer DC distribution and coupled steady-state board temperature estimates. Inspect temperature, current density and voltage-drop overlays by layer and net without changing the coupled model. Includes English/Turkish UI, grouped contacts, visibility controls, saved scenarios, generic material settings and isolated read-only analysis snapshots. NumPy and wxPython must already be available in the tested Windows KiCad installation. No account, network access, subscription or downloaded solver is used. Engineering prototype: requires mesh-refinement checks and independent measurements. Does not model semiconductor junction temperature, switching losses automatically, airflow CFD, radiation, heatsinks or thermal-interface materials. Not a certified ampacity calculator. Windows / KiCad 10.0 SWIG testing release.",
+            "identifier": "com.github.mey-26.pcb-heatmap",
+            "license": "MIT",
+            "name": "PCB Heatmap",
+            "resources": {
+                "homepage": "https://github.com/MEY-26/pcb-heatmap",
+                "issues": "https://github.com/MEY-26/pcb-heatmap/issues"
+            },
+            "tags": [
+                "thermal",
+                "power-integrity",
+                "dc",
+                "heatmap"
+            ],
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "665ae64d0933888f35a984c7631583bce6775f847fcc3ad4f1b84aba260d82fc",
+                    "download_size": 124800,
+                    "download_url": "https://github.com/MEY-26/pcb-heatmap/releases/download/v0.3.4/PCB_Heatmap-0.3.4-pcm.zip",
+                    "install_size": 397198,
+                    "kicad_version": "10.0",
+                    "kicad_version_max": "10.0",
+                    "platforms": [
+                        "windows"
+                    ],
+                    "runtime": "swig",
+                    "status": "testing",
+                    "version": "0.3.4"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "github": "https://github.com/black-ghost-off"
+                },
+                "name": "black-ghost-off"
+            },
+            "description": "Place WS2812 / SMD LEDs as a 2D grid inside a shape from an SVG, PNG or BMP image, with schematic, PCB and LED map export.",
+            "description_full": "AutoLED fills a shape taken from an SVG, PNG, BMP or JPG image with a 2D grid of LEDs such as WS2812B, WS2812B-2020, SK6812MINI, 0805, 0603 or 1206.\n\nThe image is converted to black and white with a configurable threshold, scaled by width, height, percent or DPI, and LEDs are placed with a configurable pitch, border offset and grid shift, optionally keeping the whole LED body inside the shape. A live preview (zoom and pan) shows LEDs, decoupling capacitors, connectors and the data chain.\n\nOutputs:\n- the LED map as JSON, TXT and a C/C++ header (mask, chain index, row/column tables)\n- a schematic: WS2812 daisy chain with decoupling caps and in/out connectors, or a row/column matrix for simple LEDs\n- footprints placed on the PCB with nets, in a group that can be regenerated\n- an optional board outline or cut line that follows the image shape (also exported as SVG and DXF)\n- optional autorouting with Freerouting (requires Java and the Freerouting jar, e.g. from the Freerouting plugin)\n\nChain order: rows or columns, zigzag, start corner, optional 180 degree rotation of LEDs on backward lines. Capacitor rotation / position and connector footprint, pin order, placement and side are configurable.",
+            "identifier": "com.github.black-ghost-off.autoled",
+            "license": "MIT",
+            "name": "AutoLED",
+            "resources": {
+                "Github": "https://github.com/black-ghost-off/AutoLED_kicad_plugin",
+                "Issues": "https://github.com/black-ghost-off/AutoLED_kicad_plugin/issues"
+            },
+            "tags": [
+                "led",
+                "ws2812",
+                "placement",
+                "image",
+                "schematic"
+            ],
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "4881f78bcfc262094c391d702e0f7fbd4461ad503a7fff2bab7d32a60b175c5a",
+                    "download_size": 42559,
+                    "download_url": "https://github.com/black-ghost-off/AutoLED_kicad_plugin/releases/download/v1.0.0/AutoLED-1.0.0.zip",
+                    "install_size": 118854,
+                    "kicad_version": "7.0",
+                    "kicad_version_max": "10.99",
+                    "runtime": "swig",
+                    "status": "stable",
+                    "version": "1.0.0"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v2",
+            "author": {
+                "contact": {
+                    "github": "https://github.com/riehlies"
+                },
+                "name": "David Riehl"
+            },
+            "description": "Signal and power integrity checks: opens the board in kisi's viewer in the browser.",
+            "description_full": "kisi checks signal and power integrity of a KiCad board: trace impedance per net class, high-speed channels against interface profiles (loss, eye, skew), vias, crosstalk, the regulator chain, DC voltage drop and PDN impedance.\n\nThe toolbar button opens the board of the PCB editor in kisi's viewer, a self-contained page that runs offline in the default browser. The board's <board>.kisi.json (values with sources that the board file lacks) is loaded with it, or created as an empty skeleton next to the board. The viewer's Prepare PCB page fills and saves it.\n\nThe plugin reads the saved board file; it never writes KiCad's files. Needs the KiCad API (Preferences > Plugins > Enable KiCad API); KiCad installs kicad-python on first start.",
+            "identifier": "com.github.riehlies.kisi",
+            "license": "GPL-3.0",
+            "name": "kisi \u2013 SI/PI checks",
+            "resources": {
+                "documentation": "https://github.com/riehlies/kisi/blob/main/docs/getting-started.md",
+                "homepage": "https://github.com/riehlies/kisi",
+                "issues": "https://github.com/riehlies/kisi/issues"
+            },
+            "tags": [
+                "signal-integrity",
+                "power-integrity",
+                "impedance",
+                "simulation",
+                "pcb"
+            ],
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "e53708ae8430426cce6c9e72c98f83f165c87aa69f709d8bddaa37d676069a8e",
+                    "download_size": 4386870,
+                    "download_url": "https://github.com/riehlies/kisi/releases/download/v0.3.1/kisi-kicad-0.3.1.zip",
+                    "install_size": 6210560,
+                    "kicad_version": "10.0",
+                    "runtime": "ipc",
+                    "status": "testing",
+                    "version": "0.3.1"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v2",
+            "author": {
+                "contact": {
+                    "email": "atuzlak@ethz.ch",
+                    "web": "https://people.ee.ethz.ch/~atuzlak/kicad-splitplane"
+                },
+                "name": "Aleksandar Tuzlak"
+            },
+            "description": "Split a power layer into one continuous zone per net",
+            "description_full": "On a board where several supplies share one inner power layer, kicad-splitplane computes exactly one continuous copper zone per net from the positions of its vias and through-hole pads, keeps foreign vias out of every zone and writes the zones into the open board as a single undo step. A preview shows the split before anything is written.",
+            "identifier": "ch.ethz.atuzlak.splitplane",
+            "license": "MIT",
+            "name": "kicad-splitplane",
+            "resources": {
+                "Bug Tracker": "https://github.com/atuzlak/kicad-splitplane/issues",
+                "Documentation": "https://people.ee.ethz.ch/~atuzlak/kicad-splitplane",
+                "Github": "https://github.com/atuzlak/kicad-splitplane"
+            },
+            "tags": [
+                "power",
+                "zone",
+                "plane",
+                "copper"
+            ],
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "5a9383f6b0e1e87088103242827e534db631bb486b6ca3344f52966f216a0b67",
+                    "download_size": 27326,
+                    "download_url": "https://github.com/atuzlak/kicad-splitplane/releases/download/v0.4.1/kicad-splitplane-0.4.1-pcm.zip",
+                    "install_size": 61720,
+                    "kicad_version": "9.0",
+                    "runtime": "ipc",
+                    "status": "stable",
+                    "version": "0.4.1"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v2",
+            "author": {
+                "contact": {
+                    "github": "https://github.com/drewsum"
+                },
+                "name": "Drew Maatman"
+            },
+            "description": "Power Integrity Simulator: DC drop, AC PDN impedance over frequency, and PSU coupled noise, with 3D visualization of the board's real copper.",
+            "description_full": "KiPI is a power integrity analyzer for KiCad boards.\n\nDC: IR drop, current density with flow arrows, via and pad currents, and copper temperature from Joule heating, shown in 3D on the board's real copper.\n\nAC: PDN impedance over frequency at each load, against its target impedance, with the board's planes, vias, decoupling capacitors (SPICE or S-parameter models) and VRMs.\n\nKiPI installs its Python dependencies (NumPy, SciPy, PySide6, PyVista and others, about 250 MB) into the plugin's environment the first time it starts. It also runs on its own, with a launcher, and imports boards from other layout tools.",
+            "identifier": "com.github.drewsum.kipi",
+            "license": "GPL-3.0",
+            "maintainer": {
+                "contact": {
+                    "github": "https://github.com/drewsum"
+                },
+                "name": "Drew Maatman"
+            },
+            "name": "KiPI",
+            "resources": {
+                "Bug Tracker": "https://github.com/drewsum/KiPI/issues",
+                "Changelog": "https://github.com/drewsum/KiPI/blob/main/docs/CHANGELOG.md",
+                "Homepage": "https://github.com/drewsum/KiPI"
+            },
+            "tags": [
+                "pcbnew",
+                "pcb",
+                "simulation",
+                "power-integrity",
+                "pdn",
+                "ir-drop",
+                "thermal",
+                "visualization"
+            ],
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "2f83e4ec088509c5c9e4e6d8dcfd5804c371de44761312182f8c37d643a22bfc",
+                    "download_size": 8474607,
+                    "download_url": "https://github.com/drewsum/KiPI/releases/download/v1.0.0/KiPI-v1.0.0-pcm.zip",
+                    "install_size": 10810528,
+                    "kicad_version": "9.0.3",
+                    "platforms": [
+                        "windows",
+                        "macos",
+                        "linux"
+                    ],
+                    "runtime": "ipc",
+                    "status": "stable",
+                    "version": "1.0.0"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "web": "https://github.com/Murali8051/Lioncircuits-PCB-Toolkit"
+                },
+                "name": "LionCircuits"
+            },
+            "description": "Generate Gerbers, drill files, BOM, position file, IPC-D-356 netlist, and interactive BOM in one click.",
+            "description_full": "LionCircuits adds a single toolbar button to the PCB Editor. Clicking it exports Gerbers and Excellon drill files (LionCircuits' fab-ready naming standard), a BOM for assembly, a BOM for components (supplier quote/procurement), a component position (CPL) file, an IPC-D-356 bare-board test netlist, and an interactive HTML BOM (using InteractiveHtmlBom if installed, otherwise a built-in fallback table). Gerbers and drill files are optionally zipped into a fab-ready package.",
+            "identifier": "com.github.Murali8051.Lioncircuits-PCB-Toolkit",
+            "license": "MIT",
+            "maintainer": {
+                "contact": {
+                    "web": "https://github.com/Murali8051/Lioncircuits-PCB-Toolkit"
+                },
+                "name": "LionCircuits"
+            },
+            "name": "LionCircuits Fabrication Export",
+            "resources": {
+                "homepage": "https://github.com/Murali8051/Lioncircuits-PCB-Toolkit"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "ebad5e76f4920000e115c11217d353acf306e9381e72f7ef6129a3390344eea2",
+                    "download_size": 29618,
+                    "download_url": "https://github.com/Murali8051/Lioncircuits-PCB-Toolkit/releases/download/v1.0.0/lioncircuits-kicad-1.0.0.zip",
+                    "install_size": 57990,
+                    "kicad_version": "7.0",
+                    "kicad_version_max": "9.99",
+                    "status": "stable",
+                    "version": "1.0.0"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v2",
+            "author": {
+                "contact": {
+                    "web": "https://github.com/z2labs"
+                },
+                "name": "Z2Labs"
+            },
+            "description": "DRC-first adaptive via stitching: grid plus gap-only refinement, power-plane protection, drafts to approve before placing.",
+            "description_full": "Adaptive via stitching for any net (GND by default). Named after the Italian pasta colander (colino): it perforates the ground planes like one, and keeps the RF in.\n\n- Classic stitching grid (default 200 mil), then refinement at half and quarter pitch only inside the gaps that are still uncovered.\n- Every candidate passes an exact geometry gate: zone fill on every layer, hole-to-hole, pads, keepouts, courtyards, clearance to foreign copper. Optional KiCad DRC after placing removes any offending new via.\n- Other-net planes (power pours) are detected; per plane you choose forbid (default), base grid only, or allow. The proposal image marks restricted planes and every via that would perforate one.\n- Drafts (A/B/C) with a coverage map and an empty-board benchmark are shown before anything is placed; placing is one Undo step and all new vias go into one group that can be removed with one click.\n- Connectivity rescue: the fewest vias that reconnect isolated copper islands of the net, preferring spots that perforate no plane.\n- mil or mm units.",
+            "identifier": "com.github.z2labs.z2viacolino",
+            "license": "MIT",
+            "name": "Z2 Via Colino",
+            "resources": {
+                "homepage": "https://github.com/z2labs/z2-via-colino",
+                "issues": "https://github.com/z2labs/z2-via-colino/issues"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "7deae7d6d7585db240b126398dbd02b8d1a15ea9980b0e1b818fe263812a6a95",
+                    "download_size": 29054,
+                    "download_url": "https://github.com/z2labs/z2-via-colino/releases/download/v0.4.0/z2viacolino-0.4.0-pcm.zip",
+                    "install_size": 79791,
+                    "kicad_version": "10.0",
+                    "runtime": "swig",
+                    "status": "stable",
+                    "version": "0.4.0"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v2",
+            "author": {
+                "contact": {
+                    "email": "yurineves2204@gmail.com"
+                },
+                "name": "Yuri Neves"
+            },
+            "description": "Fillets at the corners of T-junctions between tracks",
+            "description_full": "KiCad only adds a track-to-track teardrop where the width changes. This plugin fills the corners of every T-junction (same net and layer, away from pads and vias) with copper, one T-td zone per corner.",
+            "identifier": "com.github.yuri-ncs.t-junction-teardrops",
+            "license": "MIT",
+            "name": "T-Junction Teardrops",
+            "resources": {
+                "homepage": "https://github.com/yuri-ncs/t-junction-teardrops"
+            },
+            "tags": [
+                "pcb",
+                "routing",
+                "teardrops"
+            ],
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "2b8075a52d16e4fad349c2e450092e78eafc81e5e257e2f6283a9e3d9d06e5f9",
+                    "download_size": 20331,
+                    "download_url": "https://github.com/yuri-ncs/t-junction-teardrops/releases/download/v0.4.4/mt_teardrop_t-0.4.4.zip",
+                    "install_size": 54847,
+                    "kicad_version": "10.0",
+                    "runtime": "swig",
+                    "status": "stable",
+                    "version": "0.4.4"
                 }
             ]
         }
