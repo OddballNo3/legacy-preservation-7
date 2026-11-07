@@ -7507,8 +7507,8 @@
                 },
                 "name": "Samuel Circuit Studio"
             },
-            "description": "Signal paths, via stitching, BGA fanout and live PCB visualization in KiCad PCB Editor",
-            "description_full": "TraceForge combines signal path timing, trace cleanup, rounded track corners, via stitching, via array placement, RF via fencing, BGA fanout and live net visualization in one PCB Editor panel. Via Tools groups stitching, fencing and arrays. Trace Tools groups cleanup, teardrops and radius-based corner rounding with selective restore. Visualization sets per-group and per-net colors and filters the ratsnest by selected components. It reads the live board through KiCad 10's pcbnew Python bindings. Supports Windows and KiCad 10 only. See the project homepage for documentation and known limits.",
+            "description": "Signal paths, PCB tools and deterministic manufacturing packages for KiCad 10",
+            "description_full": "TraceForge combines signal path timing, trace cleanup, rounded track corners, exact-angle component rotation, via stitching, via array placement, RF via fencing, BGA fanout and live net visualization in one PCB Editor panel. The Manufacturing tab reviews saved projects, runs KiCad checks and builds PCBWay or PCBPower deliverable packages from verified choices. Toolbar and Tools menu shortcuts open its feature tabs directly. PCB editing reads the live board through KiCad 10's pcbnew bindings. Manufacturing export uses kicad-cli and a separate Python with openpyxl. Supports Windows and KiCad 10 only. See the project homepage for documentation and known limits.",
             "identifier": "com.github.samuelcicuitstudio.traceforge-kicad",
             "license": "MIT",
             "name": "TraceForge",
@@ -7526,6 +7526,20 @@
             ],
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "910e8936607e2bebd97bcfb5836ae9d5025b7b70a8d596189d5f61375ef5ebe8",
+                    "download_size": 243371,
+                    "download_url": "https://github.com/SamuelCicuitStudio/traceforge-kicad/releases/download/v0.12.8/TraceForge-0.12.8-KiCad10-PCM.zip",
+                    "install_size": 699228,
+                    "kicad_version": "10.0",
+                    "kicad_version_max": "10.0",
+                    "platforms": [
+                        "windows"
+                    ],
+                    "runtime": "swig",
+                    "status": "stable",
+                    "version": "0.12.8"
+                },
                 {
                     "download_sha256": "61bbd920b6ea4613e5cccf00c25619de07b1b523dd87f3c893059d66213d19dc",
                     "download_size": 180570,
@@ -7695,8 +7709,8 @@
                 },
                 "name": "Wattlet AS (lwtech)"
             },
-            "description": "Compute the VSWR, efficiency and gain of a PCB antenna.",
-            "description_full": "LW Antenna Check computes the VSWR of the antenna on the open KiCad board and, with the Accurate speed, computes its efficiency and gain. It uses the LW RF Studio, which needs to be installed on the same PC. The VSWR, efficiency and gain computations are free. Full analysis (Smith chart, 3D pattern, currents, matching, import) is in LW RF Studio. Download LW RF Studio: https://lwtech.org/#download",
+            "description": "Compute the VSWR, efficiency and gain of a PCB antenna. Needs LW RF Studio, a separate download.",
+            "description_full": "Before you use this plugin, download and install LW RF Studio on the same PC from https://lwtech.org/#download\n\nThe plugin does not work without it: it runs every computation with LW RF Studio and the openEMS solver that its setup installs.\n\nLW Antenna Check computes the VSWR of the antenna on the open KiCad board and, with the Accurate speed, its efficiency and gain. These computations are free. Full analysis (Smith chart, 3D pattern, currents, matching, import) is in LW RF Studio.",
             "identifier": "org.lwtech.lw-antenna-check",
             "license": "GPL-3.0",
             "maintainer": {
@@ -7712,6 +7726,15 @@
             },
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "a11bfacc5abad9902c109d5060d731881e4b864ad4312eded9d8ae09c52f8ae3",
+                    "download_size": 33563,
+                    "download_url": "https://lwtech.org/downloads/lw_antenna_check-pcm-1.2.6.zip",
+                    "install_size": 93348,
+                    "kicad_version": "7.0",
+                    "status": "stable",
+                    "version": "1.2.6"
+                },
                 {
                     "download_sha256": "80913a08671b5ef71f339cc2ac61e8e6aeb78896ed83914261cba483f79530d4",
                     "download_size": 29424,
@@ -8118,6 +8141,65 @@
                     "runtime": "swig",
                     "status": "stable",
                     "version": "0.4.4"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "github": "https://github.com/z2labs"
+                },
+                "name": "Zoltan Doczi (Z2Labs)"
+            },
+            "description": "EM simulation of PCBs in KiCad: ports, stackup, mesh preview, S-parameters, currents and voltages on the board (openEMS-based).",
+            "description_full": "Electromagnetic (FDTD) simulation of the open board from inside the PCB editor.\n\n- Ports as a + pad and its ground reference (connector GND pads, IC GND pins or the plane below), picked from the PCB editor selection and drawn as markers on a user layer (no DRC/ERC impact).\n- Fab stackup presets (JLCPCB 2-layer and 4-layer, own JSON).\n- Mesh preview on a user layer with cell count and run-time estimate.\n- Simulate: S-parameters (Touchstone), line impedance and effective permittivity, 3D viewer.\n- Fields of every run, scaled to 1 W: surface current maps with current lines and layer voltages with iso-voltage lines on the board; a 3D viewer with arrows, phase animation and E-field cut planes.\n- Two-pad R/L/C footprints are simulated as lumped elements.\n\nThe solver is the Z2 EMS engine (openEMS with a CUDA engine, conformal metal edges and a KiCad importer, GPL-3.0). It is a separate download of about 160 MB: on Windows the plugin offers to download and install it on first use (from github.com/z2labs/z2ems/releases, SHA-256 checked); on Linux and macOS it is built from source and the plugin is pointed to its folder.\n\nRequires KiCad 10 with the IPC API server enabled (Preferences > Plugins).",
+            "identifier": "com.github.z2labs.z2ems",
+            "license": "GPL-3.0",
+            "name": "Z2Labs EMS",
+            "resources": {
+                "Engine": "https://github.com/z2labs/z2ems",
+                "Issues": "https://github.com/z2labs/z2ems-kicad/issues",
+                "homepage": "https://github.com/z2labs/z2ems-kicad"
+            },
+            "tags": [
+                "simulation",
+                "rf",
+                "openems",
+                "fdtd",
+                "s-parameters"
+            ],
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "8662ec8f750f0d291db81cbc6f277ce44000957ce0934864b7249fa5fc45fdde",
+                    "download_size": 107311,
+                    "download_url": "https://github.com/z2labs/z2ems-kicad/releases/download/v0.3.0/z2ems-kicad-0.3.0-pcm.zip",
+                    "install_size": 268829,
+                    "kicad_version": "10.0",
+                    "platforms": [
+                        "windows",
+                        "linux",
+                        "macos"
+                    ],
+                    "runtime": "ipc",
+                    "status": "testing",
+                    "version": "0.3.0"
+                },
+                {
+                    "download_sha256": "8f088be343956de58662952308e2ca577366835fea12e27e6f2e676c803a2e54",
+                    "download_size": 100518,
+                    "download_url": "https://github.com/z2labs/z2ems-kicad/releases/download/v0.2.0/z2ems-kicad-0.2.0-pcm.zip",
+                    "install_size": 249281,
+                    "kicad_version": "10.0",
+                    "platforms": [
+                        "windows",
+                        "linux",
+                        "macos"
+                    ],
+                    "runtime": "ipc",
+                    "status": "testing",
+                    "version": "0.2.0"
                 }
             ]
         }
