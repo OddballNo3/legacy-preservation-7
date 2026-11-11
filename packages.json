@@ -8202,6 +8202,54 @@
                     "version": "0.2.0"
                 }
             ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "web": "https://github.com/InfernoEmbedded"
+                },
+                "name": "InfernoEmbedded"
+            },
+            "description": "Vulkan GPU + Multithreaded CPU Auto-Placer and Auto-Router for KiCad",
+            "description_full": "Vulcan's Trials combines schematic-aware Parallel Tempering Simulated Annealing auto-placement with a Vulkan GPU-accelerated, negotiated-congestion, dynamic-nudge multi-layer autorouter.",
+            "identifier": "com.infernoembedded.vulcans-trials",
+            "license": "GPL-3.0",
+            "maintainer": {
+                "contact": {
+                    "web": "https://github.com/InfernoEmbedded"
+                },
+                "name": "InfernoEmbedded"
+            },
+            "name": "Vulcan's Trials",
+            "resources": {
+                "homepage": "https://github.com/InfernoEmbedded/vulcans-trials"
+            },
+            "tags": [
+                "autorouter",
+                "autoplacer",
+                "vulkan",
+                "gpu",
+                "pcbnew"
+            ],
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "9bc666920eebdd26fd1dd61b92dc33c15308d6f364c179893c89b215e7a9bcee",
+                    "download_size": 10758,
+                    "download_url": "https://github.com/InfernoEmbedded/vulcans-trials/releases/download/v1.0.0/com.infernoembedded.vulcans-trials_v1.0.0_pcm.zip",
+                    "install_size": 22719,
+                    "kicad_version": "8.0",
+                    "kicad_version_max": "10.0",
+                    "platforms": [
+                        "linux",
+                        "macos",
+                        "windows"
+                    ],
+                    "status": "stable",
+                    "version": "1.0.0"
+                }
+            ]
         }
     ]
 }
