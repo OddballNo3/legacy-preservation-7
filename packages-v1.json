@@ -1794,6 +1794,16 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "6943abd4ccc2588b8c7e368a5c3a80b0a0ff2697791f72fde87772ad551b089d",
+                    "download_size": 61237379,
+                    "download_url": "https://github.com/freerouting/freerouting/raw/master/integrations/KiCad/kicad-freerouting-2.6.0.zip",
+                    "install_size": 66528743,
+                    "kicad_version": "6.0",
+                    "runtime": "ipc",
+                    "status": "stable",
+                    "version": "2.6.0"
+                },
+                {
                     "download_sha256": "00c3949e960bb49e39787e9d23f48715422639b75580a6f032ed557f7bf66a8e",
                     "download_size": 59781209,
                     "download_url": "https://github.com/freerouting/freerouting/raw/master/integrations/KiCad/kicad-freerouting-2.5.0.zip",
@@ -5605,8 +5615,8 @@
                 },
                 "name": "Tobias Glaser"
             },
-            "description": "PNG export right from pcbnew with variable DPI.",
-            "description_full": "This Plugin is a byproduct of research into different parasitic extraction methods. It requires no external dependencies to python. Uses the built in SVG export, cairosvg and the PIL. Select a Rectangle to specify the exported area. If you select the PCB edge, the bounding box will be used instead. Rotation of the Viewport is currently not supported.\nTested on Linux and Windows.\nIf you are able to provide feedback on macOS, please do so.",
+            "description": "PNG export right from pcbnew with variable viewport and DPI.",
+            "description_full": "This Plugin requires no external dependencies to python. It uses the built in SVG export, cairosvg and the PIL.\nBy default, the PCB Edge.Cuts is used as a viewport. Select any shape(s) before opening KiPNG to use their resulting bounding box as a viewport. E.g. draw and select a rectangle on a different layer to easily export only part of your circuit. Rotation of the Viewport is not supported.\nTested on Linux and Windows.\nIf you are able to provide feedback on macOS, please do so.",
             "identifier": "com.github.tobiglaser.KiPNG",
             "license": "GPL-3.0",
             "name": "PNG Export",
@@ -5616,10 +5626,10 @@
             "type": "plugin",
             "versions": [
                 {
-                    "download_sha256": "756b5a06a4abd812c65d4a08564fbf83c2b9ae5e67ea64cca46ac52cc2c1730f",
-                    "download_size": 17647,
-                    "download_url": "https://github.com/tobiglaser/KiPNG/releases/download/1.0.1/KiPNG.zip",
-                    "install_size": 28831,
+                    "download_sha256": "8a3247d3ac80443a190816023f30c9d6162db824059bd2d2eb6de539638dd6c8",
+                    "download_size": 18338,
+                    "download_url": "https://github.com/tobiglaser/KiPNG/releases/download/1.1.0/KiPNG.zip",
+                    "install_size": 31622,
                     "kicad_version": "9.0.0",
                     "platforms": [
                         "windows",
@@ -5628,7 +5638,7 @@
                     ],
                     "runtime": "ipc",
                     "status": "testing",
-                    "version": "1.0.1"
+                    "version": "1.1.0"
                 }
             ]
         },
@@ -8282,6 +8292,47 @@
                         "macos",
                         "windows"
                     ],
+                    "status": "stable",
+                    "version": "1.0.0"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v2",
+            "author": {
+                "contact": {
+                    "web": "https://github.com/sijah/kicad2ant"
+                },
+                "name": "Sijah AK"
+            },
+            "description": "Simulate the printed antenna of the open board in openEMS: S11, band, gain, pattern. KiCad 10+.",
+            "description_full": "kicad2ant simulates the printed antenna on the open KiCad board with openEMS (a free FDTD solver, run through GNU Octave).\n\n- Reads the antenna footprint's copper, the ground net's zones, tracks and vias, the stackup and the board outline. Nothing is entered by hand.\n- Reports S11, input impedance, the -10 dB band against your target band, gain, efficiency and the radiation pattern, plus a Touchstone .s1p for matching-network design.\n- Check model draws the model in seconds, so you can see the port and the ground before a real run.\n- Fills the zones and runs on a copy of the board: your board file is not changed.\n\nNeeds GNU Octave and openEMS installed (both free). Only the antenna footprint and the ground net are modelled; the board is bare, in air. KiCad 10 and later, IPC API plugin: turn on Preferences > Plugins > Enable KiCad API. Version 1.0.0 is the SWIG plugin for KiCad 10 with the API turned off.",
+            "identifier": "com.github.sijah.kicad2ant",
+            "license": "GPL-3.0",
+            "name": "kicad2ant",
+            "resources": {
+                "homepage": "https://github.com/sijah/kicad2ant"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "eec344490270f37cc722e0e04cbef58f3cce4ce4c6b9865af1a58a49991c28d2",
+                    "download_size": 76522,
+                    "download_url": "https://github.com/sijah/kicad2ant/releases/download/v2.0.0/com.github.sijah.kicad2ant-2.0.0.zip",
+                    "install_size": 211583,
+                    "kicad_version": "10.0",
+                    "runtime": "ipc",
+                    "status": "stable",
+                    "version": "2.0.0"
+                },
+                {
+                    "download_sha256": "7769447dd1eef563793009b058ed2165e1f7baa7e7d7ae6b925272c1dacdf4d6",
+                    "download_size": 72424,
+                    "download_url": "https://github.com/sijah/kicad2ant/releases/download/v1.0.0/com.github.sijah.kicad2ant-1.0.0.zip",
+                    "install_size": 202142,
+                    "kicad_version": "10.0",
+                    "kicad_version_max": "10.99",
+                    "runtime": "swig",
                     "status": "stable",
                     "version": "1.0.0"
                 }
