@@ -5934,6 +5934,21 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "2fb481912bf2863a0a74d0fff3148bffd751ff503e6d124811f48c84105bce3f",
+                    "download_size": 16911134,
+                    "download_url": "https://github.com/drandyhaas/KiCadRoutingTools/releases/download/v0.24.3/KiCadRoutingTools-0.24.3.zip",
+                    "install_size": 37660372,
+                    "kicad_version": "9.0",
+                    "platforms": [
+                        "linux",
+                        "macos",
+                        "windows"
+                    ],
+                    "runtime": "swig",
+                    "status": "testing",
+                    "version": "0.24.3"
+                },
+                {
                     "download_sha256": "0a1bc62d0650deca9ab27d5fd04dfc0ac78931cce07976da7027db0c777d8eed",
                     "download_size": 15620390,
                     "download_url": "https://github.com/drandyhaas/KiCadRoutingTools/releases/download/v0.23.7/KiCadRoutingTools-0.23.7.zip",
@@ -6265,6 +6280,42 @@
             ],
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "d3275ca2c31f77a10f938147c78d8c4d76d4ea6484b0b296182624704ea77bcb",
+                    "download_size": 29943367,
+                    "download_url": "https://github.com/spice-projects/xyce-studio/releases/download/v1.4/kicad-xyce-plugin-linux.zip",
+                    "install_size": 84914705,
+                    "kicad_version": "10.0",
+                    "platforms": [
+                        "linux"
+                    ],
+                    "status": "stable",
+                    "version": "1.4.3"
+                },
+                {
+                    "download_sha256": "cc2909955fcc85cf4f63781444c2fa63cde5ec76555062c8fc68148bf749f31e",
+                    "download_size": 19027190,
+                    "download_url": "https://github.com/spice-projects/xyce-studio/releases/download/v1.4/kicad-xyce-plugin-windows.zip",
+                    "install_size": 51232948,
+                    "kicad_version": "10.0",
+                    "platforms": [
+                        "windows"
+                    ],
+                    "status": "stable",
+                    "version": "1.4.2"
+                },
+                {
+                    "download_sha256": "7e9802a99c083a46ffd2807bbfd63a90d4ed2795b473dc24765aad60ad0514a2",
+                    "download_size": 36676928,
+                    "download_url": "https://github.com/spice-projects/xyce-studio/releases/download/v1.4/kicad-xyce-plugin-macos.zip",
+                    "install_size": 106830963,
+                    "kicad_version": "10.0",
+                    "platforms": [
+                        "macos"
+                    ],
+                    "status": "stable",
+                    "version": "1.4.1"
+                },
                 {
                     "download_sha256": "b3d05188b7540972f676b2e46be10c48a77f4fa83a5fa244b533f2724b5cf960",
                     "download_size": 26779614,
@@ -6699,6 +6750,26 @@
             ],
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "180e29a04460a3607e15c1d143928f18606ff80ad3a534f79a5e1460e7c00532",
+                    "download_size": 27211,
+                    "download_url": "https://github.com/jOaSbA/localize-dependencies/releases/download/v1.0.3/localize-dependencies-1.0.3.zip",
+                    "install_size": 78741,
+                    "kicad_version": "10.0",
+                    "runtime": "ipc",
+                    "status": "stable",
+                    "version": "1.0.3"
+                },
+                {
+                    "download_sha256": "e14af2b13da8f5389c891801f6592e04e5de7d374b83902c7c2e511defaf2290",
+                    "download_size": 23975,
+                    "download_url": "https://github.com/jOaSbA/localize-dependencies/releases/download/v1.0.2/localize-dependencies-1.0.2.zip",
+                    "install_size": 67585,
+                    "kicad_version": "10.0",
+                    "runtime": "ipc",
+                    "status": "stable",
+                    "version": "1.0.2"
+                },
                 {
                     "download_sha256": "343e29f612e3a882eb2c22f4b37f0340d9dcf4de1aac7f657a8172e031c8f4ea",
                     "download_size": 21435,
@@ -8024,6 +8095,16 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "4932de474776c86171a02d33c75314b53b4d9d61131a4ee08566eb0f635287a9",
+                    "download_size": 37758,
+                    "download_url": "https://github.com/atuzlak/kicad-splitplane/releases/download/v0.7.0/kicad-splitplane-0.7.0-pcm.zip",
+                    "install_size": 96376,
+                    "kicad_version": "9.0",
+                    "runtime": "ipc",
+                    "status": "stable",
+                    "version": "0.7.0"
+                },
+                {
                     "download_sha256": "5a9383f6b0e1e87088103242827e534db631bb486b6ca3344f52966f216a0b67",
                     "download_size": 27326,
                     "download_url": "https://github.com/atuzlak/kicad-splitplane/releases/download/v0.4.1/kicad-splitplane-0.4.1-pcm.zip",
@@ -8071,6 +8152,36 @@
             ],
             "type": "plugin",
             "versions": [
+                {
+                    "download_sha256": "b8cc552a89f640315ac8c0593e5a10f7a529a7ffde9f44437ebbe5eff6b2a5bc",
+                    "download_size": 12251900,
+                    "download_url": "https://github.com/drewsum/KiPI/releases/download/v1.0.2/KiPI-v1.0.2-pcm.zip",
+                    "install_size": 15494916,
+                    "kicad_version": "9.0.3",
+                    "platforms": [
+                        "windows",
+                        "macos",
+                        "linux"
+                    ],
+                    "runtime": "ipc",
+                    "status": "stable",
+                    "version": "1.0.2"
+                },
+                {
+                    "download_sha256": "cf8e3a9560d94696325f0e00a9f374e95e9f90bdba2eb2fec1c5fb39674f18d1",
+                    "download_size": 11857373,
+                    "download_url": "https://github.com/drewsum/KiPI/releases/download/v1.0.1/KiPI-v1.0.1-pcm.zip",
+                    "install_size": 14714143,
+                    "kicad_version": "9.0.3",
+                    "platforms": [
+                        "windows",
+                        "macos",
+                        "linux"
+                    ],
+                    "runtime": "ipc",
+                    "status": "stable",
+                    "version": "1.0.1"
+                },
                 {
                     "download_sha256": "2f83e4ec088509c5c9e4e6d8dcfd5804c371de44761312182f8c37d643a22bfc",
                     "download_size": 8474607,
@@ -8335,6 +8446,137 @@
                     "runtime": "swig",
                     "status": "stable",
                     "version": "1.0.0"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "web": "https://github.com/vpkrishnakumar"
+                },
+                "name": "vpkrishnakumar"
+            },
+            "description": "Step-by-step hand-assembly guide for your board, as one web page with a 3D view.",
+            "description_full": "Adds a toolbar button to the PCB editor that writes a hand-assembly guide for the open board as a single HTML file.\n\nThe page shows the board in 3D with KiCad's own models and walks through it one part at a time: the next part is ringed, with its value and package in large type, a red dot at the cathode, positive pad or pin 1, and a note on how to find that mark on the part. It opens on a kit list with the quantity of every value.\n\nThe file works offline in any browser on a PC, tablet or phone, so it can be sent to whoever is building the board. Nothing else needs to be installed; the 3D view needs KiCad 8 or later.",
+            "identifier": "com.github.vpkrishnakumar.pcb-assembly-guide",
+            "license": "MIT",
+            "name": "PCB Assembly Guide",
+            "resources": {
+                "homepage": "https://github.com/vpkrishnakumar/pcb-assembly-guide",
+                "issues": "https://github.com/vpkrishnakumar/pcb-assembly-guide/issues"
+            },
+            "tags": [
+                "assembly",
+                "soldering",
+                "bom",
+                "guide",
+                "fabrication"
+            ],
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "c3cb641967f4c86f7b7b0bb6e4f8b121701b4bf69df95e7d6a47855bd7847a53",
+                    "download_size": 217877,
+                    "download_url": "https://github.com/vpkrishnakumar/pcb-assembly-guide/releases/download/v1.0.0/pcb-assembly-guide-kicad-plugin-1.0.0.zip",
+                    "install_size": 831231,
+                    "kicad_version": "8.0",
+                    "runtime": "swig",
+                    "status": "testing",
+                    "version": "1.0.0"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "author": {
+                "contact": {
+                    "web": "https://kevontheweb.net"
+                },
+                "name": "Kevin"
+            },
+            "description": "A clean dark theme that celebrates the lights of Downtown Tokyo at night.",
+            "description_full": "A clean dark theme that celebrates the lights of Downtown Tokyo at night. Based on the VSCode theme by @enkia",
+            "identifier": "com.github.kevontheweb.tokyo-night-kicad-theme",
+            "license": "MIT",
+            "maintainer": {
+                "contact": {
+                    "web": "https://kevontheweb.net"
+                },
+                "name": "Kevin"
+            },
+            "name": "Tokyo Night",
+            "resources": {
+                "Github": "https://github.com/kevontheweb/tokyo-night-kicad-theme",
+                "Website": "https://github.com/kevontheweb/tokyo-night-kicad-theme"
+            },
+            "type": "colortheme",
+            "versions": [
+                {
+                    "download_sha256": "262dc3072d1b5a903f9a486197156258d96f3bc5298ad9b4868d677aab72936b",
+                    "download_size": 8557,
+                    "download_url": "https://github.com/kevontheweb/tokyo-night-kicad-theme/releases/download/2025.02.05/tokyo-night-kicad-theme.zip",
+                    "install_size": 14583,
+                    "kicad_version": "8.0",
+                    "status": "stable",
+                    "version": "2025.02.05"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v2",
+            "author": {
+                "contact": {},
+                "name": "Matthew Borchert"
+            },
+            "description": "Ros\u00e9 Pine in Kicad",
+            "description_full": "Ros\u00e9 Pine is the best theme, and should be used everywhere",
+            "identifier": "com.github.alphaom33.kicad-rose-pine-theme",
+            "license": "MIT",
+            "name": "Ros\u00e9 Pine",
+            "resources": {
+                "github": "https://github.com/alphaom33/kicad-rose-pine-theme"
+            },
+            "type": "colortheme",
+            "versions": [
+                {
+                    "download_sha256": "a98316a4c7a56cf94dd294b1ee522a9e0ef9b2ebef316c216131a275429d023f",
+                    "download_size": 5802,
+                    "download_url": "https://github.com/alphaom33/kicad-rose-pine-theme/releases/download/v1.0/kicad-rose-pine-theme.zip",
+                    "install_size": 15380,
+                    "kicad_version": "6",
+                    "status": "stable",
+                    "version": "1.0"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v2",
+            "author": {
+                "contact": {
+                    "instagram": "https://instagram.com/smd.electronica",
+                    "web": "https://smdelectronica.com.ar"
+                },
+                "name": "SMD Electr\u00f3nica"
+            },
+            "description": "Componentes de SMD Electr\u00f3nica con s\u00edmbolo, huella y modelo 3D",
+            "description_full": "Librer\u00eda oficial de la tienda SMD Electr\u00f3nica (smdelectronica.com.ar).\n\nCada producto trae su s\u00edmbolo, su huella y su modelo 3D (VRML + STEP) ya vinculados: resistencias 0805, 1/4 W, 2 W y 5 W, presets, capacitores cer\u00e1micos y electrol\u00edticos, diodos, zener, schottky y puentes rectificadores, transistores BJT y MOSFET, LEDs, displays, optoacopladores, amplificadores operacionales, comparadores, compuertas l\u00f3gicas, multiplexor, timer 555, TL431, CH224K, reguladores lineales, cargadores de bater\u00eda, protecci\u00f3n de bater\u00edas y convertidores DC-DC, pulsadores, DIP switch, inductores y conectores (USB, borneras, IDC, DC jack, portapila 18650).\n\nLos s\u00edmbolos siguen el estilo de la librer\u00eda oficial de KiCad y los pinouts est\u00e1n verificados contra el datasheet de cada producto. Los modelos 3D tienen el aspecto real de cada pieza (colores, bandas y el nombre del componente impreso). En cada s\u00edmbolo, el campo 'Hoja de datos' abre la p\u00e1gina del producto en la tienda, donde est\u00e1 el datasheet en PDF.",
+            "identifier": "ar.com.smdelectronica.libreria",
+            "license": "CC-BY-SA-4.0",
+            "name": "SMD Electr\u00f3nica",
+            "resources": {
+                "homepage": "https://smdelectronica.com.ar"
+            },
+            "type": "library",
+            "versions": [
+                {
+                    "download_sha256": "b070ae8419f89271feb4c64544a20cc22e5dcc339c934a9aea11d1bbffabe904",
+                    "download_size": 25008415,
+                    "download_url": "https://github.com/julianaltamira06-beep/smdelectronica-kicad/releases/download/v1.0/SMD_Electronica_KiCad9_v1.0.zip",
+                    "install_size": 144517420,
+                    "kicad_version": "9.0",
+                    "status": "stable",
+                    "version": "1.0"
                 }
             ]
         }
