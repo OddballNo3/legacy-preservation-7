@@ -8095,6 +8095,16 @@
             "type": "plugin",
             "versions": [
                 {
+                    "download_sha256": "f75ee1b13a33d83638b8b122ea89a3fbe7610f4608988b55472a28c505758670",
+                    "download_size": 40099,
+                    "download_url": "https://github.com/atuzlak/kicad-splitplane/releases/download/v0.8.0/kicad-splitplane-0.8.0-pcm.zip",
+                    "install_size": 104148,
+                    "kicad_version": "9.0",
+                    "runtime": "ipc",
+                    "status": "stable",
+                    "version": "0.8.0"
+                },
+                {
                     "download_sha256": "4932de474776c86171a02d33c75314b53b4d9d61131a4ee08566eb0f635287a9",
                     "download_size": 37758,
                     "download_url": "https://github.com/atuzlak/kicad-splitplane/releases/download/v0.7.0/kicad-splitplane-0.7.0-pcm.zip",
@@ -8577,6 +8587,42 @@
                     "kicad_version": "9.0",
                     "status": "stable",
                     "version": "1.0"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v2",
+            "author": {
+                "contact": {
+                    "email": "max.eelabs@gmail.com"
+                },
+                "name": "Maxim Pavlov"
+            },
+            "description": "Requires Enable KiCad API in Preferences > Plugins. Quickly export high-quality 3D renders of your PCB with ready-to-use presets.",
+            "description_full": "KiCad API required. In KiCad, open Preferences > Plugins and turn on Enable KiCad API to use KiPng. Then open a board in PCB Editor and click 3D Preview.\n\nPreview your PCB with unsaved edits and export ray-traced or viewport PNGs at up to 4K. Choose from preset solder mask colors, backgrounds, and aspect ratios, then fine-tune the framing and lighting.",
+            "identifier": "com.max-eelabs.kipng.preview",
+            "license": "GPL-3.0",
+            "name": "KiPng",
+            "resources": {
+                "Issues": "https://github.com/max-eelabs/KiPng/issues",
+                "Source": "https://github.com/max-eelabs/KiPng"
+            },
+            "type": "plugin",
+            "versions": [
+                {
+                    "download_sha256": "74e2678676d956fda05a5bd4d0d6e5d8c012ebdf468b7d7e290ad795c9e93bbc",
+                    "download_size": 110741,
+                    "download_url": "https://github.com/max-eelabs/KiPng/releases/download/v0.1.2/KiPng-0.1.2.zip",
+                    "install_size": 238972,
+                    "kicad_version": "10.0",
+                    "platforms": [
+                        "windows",
+                        "linux",
+                        "macos"
+                    ],
+                    "runtime": "ipc",
+                    "status": "stable",
+                    "version": "0.1.2"
                 }
             ]
         }
